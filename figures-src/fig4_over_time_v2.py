@@ -8,7 +8,9 @@ from matplotlib.patches import Rectangle
 from matplotlib.lines import Line2D
 
 # All layout coordinates are in typographic points, measured from the top left.
-OUT = Path(__file__).resolve().parent.parent / "figures"
+import os
+# Writes into paper/figures. Set FIG_OUT to write somewhere else (for example to compare before overwriting).
+OUT = Path(os.environ.get("FIG_OUT", Path(__file__).resolve().parent.parent / "paper" / "figures"))
 _names = {f.name for f in font_manager.fontManager.ttflist}
 FONT = "Arial" if "Arial" in _names else ("Liberation Sans" if "Liberation Sans" in _names else "DejaVu Sans")
 INK, MUTED, GRID = "#1c2633", "#565d66", "#dfe3e7"

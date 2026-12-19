@@ -1,3 +1,4 @@
+import os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -21,4 +22,4 @@ def header(fig, title, sub, take):
     fig.text(0.02,f(0.42),sub,size=9,color=INK2,va="center")
     if take: fig.text(0.02,f(0.62),take,size=9.5,weight="bold",color=RED_D,va="center")
     return f(band)  # bottom of band, figure fraction
-OUT="/mnt/project-files/compact/figures/final/"
+OUT=os.environ.get("FIG_OUT", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "paper", "figures")) + "/"

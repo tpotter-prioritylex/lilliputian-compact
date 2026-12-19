@@ -3,3 +3,4 @@ __pycache__/
 *.pkl
 .DS_Store
 /build-output/
+study1-contracts/population/codes_first.json

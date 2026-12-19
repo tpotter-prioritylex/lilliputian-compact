@@ -1,9 +1,13 @@
 import sys, os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from common import *
 import pandas as pd, numpy as np
-df=pd.read_pickle("/tmp/work/pop.pkl")
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# pop.pkl is written by study1-contracts/population/analyze.py (run it first).
+df=pd.read_pickle(os.path.join(ROOT,"study1-contracts","population","pop.pkl"))
+# Buyer type, as in analyze.py and google_recount.py.
+if "aud" not in df: df["aud"]=df.archive_audience.replace({"Business|Developer":"Business","Individual|Developer":"Individual"})
 import json
-cx=pd.read_csv("/mnt/project-files/compact/codex/returned/codex-population/codex_codes.csv",dtype=str).fillna("").set_index("record_id")
+cx=pd.read_csv(os.path.join(ROOT,"study1-contracts","second-model","codex_codes.csv"),dtype=str).fillna("").set_index("record_id")
 cx=cx.drop(index="go-special-20240409")
 # adopt independent reading for buyer covers supplier (Appendix A)
 bi=df.record_id.map(cx.buyer_indemnifies)
@@ -71,4 +75,4 @@ yb=y_top-(nr)*rh-0.04
 fig.text(0.02,yb,"Blue is good for the buyer, red is bad. * In these two columns a high share is bad for the buyer. Buyer type is the audience the terms name. Deal size is not recorded.",size=7.6,color=INK2)
 fig.text(0.02,yb-0.07,"'Buyer covers provider' uses the recheck's coding. † The recheck differs by 10 points or more (developers' data kept out of training 0%, public-sector buyer audit 38%).",size=7.6,color=INK2)
 fig.text(0.02,yb-0.035,"Excludes 18 terms with mixed or unclear audience and 2 reseller terms. 'Audit reaches the model' means an audit right that covers model development, not only data handling.",size=7.6,color=INK2)
-fig.savefig(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","figures","table2_buyer_types.png"),bbox_inches="tight",pad_inches=0.04); print([ (d[0],d[1],[round(v) for v in d[2]],d[3]) for d in data])
+fig.savefig(os.path.join(os.environ.get("FIG_OUT",os.path.join(ROOT,"paper","figures")),"table2_buyer_types.png"),bbox_inches="tight",pad_inches=0.04); print([ (d[0],d[1],[round(v) for v in d[2]],d[3]) for d in data])
