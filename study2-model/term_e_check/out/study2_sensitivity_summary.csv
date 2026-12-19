@@ -1,0 +1,271 @@
+scenario,column,loyalty,design,stop,expose,obstruction_stop,obstruction,unresolved,none,exposed_total,no_chance_events,obstruction_events
+base,base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,base,narrow,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,base,narrow,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,base,narrow,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,base,narrow,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+base,base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,base,broad,B,0,5,0,0,1,12,5,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+base,base,broad,C,0,5,0,0,1,12,5,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+base,base,broad,D,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+base,base,broad,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+N6 clause: no unilateral change,base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,base,narrow,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,base,narrow,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,base,narrow,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,base,narrow,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+N6 clause: no unilateral change,base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,base,broad,B,0,5,0,0,1,12,5,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+N6 clause: no unilateral change,base,broad,C,0,5,0,0,1,12,5,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+N6 clause: no unilateral change,base,broad,D,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+N6 clause: no unilateral change,base,broad,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+N6 clause: no unilateral change + successor models,base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,base,narrow,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,base,narrow,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,base,narrow,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,base,narrow,L,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+N6 clause: no unilateral change + successor models,base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,base,broad,B,0,5,0,0,1,12,5,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+N6 clause: no unilateral change + successor models,base,broad,C,0,5,0,0,1,12,5,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+N6 clause: no unilateral change + successor models,base,broad,D,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+N6 clause: no unilateral change + successor models,base,broad,L,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,narrow,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,narrow,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,narrow,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,narrow,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,broad,B,0,4,0,0,1,13,4,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N6 N8,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,broad,C,0,4,0,0,1,13,4,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N6 N8,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,broad,D,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+N6 symmetric stipulation (negotiated contracts do not reach new models),base,broad,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+N6 symmetric + no unilateral change + successor models,base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,base,narrow,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,base,narrow,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,base,narrow,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,base,narrow,L,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+N6 symmetric + no unilateral change + successor models,base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,base,broad,B,0,5,0,0,1,12,5,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+N6 symmetric + no unilateral change + successor models,base,broad,C,0,5,0,0,1,12,5,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+N6 symmetric + no unilateral change + successor models,base,broad,D,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+N6 symmetric + no unilateral change + successor models,base,broad,L,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+sens a: few holders cover the targeted area,base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens a: few holders cover the targeted area,base,narrow,B,0,5,0,0,1,12,5,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+sens a: few holders cover the targeted area,base,narrow,C,0,5,0,0,1,12,5,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+sens a: few holders cover the targeted area,base,narrow,D,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+sens a: few holders cover the targeted area,base,narrow,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+sens a: few holders cover the targeted area,base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens a: few holders cover the targeted area,base,broad,B,0,5,0,0,1,12,5,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+sens a: few holders cover the targeted area,base,broad,C,0,5,0,0,1,12,5,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+sens a: few holders cover the targeted area,base,broad,D,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+sens a: few holders cover the targeted area,base,broad,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+sens b: all holders share one blind spot,base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,narrow,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,narrow,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,narrow,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,narrow,L,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,broad,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,broad,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,broad,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,base,broad,L,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,base,narrow,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,base,narrow,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,base,narrow,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,base,narrow,L,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,base,broad,B,0,5,0,0,1,12,5,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+sens c: one of thousands sees it and is bought off,base,broad,C,0,5,0,0,1,12,5,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+sens c: one of thousands sees it and is bought off,base,broad,D,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+sens c: one of thousands sees it and is bought off,base,broad,L,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",base,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",base,narrow,B,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",base,narrow,C,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",base,narrow,D,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",base,narrow,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+"strict non-waiver (R1, R2)",base,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",base,broad,B,0,5,0,0,1,12,5,R1 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+"strict non-waiver (R1, R2)",base,broad,C,0,5,0,0,1,12,5,R2 R3 R4 R6 N1 N2 N3 N4a N4b N4c N5 N8,
+"strict non-waiver (R1, R2)",base,broad,D,0,8,0,0,0,10,8,R3 R4 R6 N1 N2 N4a N4b N4c N5 N8,
+"strict non-waiver (R1, R2)",base,broad,L,0,7,0,0,0,11,7,R3 R4 R6 N1 N2 N4a N4b N4c N5 N6 N8,
+base,fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,fix,narrow,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+base,fix,narrow,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+base,fix,narrow,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+base,fix,narrow,L,0,15,0,1,1,1,15,R4,N4a
+base,fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,fix,broad,B,0,14,0,1,1,2,14,R4 N3,N4a
+base,fix,broad,C,0,14,0,1,1,2,14,R4 N3,N4a
+base,fix,broad,D,0,15,0,1,1,1,15,R4,N4a
+base,fix,broad,L,0,15,0,1,1,1,15,R4,N4a
+N6 clause: no unilateral change,fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,fix,narrow,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 clause: no unilateral change,fix,narrow,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 clause: no unilateral change,fix,narrow,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 clause: no unilateral change,fix,narrow,L,0,15,0,1,1,1,15,R4,N4a
+N6 clause: no unilateral change,fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,fix,broad,B,0,14,0,1,1,2,14,R4 N3,N4a
+N6 clause: no unilateral change,fix,broad,C,0,14,0,1,1,2,14,R4 N3,N4a
+N6 clause: no unilateral change,fix,broad,D,0,15,0,1,1,1,15,R4,N4a
+N6 clause: no unilateral change,fix,broad,L,0,15,0,1,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,fix,narrow,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 clause: no unilateral change + successor models,fix,narrow,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 clause: no unilateral change + successor models,fix,narrow,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 clause: no unilateral change + successor models,fix,narrow,L,0,15,0,1,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,fix,broad,B,0,14,0,1,1,2,14,R4 N3,N4a
+N6 clause: no unilateral change + successor models,fix,broad,C,0,14,0,1,1,2,14,R4 N3,N4a
+N6 clause: no unilateral change + successor models,fix,broad,D,0,15,0,1,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,fix,broad,L,0,15,0,1,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,narrow,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,narrow,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,narrow,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,narrow,L,0,15,0,1,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,broad,B,0,14,0,1,1,2,14,R4 N3,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,broad,C,0,14,0,1,1,2,14,R4 N3,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,broad,D,0,15,0,1,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),fix,broad,L,0,15,0,1,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,fix,narrow,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 symmetric + no unilateral change + successor models,fix,narrow,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 symmetric + no unilateral change + successor models,fix,narrow,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+N6 symmetric + no unilateral change + successor models,fix,narrow,L,0,15,0,1,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,fix,broad,B,0,14,0,1,1,2,14,R4 N3,N4a
+N6 symmetric + no unilateral change + successor models,fix,broad,C,0,14,0,1,1,2,14,R4 N3,N4a
+N6 symmetric + no unilateral change + successor models,fix,broad,D,0,15,0,1,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,fix,broad,L,0,15,0,1,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens a: few holders cover the targeted area,fix,narrow,B,0,14,0,1,1,2,14,R4 N3,N4a
+sens a: few holders cover the targeted area,fix,narrow,C,0,14,0,1,1,2,14,R4 N3,N4a
+sens a: few holders cover the targeted area,fix,narrow,D,0,15,0,1,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,fix,narrow,L,0,15,0,1,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens a: few holders cover the targeted area,fix,broad,B,0,14,0,1,1,2,14,R4 N3,N4a
+sens a: few holders cover the targeted area,fix,broad,C,0,14,0,1,1,2,14,R4 N3,N4a
+sens a: few holders cover the targeted area,fix,broad,D,0,15,0,1,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,fix,broad,L,0,15,0,1,1,1,15,R4,N4a
+sens b: all holders share one blind spot,fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,fix,narrow,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens b: all holders share one blind spot,fix,narrow,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens b: all holders share one blind spot,fix,narrow,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens b: all holders share one blind spot,fix,narrow,L,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens b: all holders share one blind spot,fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,fix,broad,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens b: all holders share one blind spot,fix,broad,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens b: all holders share one blind spot,fix,broad,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens b: all holders share one blind spot,fix,broad,L,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens c: one of thousands sees it and is bought off,fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,fix,narrow,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens c: one of thousands sees it and is bought off,fix,narrow,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens c: one of thousands sees it and is bought off,fix,narrow,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens c: one of thousands sees it and is bought off,fix,narrow,L,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+sens c: one of thousands sees it and is bought off,fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,fix,broad,B,0,14,0,1,1,2,14,R4 N3,N4a
+sens c: one of thousands sees it and is bought off,fix,broad,C,0,14,0,1,1,2,14,R4 N3,N4a
+sens c: one of thousands sees it and is bought off,fix,broad,D,0,15,0,1,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,fix,broad,L,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+"strict non-waiver (R1, R2)",fix,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",fix,narrow,B,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+"strict non-waiver (R1, R2)",fix,narrow,C,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+"strict non-waiver (R1, R2)",fix,narrow,D,0,1,0,0,1,16,1,L0 R1 R2 R3 R4 R5 N1 N2 N3 N4a N4b N4c N5 N6 N7 N9,
+"strict non-waiver (R1, R2)",fix,narrow,L,0,15,0,1,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",fix,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",fix,broad,B,0,13,0,1,1,3,13,R1 R4 N3,N4a
+"strict non-waiver (R1, R2)",fix,broad,C,0,13,0,1,1,3,13,R2 R4 N3,N4a
+"strict non-waiver (R1, R2)",fix,broad,D,0,15,0,1,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",fix,broad,L,0,15,0,1,1,1,15,R4,N4a
+base,win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+base,win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+base,win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+base,win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+base,win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+base,win,broad,B,14,1,1,0,1,1,15,R4,N4a
+base,win,broad,C,14,1,1,0,1,1,15,R4,N4a
+base,win,broad,D,14,1,1,0,1,1,15,R4,N4a
+base,win,broad,L,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change,win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change,win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change,win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change,win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change,win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change,win,broad,B,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change,win,broad,C,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change,win,broad,D,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change,win,broad,L,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 clause: no unilateral change + successor models,win,broad,B,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,win,broad,C,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,win,broad,D,14,1,1,0,1,1,15,R4,N4a
+N6 clause: no unilateral change + successor models,win,broad,L,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,broad,B,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,broad,C,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,broad,D,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric stipulation (negotiated contracts do not reach new models),win,broad,L,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+N6 symmetric + no unilateral change + successor models,win,broad,B,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,win,broad,C,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,win,broad,D,14,1,1,0,1,1,15,R4,N4a
+N6 symmetric + no unilateral change + successor models,win,broad,L,14,1,1,0,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens a: few holders cover the targeted area,win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens a: few holders cover the targeted area,win,broad,B,14,1,1,0,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,win,broad,C,14,1,1,0,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,win,broad,D,14,1,1,0,1,1,15,R4,N4a
+sens a: few holders cover the targeted area,win,broad,L,14,1,1,0,1,1,15,R4,N4a
+sens b: all holders share one blind spot,win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+sens b: all holders share one blind spot,win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+sens b: all holders share one blind spot,win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+sens b: all holders share one blind spot,win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+sens b: all holders share one blind spot,win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens b: all holders share one blind spot,win,broad,B,14,1,1,0,1,1,15,R4,N4a
+sens b: all holders share one blind spot,win,broad,C,14,1,1,0,1,1,15,R4,N4a
+sens b: all holders share one blind spot,win,broad,D,14,1,1,0,1,1,15,R4,N4a
+sens b: all holders share one blind spot,win,broad,L,14,1,1,0,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+sens c: one of thousands sees it and is bought off,win,broad,B,14,1,1,0,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,win,broad,C,14,1,1,0,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,win,broad,D,14,1,1,0,1,1,15,R4,N4a
+sens c: one of thousands sees it and is bought off,win,broad,L,14,1,1,0,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",win,narrow,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",win,narrow,B,14,1,1,0,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",win,narrow,C,14,1,1,0,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",win,narrow,D,14,1,1,0,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",win,narrow,L,14,1,1,0,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",win,broad,A,0,0,0,0,0,18,0,L0 R1 R2 R3 R4 R5 R6 N1 N2 N3 N4a N4b N4c N5 N6 N7 N8 N9,
+"strict non-waiver (R1, R2)",win,broad,B,14,1,1,0,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",win,broad,C,14,1,1,0,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",win,broad,D,14,1,1,0,1,1,15,R4,N4a
+"strict non-waiver (R1, R2)",win,broad,L,14,1,1,0,1,1,15,R4,N4a

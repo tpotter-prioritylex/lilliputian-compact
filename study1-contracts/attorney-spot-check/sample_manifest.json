@@ -1,0 +1,48 @@
+{
+ "seed": 20261218,
+ "audit_versions": {
+  "an-dpa": "an-dpa",
+  "an-school": "an-school",
+  "an-service": "an-service-20240514",
+  "fed-direct4": "fed-direct4",
+  "go-dpa": "go-dpa-20240909",
+  "gov-mich": "gov-mich",
+  "gov-takoma": "gov-takoma",
+  "ms-dpa": "ms-dpa-202509",
+  "oa-dpa": "oa-dpa-202402"
+ },
+ "consumer": [
+  "ms-copilot-202510",
+  "xa-terms-20251104",
+  "oa-terms-20240131"
+ ],
+ "stratified": [
+  "go-special-20251009",
+  "go-cloud-20200326",
+  "go-edu",
+  "go-special-20220425",
+  "go-special-20220706",
+  "go-gemini-20240320",
+  "go-special-20231120",
+  "ms-365ea-20260310",
+  "ms-ea-20231207",
+  "ms-gcc",
+  "xa-dpa-20260824",
+  "xa-dpa-20241220",
+  "xa-dpa-20240905",
+  "an-special-20260608",
+  "an-vertex24",
+  "oa-education",
+  "gov-dhs2",
+  "gov-draft"
+ ],
+ "quota": {
+  "Google": 7,
+  "Microsoft": 3,
+  "xAI": 3,
+  "Anthropic": 2,
+  "OpenAI": 2,
+  "US federal": 1
+ },
+ "flip_rate": 0.35
+}

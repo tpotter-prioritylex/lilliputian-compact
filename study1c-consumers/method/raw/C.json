@@ -1,0 +1,1250 @@
+[
+ {
+  "record_id": "ms-terms-20220815",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 495,
+     "quote": "Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place of Business Is In) the United States."
+    },
+    {
+     "line": 13,
+     "quote": "binding arbitration and class action waiver terms that apply to U.S. residents"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents (or businesses with principal place of business in the US)",
+   "evidence": [
+    {
+     "line": 495,
+     "quote": "If You Live In (or, If a Business, Your Principal Place of Business Is In) the United States."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 495,
+     "quote": "you and we agree to binding individual arbitration before the American Arbitration Association (\"AAA\") under the Federal Arbitration Act (\"FAA\")"
+    },
+    {
+     "line": 507,
+     "quote": "The AAA will conduct any arbitration under its Commercial Arbitration Rules"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only",
+   "evidence": [
+    {
+     "line": 510,
+     "quote": "The arbitrator may award declaratory or injunctive relief only to you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 500,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 505,
+     "quote": "Instead of sending a Notice of Dispute, either you or we may sue the other party in small claims court seeking only individualized relief"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "IP disputes (enforcement or validity of either party's or its licensors' IP rights) are outside 'dispute' and go to court, either party; small claims either party",
+   "evidence": [
+    {
+     "line": 497,
+     "quote": "Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 500,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 497,
+     "quote": "Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 500,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": [
+    {
+     "line": 521,
+     "quote": "You may reject any change we make to section 15 (except address changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "NA (no opt-out of arbitration; s.15.f lets user reject future changes to s.15 within 30 days by signed U.S. Mail notice)",
+   "evidence": [
+    {
+     "line": 521,
+     "quote": "You may reject any change we make to section 15 (except address changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 495,
+     "quote": "Class action lawsuits, class-wide arbitrations, private attorney-general actions, requests for public injunctions, and any other proceeding or request for relief where someone acts in a representative capacity aren’t allowed."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 495,
+     "quote": "and not to sue in court in front of a judge or jury."
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 512,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers"
+    },
+    {
+     "line": 512,
+     "quote": "Related Cases may only be filed in batches of up to 50 individual arbitrations at a time"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "Claims similar to those of 24+ other customers with same/coordinating lawyers are 'Related Cases'; filed in batches of up to 50 (25 picked per side), next batch only after prior resolved; no AAA mass rules named",
+   "evidence": [
+    {
+     "line": 512,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers"
+    },
+    {
+     "line": 512,
+     "quote": "Related Cases may only be filed in batches of up to 50 individual arbitrations at a time"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "Requests for public injunctions are not allowed; a court enforces that prohibition. If a court holds part of s.15 unenforceable, a public injunction request is litigated in court only after the arbitrator rules on liability and individual relief.",
+   "evidence": [
+    {
+     "line": 511,
+     "quote": "to enforce the prohibition on class, representative, private attorney-general, or combined actions or proceedings, or public injunctive relief"
+    },
+    {
+     "line": 523,
+     "quote": "such as a request for a public injunction remedy, in which case the arbitrator issues an award on liability and individual relief before a court considers that request"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 495,
+     "quote": "you and we agree to try for 60 days, upon receipt of a Notice of Dispute, to resolve it informally."
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "Laws of the US state where the user lives (FAA governs arbitration provisions)",
+   "evidence": [
+    {
+     "line": 210,
+     "quote": "the laws of the state where you live (or, if a business, where your principal place of business is located) govern all claims, regardless of conflict of laws principles"
+    }
+   ]
+  },
+  "forum": {
+   "code": "State or federal courts in King County, Washington (exclusive) for disputes not heard in arbitration or small claims; small claims in user's county",
+   "evidence": [
+    {
+     "line": 210,
+     "quote": "You and we irrevocably consent to the exclusive jurisdiction and venue of the state or federal courts in King County, Washington"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none in this (US-localized) text: s.11 and s.15 address only US residents; non-US users' law and forum are not stated. Only the separate Standard Application License Terms for Store apps say the law of the user's country applies outside the US and Canada.",
+   "evidence": [
+    {
+     "line": 210,
+     "quote": "Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of business is in) the United States"
+    },
+    {
+     "line": 653,
+     "quote": "Outside the United States and Canada. If you acquired the application in any other country, the laws of that country"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-individual-relief-only",
+   "evidence": [
+    {
+     "line": 510,
+     "quote": "but not relief that would affect non-parties."
+    },
+    {
+     "line": 505,
+     "quote": "sue the other party in small claims court seeking only individualized relief"
+    }
+   ]
+  },
+  "halt_note": {
+   "code": "A US user must arbitrate individually; the arbitrator may grant injunctive relief only to that user and not relief affecting non-parties, and public injunction requests are barred (court only if the bar is held unenforceable, after arbitration). Only IP-enforcement/validity disputes and individualized small claims escape arbitration, so a court order halting a model for everyone is open only via an IP claim in King County courts; non-US users' route is not stated in this text.",
+   "evidence": [
+    {
+     "line": 510,
+     "quote": "but not relief that would affect non-parties."
+    },
+    {
+     "line": 505,
+     "quote": "sue the other party in small claims court seeking only individualized relief"
+    }
+   ]
+  },
+  "notes": "Arbitration language identical in substance to 2023; 'Related Cases' batching already present in 2022 but without AAA Mass Arbitration Supplementary Rules (added 2024). Disputes list includes 'advertising' (dropped in 2023). No AI-specific terms in this version."
+ },
+ {
+  "record_id": "ms-terms-20230930",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 488,
+     "quote": "Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place of Business Is In) the United States."
+    },
+    {
+     "line": 8,
+     "quote": "binding arbitration and class action waiver terms that apply to U.S. residents"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents (or businesses with principal place of business in the US)",
+   "evidence": [
+    {
+     "line": 488,
+     "quote": "If You Live In (or, If a Business, Your Principal Place of Business Is In) the United States."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 488,
+     "quote": "you and we agree to binding individual arbitration before the American Arbitration Association (\"AAA\") under the Federal Arbitration Act (\"FAA\")"
+    },
+    {
+     "line": 500,
+     "quote": "The AAA will conduct any arbitration under its Commercial Arbitration Rules"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only",
+   "evidence": [
+    {
+     "line": 503,
+     "quote": "The arbitrator may award declaratory or injunctive relief only to you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 493,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 498,
+     "quote": "Instead of sending a Notice of Dispute, either you or we may sue the other party in small claims court seeking only individualized relief"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "IP disputes (enforcement or validity of either party's or its licensors' IP rights) are outside 'dispute' and go to court, either party; small claims either party",
+   "evidence": [
+    {
+     "line": 490,
+     "quote": "Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 493,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 490,
+     "quote": "Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 493,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": [
+    {
+     "line": 514,
+     "quote": "You may reject any change we make to section 15 (except address changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "NA (no opt-out of arbitration; s.15.f lets user reject future changes to s.15 within 30 days by signed U.S. Mail notice)",
+   "evidence": [
+    {
+     "line": 514,
+     "quote": "You may reject any change we make to section 15 (except address changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 488,
+     "quote": "Class action lawsuits, class-wide arbitrations, private attorney-general actions, requests for public injunctions, and any other proceeding or request for relief where someone acts in a representative capacity aren’t allowed."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 488,
+     "quote": "and not to sue in court in front of a judge or jury."
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 505,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers"
+    },
+    {
+     "line": 505,
+     "quote": "Related Cases may only be filed in batches of up to 50 individual arbitrations at a time"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "Claims similar to those of 24+ other customers with same/coordinating lawyers are 'Related Cases'; filed in batches of up to 50 (25 picked per side), next batch only after prior resolved; no AAA mass rules named",
+   "evidence": [
+    {
+     "line": 505,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers"
+    },
+    {
+     "line": 505,
+     "quote": "Related Cases may only be filed in batches of up to 50 individual arbitrations at a time"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "Requests for public injunctions are not allowed; a court enforces that prohibition. If a court holds part of s.15 unenforceable, a public injunction request is litigated in court only after the arbitrator rules on liability and individual relief.",
+   "evidence": [
+    {
+     "line": 504,
+     "quote": "to enforce the prohibition on class, representative, private attorney-general, or combined actions or proceedings, or public injunctive relief"
+    },
+    {
+     "line": 516,
+     "quote": "such as a request for a public injunction remedy, in which case the arbitrator issues an award on liability and individual relief before a court considers that request"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 488,
+     "quote": "you and we agree to try for 60 days, upon receipt of a Notice of Dispute, to resolve it informally."
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "Laws of the US state where the user lives (FAA governs arbitration provisions)",
+   "evidence": [
+    {
+     "line": 228,
+     "quote": "the laws of the state where you live (or, if a business, where your principal place of business is located) govern all claims, regardless of conflict of laws principles"
+    }
+   ]
+  },
+  "forum": {
+   "code": "State or federal courts in King County, Washington (exclusive) for disputes not heard in arbitration or small claims; small claims in user's county",
+   "evidence": [
+    {
+     "line": 228,
+     "quote": "You and we irrevocably consent to the exclusive jurisdiction and venue of the state or federal courts in King County, Washington"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none in this (US-localized) text: s.11 and s.15 address only US residents; non-US users' law and forum are not stated. Only the separate Standard Application License Terms for Store apps say the law of the user's country applies outside the US and Canada.",
+   "evidence": [
+    {
+     "line": 228,
+     "quote": "Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of business is in) the United States"
+    },
+    {
+     "line": 640,
+     "quote": "Outside the United States and Canada. If you acquired the application in any other country, the laws of that country"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-individual-relief-only",
+   "evidence": [
+    {
+     "line": 503,
+     "quote": "but not relief that would affect non-parties."
+    },
+    {
+     "line": 476,
+     "quote": "\"AI services\" are services that are labeled or described by Microsoft as including, using, powered by, or being an Artificial Intelligence"
+    }
+   ]
+  },
+  "halt_note": {
+   "code": "A US user must arbitrate individually; the arbitrator may grant injunctive relief only to that user and not relief affecting non-parties, and public injunction requests are barred (court only if the bar is held unenforceable, after arbitration). Only IP-enforcement/validity disputes and individualized small claims escape arbitration, so a court order halting a model for everyone is open only via an IP claim in King County courts; non-US users' route is not stated in this text.",
+   "evidence": [
+    {
+     "line": 503,
+     "quote": "but not relief that would affect non-parties."
+    },
+    {
+     "line": 476,
+     "quote": "\"AI services\" are services that are labeled or described by Microsoft as including, using, powered by, or being an Artificial Intelligence"
+    }
+   ]
+  },
+  "notes": "Dispute-resolution text unchanged from 2022 except 'advertising' dropped from the disputes list. First version with an 'AI Services' section (use restrictions), but AI disputes fall under the same s.15."
+ },
+ {
+  "record_id": "ms-terms-20240930",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 1047,
+     "quote": "15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place"
+    },
+    {
+     "line": 15,
+     "quote": "The Microsoft Services Agreement contains binding arbitration and class action waiver terms that apply"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents (or businesses with principal place of business in the US)",
+   "evidence": [
+    {
+     "line": 1048,
+     "quote": "of Business Is In) the United States. We hope we never have a dispute, but if we do, you and we agree"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 1050,
+     "quote": "agree to binding individual arbitration before the American Arbitration Association (\"AAA\") under"
+    },
+    {
+     "line": 1077,
+     "quote": "d. Arbitration Procedure. The AAA will conduct any arbitration under its Commercial Arbitration"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only",
+   "evidence": [
+    {
+     "line": 1090,
+     "quote": "The arbitrator may award declaratory or injunctive relief only to"
+    },
+    {
+     "line": 1091,
+     "quote": "you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 1061,
+     "quote": "tort, statute, or regulation, except disputes relating to the enforcement or validity of your, your"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1072,
+     "quote": "c. Small Claims Court Option. Instead of sending a Notice of Dispute, either you or we may sue the"
+    },
+    {
+     "line": 1073,
+     "quote": "other party in small claims court seeking only individualized relief"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "IP disputes (enforcement or validity of either party's or its licensors' IP rights) are outside 'dispute' and go to court, either party; small claims either party",
+   "evidence": [
+    {
+     "line": 1057,
+     "quote": "a. Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 1062,
+     "quote": "licensors’, our, or our licensors’ intellectual property rights."
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 1057,
+     "quote": "a. Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 1062,
+     "quote": "licensors’, our, or our licensors’ intellectual property rights."
+    }
+   ]
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": [
+    {
+     "line": 1127,
+     "quote": "f. Rejecting Future Arbitration Changes. You may reject any change we make to section 15 (except"
+    },
+    {
+     "line": 1128,
+     "quote": "address changes) by personally signing and sending us notice within 30 days of the change by U.S."
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "NA (no opt-out of arbitration; s.15.f lets user reject future changes to s.15 within 30 days by signed U.S. Mail notice)",
+   "evidence": [
+    {
+     "line": 1127,
+     "quote": "f. Rejecting Future Arbitration Changes. You may reject any change we make to section 15 (except"
+    },
+    {
+     "line": 1128,
+     "quote": "address changes) by personally signing and sending us notice within 30 days of the change by U.S."
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1053,
+     "quote": "under the FAA. Class action lawsuits, class-wide arbitrations, private attorney-general actions,"
+    },
+    {
+     "line": 1054,
+     "quote": "requests for public injunctions, and any other proceeding or request for relief where someone acts"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1051,
+     "quote": "the Federal Arbitration Act (\"FAA\"), and not to sue in court in front of a judge or jury."
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1099,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers, and if you"
+    },
+    {
+     "line": 1102,
+     "quote": "the AAA’s Mass Arbitration Supplementary Rules in effect when the Demand for Arbitration is filed,"
+    },
+    {
+     "line": 1103,
+     "quote": "as modified by this section 15, will apply to Related Cases. Related Cases may only be filed in"
+    },
+    {
+     "line": 1104,
+     "quote": "batches of up to 50 individual arbitrations at a time"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "Related Cases (24+ similar claims, same/coordinating lawyers): AAA Mass Arbitration Supplementary Rules as modified; batches of up to 50 (25 picked per side), next batch only after first resolved",
+   "evidence": [
+    {
+     "line": 1099,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers, and if you"
+    },
+    {
+     "line": 1102,
+     "quote": "the AAA’s Mass Arbitration Supplementary Rules in effect when the Demand for Arbitration is filed,"
+    },
+    {
+     "line": 1103,
+     "quote": "as modified by this section 15, will apply to Related Cases. Related Cases may only be filed in"
+    },
+    {
+     "line": 1104,
+     "quote": "batches of up to 50 individual arbitrations at a time"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "Requests for public injunctions are not allowed; a court enforces that prohibition. If a court holds part of s.15 unenforceable, a public injunction request is litigated in court only after the arbitrator rules on liability and individual relief.",
+   "evidence": [
+    {
+     "line": 1095,
+     "quote": "individualized Notice of Dispute and Demand for Arbitration forms); (iii) to enforce the prohibition"
+    },
+    {
+     "line": 1096,
+     "quote": "on class, representative, private attorney-general, or combined actions or proceedings, or public"
+    },
+    {
+     "line": 1134,
+     "quote": "as a request for a public injunction remedy, in which case the arbitrator issues an award on liability"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 1049,
+     "quote": "to try for 60 days, upon receipt of a Notice of Dispute, to resolve it informally."
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "Laws of the US state where the user lives (FAA governs arbitration provisions)",
+   "evidence": [
+    {
+     "line": 481,
+     "quote": "business is in) the United States, the laws of the state where you live (or, if a business, where your"
+    },
+    {
+     "line": 482,
+     "quote": "principal place of business is located) govern all claims, regardless of conflict of laws principles"
+    }
+   ]
+  },
+  "forum": {
+   "code": "State or federal courts in King County, Washington (exclusive) for disputes not heard in arbitration or small claims; small claims in user's county",
+   "evidence": [
+    {
+     "line": 484,
+     "quote": "consent to the exclusive jurisdiction and venue of the state or federal courts in King County, Washington,"
+    },
+    {
+     "line": 485,
+     "quote": "for all disputes arising out of or relating to these Terms or the Services that are not heard in arbitration or"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none in this (US-localized) text: s.11 and s.15 address only US residents; non-US users' law and forum are not stated. Only the separate Standard Application License Terms for Store apps say the law of the user's country applies outside the US and Canada.",
+   "evidence": [
+    {
+     "line": 480,
+     "quote": "11. Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of"
+    },
+    {
+     "line": 1310,
+     "quote": "b. Outside the United States and Canada. If you acquired the application in any other"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-individual-relief-only",
+   "evidence": [
+    {
+     "line": 1091,
+     "quote": "you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 1005,
+     "quote": "r. Copilot AI Experiences. Your use of Copilot AI Experiences (except Copilot with commercial data"
+    },
+    {
+     "line": 1006,
+     "quote": "protection) is governed by the supplemental terms and conditions under which you obtained those"
+    }
+   ]
+  },
+  "halt_note": {
+   "code": "A US user must arbitrate individually; the arbitrator may grant injunctive relief only to that user and not relief affecting non-parties, and public injunction requests are barred (court only if the bar is held unenforceable, after arbitration). Only IP-enforcement/validity disputes and individualized small claims escape arbitration, so a court order halting a model for everyone is open only via an IP claim in King County courts; non-US users' route is not stated in this text.",
+   "evidence": [
+    {
+     "line": 1091,
+     "quote": "you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 1005,
+     "quote": "r. Copilot AI Experiences. Your use of Copilot AI Experiences (except Copilot with commercial data"
+    },
+    {
+     "line": 1006,
+     "quote": "protection) is governed by the supplemental terms and conditions under which you obtained those"
+    }
+   ]
+  },
+  "notes": "Adds AAA Mass Arbitration Supplementary Rules for Related Cases and restructures fees (fee reimbursement now excludes Related Cases). Copilot AI Experiences now governed by separate supplemental Copilot Terms of Use 'together with these Terms'; those terms were not coded here."
+ },
+ {
+  "record_id": "ms-terms-20250930",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 1027,
+     "quote": "15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place of"
+    },
+    {
+     "line": 14,
+     "quote": "The Microsoft Services Agreement contains binding arbitration and class action waiver terms that apply to U.S."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents (or businesses with principal place of business in the US)",
+   "evidence": [
+    {
+     "line": 1028,
+     "quote": "Business Is In) the United States. We hope we never have a dispute, but if we do, you and we agree to try for 60"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 1030,
+     "quote": "individual arbitration before the American Arbitration Association (\"AAA\") under the Federal Arbitration"
+    },
+    {
+     "line": 1057,
+     "quote": "d. Arbitration Procedure. The AAA will conduct any arbitration under its Commercial Arbitration Rules (or if"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only",
+   "evidence": [
+    {
+     "line": 1068,
+     "quote": "as a court could. The arbitrator may award declaratory or injunctive relief only to you individually to"
+    },
+    {
+     "line": 1069,
+     "quote": "satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 1042,
+     "quote": "disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1053,
+     "quote": "c. Small Claims Court Option. Instead of sending a Notice of Dispute, either you or we may sue the other"
+    },
+    {
+     "line": 1054,
+     "quote": "party in small claims court seeking only individualized relief"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "IP disputes (enforcement or validity of either party's or its licensors' IP rights) are outside 'dispute' and go to court, either party; small claims either party",
+   "evidence": [
+    {
+     "line": 1038,
+     "quote": "a. Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 1042,
+     "quote": "disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 1038,
+     "quote": "a. Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 1042,
+     "quote": "disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": [
+    {
+     "line": 1102,
+     "quote": "f. Rejecting Future Arbitration Changes. You may reject any change we make to section 15 (except address"
+    },
+    {
+     "line": 1103,
+     "quote": "changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail to the"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "NA (no opt-out of arbitration; s.15.f lets user reject future changes to s.15 within 30 days by signed U.S. Mail notice)",
+   "evidence": [
+    {
+     "line": 1102,
+     "quote": "f. Rejecting Future Arbitration Changes. You may reject any change we make to section 15 (except address"
+    },
+    {
+     "line": 1103,
+     "quote": "changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail to the"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1032,
+     "quote": "arbitrator’s decision will be final except for a limited right of review under the FAA. Class action lawsuits, class-"
+    },
+    {
+     "line": 1033,
+     "quote": "wide arbitrations, private attorney-general actions, requests for public injunctions, and any other"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1031,
+     "quote": "Act (\"FAA\"), and not to sue in court in front of a judge or jury."
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1076,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers, and if you and those"
+    },
+    {
+     "line": 1080,
+     "quote": "Arbitration Supplementary Rules in effect when the Demand for Arbitration is filed, as modified by this"
+    },
+    {
+     "line": 1081,
+     "quote": "section 15, will apply to Related Cases. Related Cases may only be filed in batches of up to 50 individual"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "Related Cases (24+ similar claims, same/coordinating lawyers): AAA Mass Arbitration Supplementary Rules as modified; batches of up to 50 (25 picked per side), next batch only after first resolved",
+   "evidence": [
+    {
+     "line": 1076,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers, and if you and those"
+    },
+    {
+     "line": 1080,
+     "quote": "Arbitration Supplementary Rules in effect when the Demand for Arbitration is filed, as modified by this"
+    },
+    {
+     "line": 1081,
+     "quote": "section 15, will apply to Related Cases. Related Cases may only be filed in batches of up to 50 individual"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "Requests for public injunctions are not allowed; a court enforces that prohibition. If a court holds part of s.15 unenforceable, a public injunction request is litigated in court only after the arbitrator rules on liability and individual relief.",
+   "evidence": [
+    {
+     "line": 1073,
+     "quote": "Dispute and Demand for Arbitration forms); (iii) to enforce the prohibition on class, representative, private"
+    },
+    {
+     "line": 1074,
+     "quote": "attorney-general, or combined actions or proceedings, or public injunctive relief"
+    },
+    {
+     "line": 1109,
+     "quote": "injunction remedy, in which case the arbitrator issues an award on liability and individual relief before a court"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 1028,
+     "quote": "We hope we never have a dispute, but if we do, you and we agree to try for 60"
+    },
+    {
+     "line": 1029,
+     "quote": "days, upon receipt of a Notice of Dispute, to resolve it informally."
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "Laws of the US state where the user lives (FAA governs arbitration provisions)",
+   "evidence": [
+    {
+     "line": 461,
+     "quote": "is in) the United States, the laws of the state where you live (or, if a business, where your principal place of"
+    },
+    {
+     "line": 462,
+     "quote": "business is located) govern all claims, regardless of conflict of laws principles, except that the Federal Arbitration"
+    }
+   ]
+  },
+  "forum": {
+   "code": "State or federal courts in King County, Washington (exclusive) for disputes not heard in arbitration or small claims; small claims in user's county",
+   "evidence": [
+    {
+     "line": 463,
+     "quote": "You and we irrevocably consent to the exclusive jurisdiction and"
+    },
+    {
+     "line": 464,
+     "quote": "venue of the state or federal courts in King County, Washington, for all disputes arising out of or relating to these"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none in this (US-localized) text: s.11 and s.15 address only US residents; non-US users' law and forum are not stated. Only the separate Standard Application License Terms for Store apps say the law of the user's country applies outside the US and Canada.",
+   "evidence": [
+    {
+     "line": 460,
+     "quote": "11. Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of business"
+    },
+    {
+     "line": 1269,
+     "quote": "b. Outside the United States and Canada. If you acquired the application in any other country, the"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-individual-relief-only",
+   "evidence": [
+    {
+     "line": 1069,
+     "quote": "satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 948,
+     "quote": "r. Copilot AI Experiences. Your use of Copilot AI Experiences (except Copilot with commercial data"
+    },
+    {
+     "line": 949,
+     "quote": "protection) is governed by the supplemental terms and conditions under which you obtained those services"
+    }
+   ]
+  },
+  "halt_note": {
+   "code": "A US user must arbitrate individually; the arbitrator may grant injunctive relief only to that user and not relief affecting non-parties, and public injunction requests are barred (court only if the bar is held unenforceable, after arbitration). Only IP-enforcement/validity disputes and individualized small claims escape arbitration, so a court order halting a model for everyone is open only via an IP claim in King County courts; non-US users' route is not stated in this text.",
+   "evidence": [
+    {
+     "line": 1069,
+     "quote": "satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 948,
+     "quote": "r. Copilot AI Experiences. Your use of Copilot AI Experiences (except Copilot with commercial data"
+    },
+    {
+     "line": 949,
+     "quote": "protection) is governed by the supplemental terms and conditions under which you obtained those services"
+    }
+   ]
+  },
+  "notes": "Dispute-resolution text unchanged from 2024. Copilot AI Experiences governed by separate supplemental Copilot Terms of Use 'together with these Terms'; those terms were not coded here."
+ },
+ {
+  "record_id": "ms-terms",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 300,
+     "quote": "15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place of Business Is In) the United States."
+    },
+    {
+     "line": 8,
+     "quote": "binding arbitration and class action waiver terms that apply to U.S. residents"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents (or businesses with principal place of business in the US)",
+   "evidence": [
+    {
+     "line": 300,
+     "quote": "If You Live In (or, If a Business, Your Principal Place of Business Is In) the United States."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "JAMS",
+   "evidence": [
+    {
+     "line": 300,
+     "quote": "you and we agree to binding individual arbitration before JAMS under the Federal Arbitration Act (\"FAA\")"
+    },
+    {
+     "line": 304,
+     "quote": "JAMS will conduct any arbitration under its Comprehensive Arbitration Rules & Procedures."
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only",
+   "evidence": [
+    {
+     "line": 304,
+     "quote": "The arbitrator may award declaratory or injunctive relief only to you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 301,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property rights."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 303,
+     "quote": "Instead of sending a Notice of Dispute, either you or we may sue the other party in small claims court seeking only individualized relief"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "IP disputes (enforcement or validity of either party's or its licensors' IP rights) are outside 'dispute' and go to court, either party; small claims either party",
+   "evidence": [
+    {
+     "line": 301,
+     "quote": "a. Disputes Covered—Everything Except IP."
+    },
+    {
+     "line": 301,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property rights."
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 301,
+     "quote": "a. Disputes Covered—Everything Except IP."
+    },
+    {
+     "line": 301,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property rights."
+    }
+   ]
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": [
+    {
+     "line": 309,
+     "quote": "You may reject any change we make to section 15 (except address changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "NA (no opt-out of arbitration; s.15.f lets user reject future changes to s.15 within 30 days by signed U.S. Mail notice)",
+   "evidence": [
+    {
+     "line": 309,
+     "quote": "You may reject any change we make to section 15 (except address changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 300,
+     "quote": "Class action lawsuits, class-wide arbitrations, private attorney-general actions, requests for public injunctions, and any other proceeding or request for relief where someone acts in a representative capacity aren’t allowed."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 300,
+     "quote": "and not to sue in court in front of a judge or jury."
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 306,
+     "quote": "You and we agree that the JAMS Mass Arbitration Procedures and Guidelines in effect when the Demand for Arbitration is filed, as modified by this section 15, will apply to Related Cases."
+    },
+    {
+     "line": 306,
+     "quote": "after the first batch is completed, the parties must engage in a single mediation of all remaining Related Cases, and we will pay the mediation fee"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "Related Cases (24+ similar claims, same/coordinating lawyers): JAMS Mass Arbitration Procedures and Guidelines as modified; batches of up to 50 (25 picked per side), then a single mandatory mediation (provider pays) before each further batch",
+   "evidence": [
+    {
+     "line": 306,
+     "quote": "You and we agree that the JAMS Mass Arbitration Procedures and Guidelines in effect when the Demand for Arbitration is filed, as modified by this section 15, will apply to Related Cases."
+    },
+    {
+     "line": 306,
+     "quote": "after the first batch is completed, the parties must engage in a single mediation of all remaining Related Cases, and we will pay the mediation fee"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "Requests for public injunctions are not allowed; a court enforces that prohibition. If a court holds part of s.15 unenforceable, a public injunction request is litigated in court only after the arbitrator rules on liability and individual relief.",
+   "evidence": [
+    {
+     "line": 305,
+     "quote": "to enforce the prohibition on class, representative, private attorney-general, or combined actions or proceedings, or public injunctive relief"
+    },
+    {
+     "line": 310,
+     "quote": "such as a request for a public injunction remedy, in which case the arbitrator issues an award on liability and individual relief before a court considers that request"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 300,
+     "quote": "you and we agree to try for 60 days, upon receipt of a Notice of Dispute, to resolve it informally."
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "Laws of the US state where the user lives (FAA governs arbitration provisions)",
+   "evidence": [
+    {
+     "line": 148,
+     "quote": "the laws of the state where you live (or, if a business, where your principal place of business is located) govern all claims, regardless of conflict of laws principles"
+    }
+   ]
+  },
+  "forum": {
+   "code": "State or federal courts in King County, Washington (exclusive) for disputes not heard in arbitration or small claims; small claims in user's county",
+   "evidence": [
+    {
+     "line": 148,
+     "quote": "You and we irrevocably consent to the exclusive jurisdiction and venue of the state or federal courts in King County, Washington"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none in this (US-localized) text: s.11 and s.15 address only US residents; non-US users' law and forum are not stated. Only the separate Standard Application License Terms for Store apps say the law of the user's country applies outside the US and Canada.",
+   "evidence": [
+    {
+     "line": 148,
+     "quote": "Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of business is in) the United States"
+    },
+    {
+     "line": 373,
+     "quote": "Outside the United States and Canada. If you acquired the application in any other country, the laws of that country apply."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-individual-relief-only",
+   "evidence": [
+    {
+     "line": 304,
+     "quote": "but not relief that would affect non-parties."
+    },
+    {
+     "line": 276,
+     "quote": "Your use of Copilot is governed by the supplemental terms and conditions under which you obtained those services"
+    }
+   ]
+  },
+  "halt_note": {
+   "code": "A US user must arbitrate individually; the arbitrator may grant injunctive relief only to that user and not relief affecting non-parties, and public injunction requests are barred (court only if the bar is held unenforceable, after arbitration). Only IP-enforcement/validity disputes and individualized small claims escape arbitration, so a court order halting a model for everyone is open only via an IP claim in King County courts; non-US users' route is not stated in this text.",
+   "evidence": [
+    {
+     "line": 304,
+     "quote": "but not relief that would affect non-parties."
+    },
+    {
+     "line": 276,
+     "quote": "Your use of Copilot is governed by the supplemental terms and conditions under which you obtained those services"
+    }
+   ]
+  },
+  "notes": "Effective Sept 30, 2026: forum switched from AAA to JAMS (Comprehensive / Streamlined Rules) and mandatory provider-paid mediation added between mass-arbitration batches; FAA expressly governs s.15. Copilot governed by separate supplemental Copilot Terms of Use 'together with these Terms'; those terms were not coded here."
+ }
+]

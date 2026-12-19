@@ -1,0 +1,1024 @@
+[
+ {
+  "record_id": "ms-copilot-202302",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 21,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    },
+    {
+     "line": 5,
+     "quote": "as well as the Microsoft Services Agreement, which is incorporated by reference."
+    },
+    {
+     "line": 5,
+     "quote": "If there is any conflict between this Agreement and the Microsoft Services Agreement, the conflicting provision in this Agreement will control."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents / users with US principal place of business (by reference to MSA s.15)",
+   "evidence": [
+    {
+     "line": 21,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 21,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "US residents pointed to MSA s.15 binding arbitration and class action waiver; nothing stated for non-US users (no EU/UK/other regional dispute terms in this text)",
+   "evidence": [
+    {
+     "line": 21,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 21,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_note": "This text only gives US users notice that MSA section 15 requires binding arbitration with a class action waiver; it states nothing about injunctive relief, carve-outs or the scope of relief, so whether a court halt order is available depends entirely on the MSA, which is not in this text. Non-US users' forum is not stated.",
+  "notes": "Disputes handled by reference to another document: the Microsoft Services Agreement (MSA), section 15 ('Binding Arbitration and Class Action Waiver'), which this text incorporates. The Copilot text itself contains no arbitration, governing-law, venue or injunction terms; its conflict clause says the Copilot terms control over the MSA, but they say nothing on disputes, so MSA s.15 would govern. Bing Conversational Experiences and Image Creator Terms (Feb 2023). Copilot Enterprise users directed to separate terms (line 3)."
+ },
+ {
+  "record_id": "ms-copilot-202308",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 22,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    },
+    {
+     "line": 5,
+     "quote": "as well as the Microsoft Services Agreement, which is incorporated by reference."
+    },
+    {
+     "line": 5,
+     "quote": "If there is any conflict between this Agreement and the Microsoft Services Agreement, the conflicting provision in this Agreement will control."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents / users with US principal place of business (by reference to MSA s.15)",
+   "evidence": [
+    {
+     "line": 22,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 22,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "US residents pointed to MSA s.15 binding arbitration and class action waiver; nothing stated for non-US users (no EU/UK/other regional dispute terms in this text)",
+   "evidence": [
+    {
+     "line": 22,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 22,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_note": "This text only gives US users notice that MSA section 15 requires binding arbitration with a class action waiver; it states nothing about injunctive relief, carve-outs or the scope of relief, so whether a court halt order is available depends entirely on the MSA, which is not in this text. Non-US users' forum is not stated.",
+  "notes": "Disputes handled by reference to another document: the Microsoft Services Agreement (MSA), section 15 ('Binding Arbitration and Class Action Waiver'), which this text incorporates. The Copilot text itself contains no arbitration, governing-law, venue or injunction terms; its conflict clause says the Copilot terms control over the MSA, but they say nothing on disputes, so MSA s.15 would govern. Bing Conversational Experiences and Image Creator Terms (Aug 2023); dispute text unchanged from Feb 2023. Bing Chat Enterprise users directed to separate terms (line 3)."
+ },
+ {
+  "record_id": "ms-copilot-202401",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    },
+    {
+     "line": 5,
+     "quote": "the Microsoft Services Agreement, as well as the Image Creator from Designer Terms (to the extent applicable) which are both incorporated by reference"
+    },
+    {
+     "line": 5,
+     "quote": "the conflicting provision in this Agreement will control."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents / users with US principal place of business (by reference to MSA s.15)",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "US residents pointed to MSA s.15 binding arbitration and class action waiver; nothing stated for non-US users (no EU/UK/other regional dispute terms in this text)",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_note": "This text only gives US users notice that MSA section 15 requires binding arbitration with a class action waiver; it states nothing about injunctive relief, carve-outs or the scope of relief, so whether a court halt order is available depends entirely on the MSA, which is not in this text. Non-US users' forum is not stated.",
+  "notes": "Disputes handled by reference to another document: the Microsoft Services Agreement (MSA), section 15 ('Binding Arbitration and Class Action Waiver'), which this text incorporates. The Copilot text itself contains no arbitration, governing-law, venue or injunction terms; its conflict clause says the Copilot terms control over the MSA, but they say nothing on disputes, so MSA s.15 would govern. Copilot AI Experiences Terms (Jan 2024). Copilot Pro subscribers also governed by this Agreement and the MSA (line 26)."
+ },
+ {
+  "record_id": "ms-copilot-202407",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    },
+    {
+     "line": 5,
+     "quote": "the Microsoft Services Agreement, as well as the Image Creator from Designer Terms (to the extent applicable) which are both incorporated by reference"
+    },
+    {
+     "line": 5,
+     "quote": "the conflicting provision in this Agreement will control."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents / users with US principal place of business (by reference to MSA s.15)",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "US residents pointed to MSA s.15 binding arbitration and class action waiver; nothing stated for non-US users (no EU/UK/other regional dispute terms in this text)",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 24,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_note": "This text only gives US users notice that MSA section 15 requires binding arbitration with a class action waiver; it states nothing about injunctive relief, carve-outs or the scope of relief, so whether a court halt order is available depends entirely on the MSA, which is not in this text. Non-US users' forum is not stated.",
+  "notes": "Disputes handled by reference to another document: the Microsoft Services Agreement (MSA), section 15 ('Binding Arbitration and Class Action Waiver'), which this text incorporates. The Copilot text itself contains no arbitration, governing-law, venue or injunction terms; its conflict clause says the Copilot terms control over the MSA, but they say nothing on disputes, so MSA s.15 would govern. Same dispute treatment as Jan 2024. Copilot Pro subscribers also governed by this Agreement and the MSA (line 26)."
+ },
+ {
+  "record_id": "ms-copilot-202410",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 25,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    },
+    {
+     "line": 5,
+     "quote": "the Microsoft Services Agreement, as well as the Image Creator Terms (to the extent applicable) which are both incorporated by reference"
+    },
+    {
+     "line": 5,
+     "quote": "the conflicting provision in this Agreement will control."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents / users with US principal place of business (by reference to MSA s.15)",
+   "evidence": [
+    {
+     "line": 25,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 25,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "US residents pointed to MSA s.15 binding arbitration and class action waiver; nothing stated for non-US users (no EU/UK/other regional dispute terms in this text)",
+   "evidence": [
+    {
+     "line": 25,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 25,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ]
+  },
+  "halt_note": "This text only gives US users notice that MSA section 15 requires binding arbitration with a class action waiver; it states nothing about injunctive relief, carve-outs or the scope of relief, so whether a court halt order is available depends entirely on the MSA, which is not in this text. Non-US users' forum is not stated.",
+  "notes": "Disputes handled by reference to another document: the Microsoft Services Agreement (MSA), section 15 ('Binding Arbitration and Class Action Waiver'), which this text incorporates. The Copilot text itself contains no arbitration, governing-law, venue or injunction terms; its conflict clause says the Copilot terms control over the MSA, but they say nothing on disputes, so MSA s.15 would govern. Same dispute treatment as Jan/Jul 2024. Copilot Pro subscribers also governed by this Agreement and the MSA (line 27)."
+ },
+ {
+  "record_id": "ms-copilot-202510",
+  "arb_required": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 70,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    },
+    {
+     "line": 71,
+     "quote": "you’re still agreeing to the Microsoft Services Agreement by using Copilot"
+    },
+    {
+     "line": 20,
+     "quote": "Copilot is a Service under that Agreement."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "none stated",
+   "evidence": []
+  },
+  "halt_by_individual": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 70,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    },
+    {
+     "line": 71,
+     "quote": "you’re still agreeing to the Microsoft Services Agreement by using Copilot"
+    },
+    {
+     "line": 20,
+     "quote": "Copilot is a Service under that Agreement."
+    },
+    {
+     "line": 76,
+     "quote": "If any of the language in those other agreements conflicts with the language in these Terms, the language in these Terms controls."
+    }
+   ]
+  },
+  "halt_note": "The text contains no dispute-resolution, arbitration, governing-law or forum terms at all, and unlike earlier and later versions it carries no US arbitration notice; it only incorporates the Microsoft Services Agreement. Coded 'not stated' (outside the codebook's halt list) because silence cannot be coded as arbitration or as court access.",
+  "notes": "Disputes handled, if at all, by reference to another document: the Microsoft Services Agreement, which users agree to by using Copilot (even without an account). This version drops the 'please read the binding arbitration clause' notice present in Feb 2023 to Oct 2024 versions and restored in the Aug 2026 current version. Oct 2025 plain-language rewrite. Merchant disputes for Copilot shopping must be taken to the Merchant (line 51)."
+ },
+ {
+  "record_id": "ms-copilot-202606",
+  "arb_required": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    },
+    {
+     "line": 77,
+     "quote": "you’re still agreeing to the Microsoft Services Agreement by using Copilot"
+    },
+    {
+     "line": 20,
+     "quote": "Copilot is a Service under that Agreement."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "none stated",
+   "evidence": []
+  },
+  "halt_by_individual": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    },
+    {
+     "line": 77,
+     "quote": "you’re still agreeing to the Microsoft Services Agreement by using Copilot"
+    },
+    {
+     "line": 20,
+     "quote": "Copilot is a Service under that Agreement."
+    },
+    {
+     "line": 82,
+     "quote": "If any of the language in those other agreements conflicts with the language in these Terms, the language in these Terms controls."
+    }
+   ]
+  },
+  "halt_note": "The text contains no dispute-resolution, arbitration, governing-law or forum terms at all, and unlike earlier and later versions it carries no US arbitration notice; it only incorporates the Microsoft Services Agreement. Coded 'not stated' (outside the codebook's halt list) because silence cannot be coded as arbitration or as court access.",
+  "notes": "Disputes handled, if at all, by reference to another document: the Microsoft Services Agreement, which users agree to by using Copilot (even without an account). This version drops the 'please read the binding arbitration clause' notice present in Feb 2023 to Oct 2024 versions and restored in the Aug 2026 current version. June 2026 version. Merchant disputes for Copilot shopping must be taken to the Merchant (line 57)."
+ },
+ {
+  "record_id": "ms-copilot",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 1,
+     "quote": "If you live in (or your principal place of business is in) the United States, please read the binding arbitration clause and class action waiver in section 15 of the Microsoft Services Agreement."
+    },
+    {
+     "line": 84,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    },
+    {
+     "line": 88,
+     "quote": "If any of the language in those other agreements conflicts with the language in these Terms, the language in these Terms controls."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "US residents / users with US principal place of business (by reference to MSA s.15)",
+   "evidence": [
+    {
+     "line": 1,
+     "quote": "If you live in (or your principal place of business is in) the United States, please read the binding arbitration clause and class action waiver in section 15 of the Microsoft Services Agreement."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 1,
+     "quote": "If you live in (or your principal place of business is in) the United States, please read the binding arbitration clause and class action waiver in section 15 of the Microsoft Services Agreement."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "US residents pointed to MSA s.15 binding arbitration and class action waiver; nothing stated for non-US users (no EU/UK/other regional dispute terms in this text)",
+   "evidence": [
+    {
+     "line": 1,
+     "quote": "If you live in (or your principal place of business is in) the United States, please read the binding arbitration clause and class action waiver in section 15 of the Microsoft Services Agreement."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 1,
+     "quote": "If you live in (or your principal place of business is in) the United States, please read the binding arbitration clause and class action waiver in section 15 of the Microsoft Services Agreement."
+    }
+   ]
+  },
+  "halt_note": "This text only gives US users notice that MSA section 15 requires binding arbitration with a class action waiver; it states nothing about injunctive relief, carve-outs or the scope of relief, so whether a court halt order is available depends entirely on the MSA, which is not in this text. Non-US users' forum is not stated.",
+  "notes": "Disputes handled by reference to another document: the Microsoft Services Agreement (MSA), section 15 ('Binding Arbitration and Class Action Waiver'), which this text incorporates. The Copilot text itself contains no arbitration, governing-law, venue or injunction terms; its conflict clause says the Copilot terms control over the MSA, but they say nothing on disputes, so MSA s.15 would govern. Current version effective August 18, 2026 (line 4). The US arbitration notice returns as the first line after being absent in the Oct 2025 and June 2026 versions. These terms do not apply to users signing in with a work, school or organizational (Entra) account (lines 6, 19). Merchant disputes must be taken to the Merchant (line 66)."
+ },
+ {
+  "record_id": "ms-index",
+  "arb_required": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 13,
+     "quote": "In the “Binding Arbitration and Class Action Waiver” section, for arbitrations initiated after this version of the Microsoft Services Agreement becomes effective"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "JAMS",
+   "evidence": [
+    {
+     "line": 13,
+     "quote": "for arbitrations initiated after this version of the Microsoft Services Agreement becomes effective, the arbitration provider will be JAMS, rather than the American Arbitration Association (“AAA”)."
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 13,
+     "quote": "In the “Binding Arbitration and Class Action Waiver” section, for arbitrations initiated after this version of the Microsoft Services Agreement becomes effective"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 13,
+     "quote": "after each batch of Related Cases is resolved, the parties must engage in a single mediation of remaining Related Cases and that we will pay the mediation fee."
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "Related Cases (defined in MSA s.15) resolved in batches; after each batch, single mediation of remaining Related Cases with Microsoft paying the mediation fee",
+   "evidence": [
+    {
+     "line": 13,
+     "quote": "after each batch of Related Cases is resolved, the parties must engage in a single mediation of remaining Related Cases and that we will pay the mediation fee."
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Federal Arbitration Act governs section 15 (procedural and substantive); otherwise not stated",
+   "evidence": [
+    {
+     "line": 13,
+     "quote": "we’ve confirmed that the procedural and substantive provisions of the Federal Arbitration Act govern section 15, including its enforcement."
+    }
+   ]
+  },
+  "forum": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "regional_exceptions": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 13,
+     "quote": "In the “Binding Arbitration and Class Action Waiver” section, for arbitrations initiated after this version of the Microsoft Services Agreement becomes effective"
+    }
+   ]
+  },
+  "halt_note": "The summary confirms the MSA has a binding arbitration and class action waiver section but says nothing about who it binds, injunctive relief or carve-outs, so the scope of available relief is not stated here.",
+  "notes": "Not a contract version: this is Microsoft's summary of changes to the Microsoft Services Agreement (Sept 30, 2026 and Sept 30, 2025 updates). It describes MSA s.15, which the Copilot terms incorporate. Key change effective Sept 30, 2026: arbitration provider switches from AAA to JAMS for newly initiated arbitrations (AAA applied before), new mandatory mediation after each batch of Related Cases (mass-arbitration handling, Microsoft pays mediation fee), and FAA confirmed to govern s.15. The 2025 summary lists no arbitration changes. Line 12: the MSA 'Copilot' section was renamed and the versions of Copilot subject to the MSA clarified. The full MSA text, including s.15, is not in this packet, so these codes cover only what the summary says."
+ }
+]

@@ -1,0 +1,20 @@
+case,compact,three_buyers,largest_buyer
+"Middle values, panel A (Figure 5A)",64.58,19.75,5.10
+"Panel B, few pretraining documents (d = 0.1)",48.25,3.09,0.75
+"Narrow loyalty, panel A",50.99,19.65,5.09
+"Narrow loyalty, panel B",7.48,2.81,0.73
+"No buy-off (b = b_big = 0), state order kept",64.58,44.77,25.50
+"No buy-off and no state order",66.58,46.16,26.29
+"Buy-off easier (b 0.9, b_big 0.95)",64.58,7.30,1.28
+"Buy-off harder (b 0.5, b_big 0.6)",64.58,29.58,10.20
+"State order stops all holders in 3 of 10 (c_state 0.3)",46.61,14.25,3.68
+"Audit finds 4 in 10 (d and d2 = 0.4)",44.71,11.34,2.92
+"Panel confirms nothing its audit missed (d2 = 0)",50.92,19.65,5.09
+"Same, panel B",7.27,2.81,0.73
+"Three buyers pledged to sue every time (no buy-off, u = 1)",64.58,51.17,5.10
+"Same, narrow loyalty",50.99,50.92,5.09
+"Same, panel B",48.25,8.01,0.75
+"Narrow, 10 in 10,000 meet the area, each recognizes 5%",53.97,19.65,5.09
+"Narrow, 10 in 10,000 meet the area, each recognizes 20%",59.62,19.65,5.09
+"Same, panel B, recognizes 5%",16.40,2.81,0.73
+"Same, panel B, recognizes 20%",33.35,2.81,0.73

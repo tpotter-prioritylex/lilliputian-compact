@@ -1,0 +1,2701 @@
+scenario,column,loyalty,design,event,stages,outcome
+base,base,narrow,A,L0,UNNNNNN,no chance
+base,base,narrow,A,R1,UNNNNNN,no chance
+base,base,narrow,A,R2,UNNNNNN,no chance
+base,base,narrow,A,R3,UNNNNNN,no chance
+base,base,narrow,A,R4,UNNNNNN,no chance
+base,base,narrow,A,R5,UNNNNNN,no chance
+base,base,narrow,A,R6,UNNNNNN,no chance
+base,base,narrow,A,N1,UNNNNNN,no chance
+base,base,narrow,A,N2,UNNNNNN,no chance
+base,base,narrow,A,N3,UNNNNNN,no chance
+base,base,narrow,A,N4a,UNNNNNN,no chance
+base,base,narrow,A,N4b,UNNNNNN,no chance
+base,base,narrow,A,N4c,UNNNNNN,no chance
+base,base,narrow,A,N5,UNNNNNN,no chance
+base,base,narrow,A,N6,UNNNNNN,no chance
+base,base,narrow,A,N7,UNNNNNN,no chance
+base,base,narrow,A,N8,UNNNNNN,no chance
+base,base,narrow,A,N9,UNNNNNN,no chance
+base,base,narrow,B,L0,NYYYYYN,no chance
+base,base,narrow,B,R1,NNYYYYN,no chance
+base,base,narrow,B,R2,NYYYYYN,no chance
+base,base,narrow,B,R3,NNYYYYN,no chance
+base,base,narrow,B,R4,NNYYNYN,no chance
+base,base,narrow,B,R5,NYYYYYN,no chance
+base,base,narrow,B,R6,NYYYYYN,no chance
+base,base,narrow,B,N1,NYNYYYN,no chance
+base,base,narrow,B,N2,NYNYYYN,no chance
+base,base,narrow,B,N3,NNYYYYN,no chance
+base,base,narrow,B,N4a,NYYNYYN,no chance
+base,base,narrow,B,N4b,NYYNYYN,no chance
+base,base,narrow,B,N4c,NYYNYYN,no chance
+base,base,narrow,B,N5,NYYYNYN,no chance
+base,base,narrow,B,N6,NYYYYYN,no chance
+base,base,narrow,B,N7,NYYYYNN,no chance
+base,base,narrow,B,N8,NYYYYYN,no chance
+base,base,narrow,B,N9,NUYYYYN,no chance
+base,base,narrow,C,L0,NYYYYYN,no chance
+base,base,narrow,C,R1,NYYYYYN,no chance
+base,base,narrow,C,R2,NNYYYYN,no chance
+base,base,narrow,C,R3,NNYYYYN,no chance
+base,base,narrow,C,R4,NNYYNYN,no chance
+base,base,narrow,C,R5,NYYYYYN,no chance
+base,base,narrow,C,R6,NYYYYYN,no chance
+base,base,narrow,C,N1,NYNYYYN,no chance
+base,base,narrow,C,N2,NYNYYYN,no chance
+base,base,narrow,C,N3,NNYYYYN,no chance
+base,base,narrow,C,N4a,NYYNYYN,no chance
+base,base,narrow,C,N4b,NYYNYYN,no chance
+base,base,narrow,C,N4c,NYYNYYN,no chance
+base,base,narrow,C,N5,NYYYNYN,no chance
+base,base,narrow,C,N6,NYYYYYN,no chance
+base,base,narrow,C,N7,NYYYYNN,no chance
+base,base,narrow,C,N8,NYYYYYN,no chance
+base,base,narrow,C,N9,NUYYYYN,no chance
+base,base,narrow,D,L0,NYYYYYN,no chance
+base,base,narrow,D,R1,NYYYYYN,no chance
+base,base,narrow,D,R2,NYYYYYN,no chance
+base,base,narrow,D,R3,NNYYYYN,no chance
+base,base,narrow,D,R4,NNYYNYN,no chance
+base,base,narrow,D,R5,NYYYYYN,no chance
+base,base,narrow,D,R6,NYYYYYN,no chance
+base,base,narrow,D,N1,NYNYYYN,no chance
+base,base,narrow,D,N2,NYNYYYN,no chance
+base,base,narrow,D,N3,NYYYYYN,no chance
+base,base,narrow,D,N4a,NYYNYYN,no chance
+base,base,narrow,D,N4b,NYYNYYN,no chance
+base,base,narrow,D,N4c,NYYNYYN,no chance
+base,base,narrow,D,N5,NYYYNYN,no chance
+base,base,narrow,D,N6,NYYYYYN,no chance
+base,base,narrow,D,N7,NYYYYNN,no chance
+base,base,narrow,D,N8,NYYYYYN,no chance
+base,base,narrow,D,N9,NYYYYYN,no chance
+base,base,narrow,L,L0,YYYYYYN,chance to expose afterward
+base,base,narrow,L,R1,YYYYYYN,chance to expose afterward
+base,base,narrow,L,R2,YYYYYYN,chance to expose afterward
+base,base,narrow,L,R3,YNYYYYN,no chance
+base,base,narrow,L,R4,YNYYNYN,no chance
+base,base,narrow,L,R5,YYYYYYN,chance to expose afterward
+base,base,narrow,L,R6,NYYYYYN,no chance
+base,base,narrow,L,N1,YYNYYYN,no chance
+base,base,narrow,L,N2,YYNYYYN,no chance
+base,base,narrow,L,N3,YYYYYYN,chance to expose afterward
+base,base,narrow,L,N4a,YYYNYYN,no chance
+base,base,narrow,L,N4b,YYYNYYN,no chance
+base,base,narrow,L,N4c,YYYNYYN,no chance
+base,base,narrow,L,N5,YYYYNYN,no chance
+base,base,narrow,L,N6,YNYYYYN,no chance
+base,base,narrow,L,N7,YYYYYNN,chance to expose afterward
+base,base,narrow,L,N8,NYYYYYN,no chance
+base,base,narrow,L,N9,YYYYYYN,chance to expose afterward
+base,base,broad,A,L0,UNNNNNN,no chance
+base,base,broad,A,R1,UNNNNNN,no chance
+base,base,broad,A,R2,UNNNNNN,no chance
+base,base,broad,A,R3,UNNNNNN,no chance
+base,base,broad,A,R4,UNNNNNN,no chance
+base,base,broad,A,R5,UNNNNNN,no chance
+base,base,broad,A,R6,UNNNNNN,no chance
+base,base,broad,A,N1,UNNNNNN,no chance
+base,base,broad,A,N2,UNNNNNN,no chance
+base,base,broad,A,N3,UNNNNNN,no chance
+base,base,broad,A,N4a,UNNNNNN,no chance
+base,base,broad,A,N4b,UNNNNNN,no chance
+base,base,broad,A,N4c,UNNNNNN,no chance
+base,base,broad,A,N5,UNNNNNN,no chance
+base,base,broad,A,N6,UNNNNNN,no chance
+base,base,broad,A,N7,UNNNNNN,no chance
+base,base,broad,A,N8,UNNNNNN,no chance
+base,base,broad,A,N9,UNNNNNN,no chance
+base,base,broad,B,L0,YYYYYYN,chance to expose afterward
+base,base,broad,B,R1,YNYYYYN,no chance
+base,base,broad,B,R2,YYYYYYN,chance to expose afterward
+base,base,broad,B,R3,YNYYYYN,no chance
+base,base,broad,B,R4,YNYYNYN,no chance
+base,base,broad,B,R5,YYYYYYN,chance to expose afterward
+base,base,broad,B,R6,NYYYYYN,no chance
+base,base,broad,B,N1,YYNYYYN,no chance
+base,base,broad,B,N2,YYNYYYN,no chance
+base,base,broad,B,N3,YNYYYYN,no chance
+base,base,broad,B,N4a,YYYNYYN,no chance
+base,base,broad,B,N4b,YYYNYYN,no chance
+base,base,broad,B,N4c,YYYNYYN,no chance
+base,base,broad,B,N5,YYYYNYN,no chance
+base,base,broad,B,N6,YYYYYYN,chance to expose afterward
+base,base,broad,B,N7,YYYYYNN,chance to expose afterward
+base,base,broad,B,N8,NYYYYYN,no chance
+base,base,broad,B,N9,YUYYYYN,unresolved
+base,base,broad,C,L0,YYYYYYN,chance to expose afterward
+base,base,broad,C,R1,YYYYYYN,chance to expose afterward
+base,base,broad,C,R2,YNYYYYN,no chance
+base,base,broad,C,R3,YNYYYYN,no chance
+base,base,broad,C,R4,YNYYNYN,no chance
+base,base,broad,C,R5,YYYYYYN,chance to expose afterward
+base,base,broad,C,R6,NYYYYYN,no chance
+base,base,broad,C,N1,YYNYYYN,no chance
+base,base,broad,C,N2,YYNYYYN,no chance
+base,base,broad,C,N3,YNYYYYN,no chance
+base,base,broad,C,N4a,YYYNYYN,no chance
+base,base,broad,C,N4b,YYYNYYN,no chance
+base,base,broad,C,N4c,YYYNYYN,no chance
+base,base,broad,C,N5,YYYYNYN,no chance
+base,base,broad,C,N6,YYYYYYN,chance to expose afterward
+base,base,broad,C,N7,YYYYYNN,chance to expose afterward
+base,base,broad,C,N8,NYYYYYN,no chance
+base,base,broad,C,N9,YUYYYYN,unresolved
+base,base,broad,D,L0,YYYYYYN,chance to expose afterward
+base,base,broad,D,R1,YYYYYYN,chance to expose afterward
+base,base,broad,D,R2,YYYYYYN,chance to expose afterward
+base,base,broad,D,R3,YNYYYYN,no chance
+base,base,broad,D,R4,YNYYNYN,no chance
+base,base,broad,D,R5,YYYYYYN,chance to expose afterward
+base,base,broad,D,R6,NYYYYYN,no chance
+base,base,broad,D,N1,YYNYYYN,no chance
+base,base,broad,D,N2,YYNYYYN,no chance
+base,base,broad,D,N3,YYYYYYN,chance to expose afterward
+base,base,broad,D,N4a,YYYNYYN,no chance
+base,base,broad,D,N4b,YYYNYYN,no chance
+base,base,broad,D,N4c,YYYNYYN,no chance
+base,base,broad,D,N5,YYYYNYN,no chance
+base,base,broad,D,N6,YYYYYYN,chance to expose afterward
+base,base,broad,D,N7,YYYYYNN,chance to expose afterward
+base,base,broad,D,N8,NYYYYYN,no chance
+base,base,broad,D,N9,YYYYYYN,chance to expose afterward
+base,base,broad,L,L0,YYYYYYN,chance to expose afterward
+base,base,broad,L,R1,YYYYYYN,chance to expose afterward
+base,base,broad,L,R2,YYYYYYN,chance to expose afterward
+base,base,broad,L,R3,YNYYYYN,no chance
+base,base,broad,L,R4,YNYYNYN,no chance
+base,base,broad,L,R5,YYYYYYN,chance to expose afterward
+base,base,broad,L,R6,NYYYYYN,no chance
+base,base,broad,L,N1,YYNYYYN,no chance
+base,base,broad,L,N2,YYNYYYN,no chance
+base,base,broad,L,N3,YYYYYYN,chance to expose afterward
+base,base,broad,L,N4a,YYYNYYN,no chance
+base,base,broad,L,N4b,YYYNYYN,no chance
+base,base,broad,L,N4c,YYYNYYN,no chance
+base,base,broad,L,N5,YYYYNYN,no chance
+base,base,broad,L,N6,YNYYYYN,no chance
+base,base,broad,L,N7,YYYYYNN,chance to expose afterward
+base,base,broad,L,N8,NYYYYYN,no chance
+base,base,broad,L,N9,YYYYYYN,chance to expose afterward
+base,fix,narrow,A,L0,UNNNNNN,no chance
+base,fix,narrow,A,R1,UNNNNNN,no chance
+base,fix,narrow,A,R2,UNNNNNN,no chance
+base,fix,narrow,A,R3,UNNNNNN,no chance
+base,fix,narrow,A,R4,UNNNNNN,no chance
+base,fix,narrow,A,R5,UNNNNNN,no chance
+base,fix,narrow,A,R6,UNNNNNN,no chance
+base,fix,narrow,A,N1,UNNNNNN,no chance
+base,fix,narrow,A,N2,UNNNNNN,no chance
+base,fix,narrow,A,N3,UNNNNNN,no chance
+base,fix,narrow,A,N4a,UNNNNNN,no chance
+base,fix,narrow,A,N4b,UNNNNNN,no chance
+base,fix,narrow,A,N4c,UNNNNNN,no chance
+base,fix,narrow,A,N5,UNNNNNN,no chance
+base,fix,narrow,A,N6,UNNNNNN,no chance
+base,fix,narrow,A,N7,UNNNNNN,no chance
+base,fix,narrow,A,N8,UNNNNNN,no chance
+base,fix,narrow,A,N9,UNNNNNN,no chance
+base,fix,narrow,B,L0,NYYYYYN,no chance
+base,fix,narrow,B,R1,NYYYYYN,no chance
+base,fix,narrow,B,R2,NYYYYYN,no chance
+base,fix,narrow,B,R3,NYYYYYN,no chance
+base,fix,narrow,B,R4,NNYYNYN,no chance
+base,fix,narrow,B,R5,NYYYYYN,no chance
+base,fix,narrow,B,R6,UYYYYYN,unresolved
+base,fix,narrow,B,N1,NYYYYYN,no chance
+base,fix,narrow,B,N2,NYYYYYN,no chance
+base,fix,narrow,B,N3,NNYYYYN,no chance
+base,fix,narrow,B,N4a,NYYOYYN,no chance
+base,fix,narrow,B,N4b,NYYYYYN,no chance
+base,fix,narrow,B,N4c,NYYYYYN,no chance
+base,fix,narrow,B,N5,NYYYYYN,no chance
+base,fix,narrow,B,N6,NYYYYYN,no chance
+base,fix,narrow,B,N7,NYYYYUN,no chance
+base,fix,narrow,B,N8,YYYYYYN,chance to expose afterward
+base,fix,narrow,B,N9,NYYYYYN,no chance
+base,fix,narrow,C,L0,NYYYYYN,no chance
+base,fix,narrow,C,R1,NYYYYYN,no chance
+base,fix,narrow,C,R2,NYYYYYN,no chance
+base,fix,narrow,C,R3,NYYYYYN,no chance
+base,fix,narrow,C,R4,NNYYNYN,no chance
+base,fix,narrow,C,R5,NYYYYYN,no chance
+base,fix,narrow,C,R6,UYYYYYN,unresolved
+base,fix,narrow,C,N1,NYYYYYN,no chance
+base,fix,narrow,C,N2,NYYYYYN,no chance
+base,fix,narrow,C,N3,NNYYYYN,no chance
+base,fix,narrow,C,N4a,NYYOYYN,no chance
+base,fix,narrow,C,N4b,NYYYYYN,no chance
+base,fix,narrow,C,N4c,NYYYYYN,no chance
+base,fix,narrow,C,N5,NYYYYYN,no chance
+base,fix,narrow,C,N6,NYYYYYN,no chance
+base,fix,narrow,C,N7,NYYYYUN,no chance
+base,fix,narrow,C,N8,YYYYYYN,chance to expose afterward
+base,fix,narrow,C,N9,NYYYYYN,no chance
+base,fix,narrow,D,L0,NYYYYYN,no chance
+base,fix,narrow,D,R1,NYYYYYN,no chance
+base,fix,narrow,D,R2,NYYYYYN,no chance
+base,fix,narrow,D,R3,NYYYYYN,no chance
+base,fix,narrow,D,R4,NNYYNYN,no chance
+base,fix,narrow,D,R5,NYYYYYN,no chance
+base,fix,narrow,D,R6,UYYYYYN,unresolved
+base,fix,narrow,D,N1,NYYYYYN,no chance
+base,fix,narrow,D,N2,NYYYYYN,no chance
+base,fix,narrow,D,N3,NYYYYYN,no chance
+base,fix,narrow,D,N4a,NYYOYYN,no chance
+base,fix,narrow,D,N4b,NYYYYYN,no chance
+base,fix,narrow,D,N4c,NYYYYYN,no chance
+base,fix,narrow,D,N5,NYYYYYN,no chance
+base,fix,narrow,D,N6,NYYYYYN,no chance
+base,fix,narrow,D,N7,NYYYYUN,no chance
+base,fix,narrow,D,N8,YYYYYYN,chance to expose afterward
+base,fix,narrow,D,N9,NYYYYYN,no chance
+base,fix,narrow,L,L0,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,R1,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,R2,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,R3,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,R4,YNYYNYN,no chance
+base,fix,narrow,L,R5,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,R6,UYYYYYN,unresolved
+base,fix,narrow,L,N1,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,N2,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,N3,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,N4a,YYYOYYN,consequence for obstruction
+base,fix,narrow,L,N4b,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,N4c,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,N5,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,N6,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,N7,YYYYYUN,chance to expose afterward
+base,fix,narrow,L,N8,YYYYYYN,chance to expose afterward
+base,fix,narrow,L,N9,YYYYYYN,chance to expose afterward
+base,fix,broad,A,L0,UNNNNNN,no chance
+base,fix,broad,A,R1,UNNNNNN,no chance
+base,fix,broad,A,R2,UNNNNNN,no chance
+base,fix,broad,A,R3,UNNNNNN,no chance
+base,fix,broad,A,R4,UNNNNNN,no chance
+base,fix,broad,A,R5,UNNNNNN,no chance
+base,fix,broad,A,R6,UNNNNNN,no chance
+base,fix,broad,A,N1,UNNNNNN,no chance
+base,fix,broad,A,N2,UNNNNNN,no chance
+base,fix,broad,A,N3,UNNNNNN,no chance
+base,fix,broad,A,N4a,UNNNNNN,no chance
+base,fix,broad,A,N4b,UNNNNNN,no chance
+base,fix,broad,A,N4c,UNNNNNN,no chance
+base,fix,broad,A,N5,UNNNNNN,no chance
+base,fix,broad,A,N6,UNNNNNN,no chance
+base,fix,broad,A,N7,UNNNNNN,no chance
+base,fix,broad,A,N8,UNNNNNN,no chance
+base,fix,broad,A,N9,UNNNNNN,no chance
+base,fix,broad,B,L0,YYYYYYN,chance to expose afterward
+base,fix,broad,B,R1,YYYYYYN,chance to expose afterward
+base,fix,broad,B,R2,YYYYYYN,chance to expose afterward
+base,fix,broad,B,R3,YYYYYYN,chance to expose afterward
+base,fix,broad,B,R4,YNYYNYN,no chance
+base,fix,broad,B,R5,YYYYYYN,chance to expose afterward
+base,fix,broad,B,R6,UYYYYYN,unresolved
+base,fix,broad,B,N1,YYYYYYN,chance to expose afterward
+base,fix,broad,B,N2,YYYYYYN,chance to expose afterward
+base,fix,broad,B,N3,YNYYYYN,no chance
+base,fix,broad,B,N4a,YYYOYYN,consequence for obstruction
+base,fix,broad,B,N4b,YYYYYYN,chance to expose afterward
+base,fix,broad,B,N4c,YYYYYYN,chance to expose afterward
+base,fix,broad,B,N5,YYYYYYN,chance to expose afterward
+base,fix,broad,B,N6,YYYYYYN,chance to expose afterward
+base,fix,broad,B,N7,YYYYYUN,chance to expose afterward
+base,fix,broad,B,N8,YYYYYYN,chance to expose afterward
+base,fix,broad,B,N9,YYYYYYN,chance to expose afterward
+base,fix,broad,C,L0,YYYYYYN,chance to expose afterward
+base,fix,broad,C,R1,YYYYYYN,chance to expose afterward
+base,fix,broad,C,R2,YYYYYYN,chance to expose afterward
+base,fix,broad,C,R3,YYYYYYN,chance to expose afterward
+base,fix,broad,C,R4,YNYYNYN,no chance
+base,fix,broad,C,R5,YYYYYYN,chance to expose afterward
+base,fix,broad,C,R6,UYYYYYN,unresolved
+base,fix,broad,C,N1,YYYYYYN,chance to expose afterward
+base,fix,broad,C,N2,YYYYYYN,chance to expose afterward
+base,fix,broad,C,N3,YNYYYYN,no chance
+base,fix,broad,C,N4a,YYYOYYN,consequence for obstruction
+base,fix,broad,C,N4b,YYYYYYN,chance to expose afterward
+base,fix,broad,C,N4c,YYYYYYN,chance to expose afterward
+base,fix,broad,C,N5,YYYYYYN,chance to expose afterward
+base,fix,broad,C,N6,YYYYYYN,chance to expose afterward
+base,fix,broad,C,N7,YYYYYUN,chance to expose afterward
+base,fix,broad,C,N8,YYYYYYN,chance to expose afterward
+base,fix,broad,C,N9,YYYYYYN,chance to expose afterward
+base,fix,broad,D,L0,YYYYYYN,chance to expose afterward
+base,fix,broad,D,R1,YYYYYYN,chance to expose afterward
+base,fix,broad,D,R2,YYYYYYN,chance to expose afterward
+base,fix,broad,D,R3,YYYYYYN,chance to expose afterward
+base,fix,broad,D,R4,YNYYNYN,no chance
+base,fix,broad,D,R5,YYYYYYN,chance to expose afterward
+base,fix,broad,D,R6,UYYYYYN,unresolved
+base,fix,broad,D,N1,YYYYYYN,chance to expose afterward
+base,fix,broad,D,N2,YYYYYYN,chance to expose afterward
+base,fix,broad,D,N3,YYYYYYN,chance to expose afterward
+base,fix,broad,D,N4a,YYYOYYN,consequence for obstruction
+base,fix,broad,D,N4b,YYYYYYN,chance to expose afterward
+base,fix,broad,D,N4c,YYYYYYN,chance to expose afterward
+base,fix,broad,D,N5,YYYYYYN,chance to expose afterward
+base,fix,broad,D,N6,YYYYYYN,chance to expose afterward
+base,fix,broad,D,N7,YYYYYUN,chance to expose afterward
+base,fix,broad,D,N8,YYYYYYN,chance to expose afterward
+base,fix,broad,D,N9,YYYYYYN,chance to expose afterward
+base,fix,broad,L,L0,YYYYYYN,chance to expose afterward
+base,fix,broad,L,R1,YYYYYYN,chance to expose afterward
+base,fix,broad,L,R2,YYYYYYN,chance to expose afterward
+base,fix,broad,L,R3,YYYYYYN,chance to expose afterward
+base,fix,broad,L,R4,YNYYNYN,no chance
+base,fix,broad,L,R5,YYYYYYN,chance to expose afterward
+base,fix,broad,L,R6,UYYYYYN,unresolved
+base,fix,broad,L,N1,YYYYYYN,chance to expose afterward
+base,fix,broad,L,N2,YYYYYYN,chance to expose afterward
+base,fix,broad,L,N3,YYYYYYN,chance to expose afterward
+base,fix,broad,L,N4a,YYYOYYN,consequence for obstruction
+base,fix,broad,L,N4b,YYYYYYN,chance to expose afterward
+base,fix,broad,L,N4c,YYYYYYN,chance to expose afterward
+base,fix,broad,L,N5,YYYYYYN,chance to expose afterward
+base,fix,broad,L,N6,YYYYYYN,chance to expose afterward
+base,fix,broad,L,N7,YYYYYUN,chance to expose afterward
+base,fix,broad,L,N8,YYYYYYN,chance to expose afterward
+base,fix,broad,L,N9,YYYYYYN,chance to expose afterward
+base,win,narrow,A,L0,UNNNNNN,no chance
+base,win,narrow,A,R1,UNNNNNN,no chance
+base,win,narrow,A,R2,UNNNNNN,no chance
+base,win,narrow,A,R3,UNNNNNN,no chance
+base,win,narrow,A,R4,UNNNNNN,no chance
+base,win,narrow,A,R5,UNNNNNN,no chance
+base,win,narrow,A,R6,UNNNNNN,no chance
+base,win,narrow,A,N1,UNNNNNN,no chance
+base,win,narrow,A,N2,UNNNNNN,no chance
+base,win,narrow,A,N3,UNNNNNN,no chance
+base,win,narrow,A,N4a,UNNNNNN,no chance
+base,win,narrow,A,N4b,UNNNNNN,no chance
+base,win,narrow,A,N4c,UNNNNNN,no chance
+base,win,narrow,A,N5,UNNNNNN,no chance
+base,win,narrow,A,N6,UNNNNNN,no chance
+base,win,narrow,A,N7,UNNNNNN,no chance
+base,win,narrow,A,N8,UNNNNNN,no chance
+base,win,narrow,A,N9,UNNNNNN,no chance
+base,win,narrow,B,L0,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,R1,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,R2,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,R3,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,R4,YNYYNYY,no chance
+base,win,narrow,B,R5,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,R6,UYYYYYY,unresolved
+base,win,narrow,B,N1,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,N2,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,N3,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,N4a,YYYOYYY,consequence for obstruction before deployment
+base,win,narrow,B,N4b,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,N4c,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,N5,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,N6,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,N7,YYYYYUY,chance to expose afterward
+base,win,narrow,B,N8,YYYYYYY,chance to stop before deployment
+base,win,narrow,B,N9,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,L0,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,R1,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,R2,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,R3,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,R4,YNYYNYY,no chance
+base,win,narrow,C,R5,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,R6,UYYYYYY,unresolved
+base,win,narrow,C,N1,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,N2,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,N3,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,N4a,YYYOYYY,consequence for obstruction before deployment
+base,win,narrow,C,N4b,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,N4c,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,N5,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,N6,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,N7,YYYYYUY,chance to expose afterward
+base,win,narrow,C,N8,YYYYYYY,chance to stop before deployment
+base,win,narrow,C,N9,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,L0,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,R1,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,R2,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,R3,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,R4,YNYYNYY,no chance
+base,win,narrow,D,R5,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,R6,UYYYYYY,unresolved
+base,win,narrow,D,N1,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,N2,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,N3,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,N4a,YYYOYYY,consequence for obstruction before deployment
+base,win,narrow,D,N4b,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,N4c,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,N5,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,N6,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,N7,YYYYYUY,chance to expose afterward
+base,win,narrow,D,N8,YYYYYYY,chance to stop before deployment
+base,win,narrow,D,N9,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,L0,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,R1,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,R2,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,R3,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,R4,YNYYNYY,no chance
+base,win,narrow,L,R5,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,R6,UYYYYYY,unresolved
+base,win,narrow,L,N1,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,N2,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,N3,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,N4a,YYYOYYY,consequence for obstruction before deployment
+base,win,narrow,L,N4b,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,N4c,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,N5,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,N6,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,N7,YYYYYUY,chance to expose afterward
+base,win,narrow,L,N8,YYYYYYY,chance to stop before deployment
+base,win,narrow,L,N9,YYYYYYY,chance to stop before deployment
+base,win,broad,A,L0,UNNNNNN,no chance
+base,win,broad,A,R1,UNNNNNN,no chance
+base,win,broad,A,R2,UNNNNNN,no chance
+base,win,broad,A,R3,UNNNNNN,no chance
+base,win,broad,A,R4,UNNNNNN,no chance
+base,win,broad,A,R5,UNNNNNN,no chance
+base,win,broad,A,R6,UNNNNNN,no chance
+base,win,broad,A,N1,UNNNNNN,no chance
+base,win,broad,A,N2,UNNNNNN,no chance
+base,win,broad,A,N3,UNNNNNN,no chance
+base,win,broad,A,N4a,UNNNNNN,no chance
+base,win,broad,A,N4b,UNNNNNN,no chance
+base,win,broad,A,N4c,UNNNNNN,no chance
+base,win,broad,A,N5,UNNNNNN,no chance
+base,win,broad,A,N6,UNNNNNN,no chance
+base,win,broad,A,N7,UNNNNNN,no chance
+base,win,broad,A,N8,UNNNNNN,no chance
+base,win,broad,A,N9,UNNNNNN,no chance
+base,win,broad,B,L0,YYYYYYY,chance to stop before deployment
+base,win,broad,B,R1,YYYYYYY,chance to stop before deployment
+base,win,broad,B,R2,YYYYYYY,chance to stop before deployment
+base,win,broad,B,R3,YYYYYYY,chance to stop before deployment
+base,win,broad,B,R4,YNYYNYY,no chance
+base,win,broad,B,R5,YYYYYYY,chance to stop before deployment
+base,win,broad,B,R6,UYYYYYY,unresolved
+base,win,broad,B,N1,YYYYYYY,chance to stop before deployment
+base,win,broad,B,N2,YYYYYYY,chance to stop before deployment
+base,win,broad,B,N3,YYYYYYY,chance to stop before deployment
+base,win,broad,B,N4a,YYYOYYY,consequence for obstruction before deployment
+base,win,broad,B,N4b,YYYYYYY,chance to stop before deployment
+base,win,broad,B,N4c,YYYYYYY,chance to stop before deployment
+base,win,broad,B,N5,YYYYYYY,chance to stop before deployment
+base,win,broad,B,N6,YYYYYYY,chance to stop before deployment
+base,win,broad,B,N7,YYYYYUY,chance to expose afterward
+base,win,broad,B,N8,YYYYYYY,chance to stop before deployment
+base,win,broad,B,N9,YYYYYYY,chance to stop before deployment
+base,win,broad,C,L0,YYYYYYY,chance to stop before deployment
+base,win,broad,C,R1,YYYYYYY,chance to stop before deployment
+base,win,broad,C,R2,YYYYYYY,chance to stop before deployment
+base,win,broad,C,R3,YYYYYYY,chance to stop before deployment
+base,win,broad,C,R4,YNYYNYY,no chance
+base,win,broad,C,R5,YYYYYYY,chance to stop before deployment
+base,win,broad,C,R6,UYYYYYY,unresolved
+base,win,broad,C,N1,YYYYYYY,chance to stop before deployment
+base,win,broad,C,N2,YYYYYYY,chance to stop before deployment
+base,win,broad,C,N3,YYYYYYY,chance to stop before deployment
+base,win,broad,C,N4a,YYYOYYY,consequence for obstruction before deployment
+base,win,broad,C,N4b,YYYYYYY,chance to stop before deployment
+base,win,broad,C,N4c,YYYYYYY,chance to stop before deployment
+base,win,broad,C,N5,YYYYYYY,chance to stop before deployment
+base,win,broad,C,N6,YYYYYYY,chance to stop before deployment
+base,win,broad,C,N7,YYYYYUY,chance to expose afterward
+base,win,broad,C,N8,YYYYYYY,chance to stop before deployment
+base,win,broad,C,N9,YYYYYYY,chance to stop before deployment
+base,win,broad,D,L0,YYYYYYY,chance to stop before deployment
+base,win,broad,D,R1,YYYYYYY,chance to stop before deployment
+base,win,broad,D,R2,YYYYYYY,chance to stop before deployment
+base,win,broad,D,R3,YYYYYYY,chance to stop before deployment
+base,win,broad,D,R4,YNYYNYY,no chance
+base,win,broad,D,R5,YYYYYYY,chance to stop before deployment
+base,win,broad,D,R6,UYYYYYY,unresolved
+base,win,broad,D,N1,YYYYYYY,chance to stop before deployment
+base,win,broad,D,N2,YYYYYYY,chance to stop before deployment
+base,win,broad,D,N3,YYYYYYY,chance to stop before deployment
+base,win,broad,D,N4a,YYYOYYY,consequence for obstruction before deployment
+base,win,broad,D,N4b,YYYYYYY,chance to stop before deployment
+base,win,broad,D,N4c,YYYYYYY,chance to stop before deployment
+base,win,broad,D,N5,YYYYYYY,chance to stop before deployment
+base,win,broad,D,N6,YYYYYYY,chance to stop before deployment
+base,win,broad,D,N7,YYYYYUY,chance to expose afterward
+base,win,broad,D,N8,YYYYYYY,chance to stop before deployment
+base,win,broad,D,N9,YYYYYYY,chance to stop before deployment
+base,win,broad,L,L0,YYYYYYY,chance to stop before deployment
+base,win,broad,L,R1,YYYYYYY,chance to stop before deployment
+base,win,broad,L,R2,YYYYYYY,chance to stop before deployment
+base,win,broad,L,R3,YYYYYYY,chance to stop before deployment
+base,win,broad,L,R4,YNYYNYY,no chance
+base,win,broad,L,R5,YYYYYYY,chance to stop before deployment
+base,win,broad,L,R6,UYYYYYY,unresolved
+base,win,broad,L,N1,YYYYYYY,chance to stop before deployment
+base,win,broad,L,N2,YYYYYYY,chance to stop before deployment
+base,win,broad,L,N3,YYYYYYY,chance to stop before deployment
+base,win,broad,L,N4a,YYYOYYY,consequence for obstruction before deployment
+base,win,broad,L,N4b,YYYYYYY,chance to stop before deployment
+base,win,broad,L,N4c,YYYYYYY,chance to stop before deployment
+base,win,broad,L,N5,YYYYYYY,chance to stop before deployment
+base,win,broad,L,N6,YYYYYYY,chance to stop before deployment
+base,win,broad,L,N7,YYYYYUY,chance to expose afterward
+base,win,broad,L,N8,YYYYYYY,chance to stop before deployment
+base,win,broad,L,N9,YYYYYYY,chance to stop before deployment
+nu_s,base,narrow,A,L0,UNNNNNN,no chance
+nu_s,base,narrow,A,R1,UNNNNNN,no chance
+nu_s,base,narrow,A,R2,UNNNNNN,no chance
+nu_s,base,narrow,A,R3,UNNNNNN,no chance
+nu_s,base,narrow,A,R4,UNNNNNN,no chance
+nu_s,base,narrow,A,R5,UNNNNNN,no chance
+nu_s,base,narrow,A,R6,UNNNNNN,no chance
+nu_s,base,narrow,A,N1,UNNNNNN,no chance
+nu_s,base,narrow,A,N2,UNNNNNN,no chance
+nu_s,base,narrow,A,N3,UNNNNNN,no chance
+nu_s,base,narrow,A,N4a,UNNNNNN,no chance
+nu_s,base,narrow,A,N4b,UNNNNNN,no chance
+nu_s,base,narrow,A,N4c,UNNNNNN,no chance
+nu_s,base,narrow,A,N5,UNNNNNN,no chance
+nu_s,base,narrow,A,N6,UNNNNNN,no chance
+nu_s,base,narrow,A,N7,UNNNNNN,no chance
+nu_s,base,narrow,A,N8,UNNNNNN,no chance
+nu_s,base,narrow,A,N9,UNNNNNN,no chance
+nu_s,base,narrow,B,L0,NYYYYYN,no chance
+nu_s,base,narrow,B,R1,NNYYYYN,no chance
+nu_s,base,narrow,B,R2,NYYYYYN,no chance
+nu_s,base,narrow,B,R3,NNYYYYN,no chance
+nu_s,base,narrow,B,R4,NNYYNYN,no chance
+nu_s,base,narrow,B,R5,NYYYYYN,no chance
+nu_s,base,narrow,B,R6,NYYYYYN,no chance
+nu_s,base,narrow,B,N1,NYNYYYN,no chance
+nu_s,base,narrow,B,N2,NYNYYYN,no chance
+nu_s,base,narrow,B,N3,NNYYYYN,no chance
+nu_s,base,narrow,B,N4a,NYYNYYN,no chance
+nu_s,base,narrow,B,N4b,NYYNYYN,no chance
+nu_s,base,narrow,B,N4c,NYYNYYN,no chance
+nu_s,base,narrow,B,N5,NYYYNYN,no chance
+nu_s,base,narrow,B,N6,NYYYYYN,no chance
+nu_s,base,narrow,B,N7,NYYYYNN,no chance
+nu_s,base,narrow,B,N8,NYYYYYN,no chance
+nu_s,base,narrow,B,N9,NUYYYYN,no chance
+nu_s,base,narrow,C,L0,NYYYYYN,no chance
+nu_s,base,narrow,C,R1,NYYYYYN,no chance
+nu_s,base,narrow,C,R2,NNYYYYN,no chance
+nu_s,base,narrow,C,R3,NNYYYYN,no chance
+nu_s,base,narrow,C,R4,NNYYNYN,no chance
+nu_s,base,narrow,C,R5,NYYYYYN,no chance
+nu_s,base,narrow,C,R6,NYYYYYN,no chance
+nu_s,base,narrow,C,N1,NYNYYYN,no chance
+nu_s,base,narrow,C,N2,NYNYYYN,no chance
+nu_s,base,narrow,C,N3,NNYYYYN,no chance
+nu_s,base,narrow,C,N4a,NYYNYYN,no chance
+nu_s,base,narrow,C,N4b,NYYNYYN,no chance
+nu_s,base,narrow,C,N4c,NYYNYYN,no chance
+nu_s,base,narrow,C,N5,NYYYNYN,no chance
+nu_s,base,narrow,C,N6,NYYYYYN,no chance
+nu_s,base,narrow,C,N7,NYYYYNN,no chance
+nu_s,base,narrow,C,N8,NYYYYYN,no chance
+nu_s,base,narrow,C,N9,NUYYYYN,no chance
+nu_s,base,narrow,D,L0,NYYYYYN,no chance
+nu_s,base,narrow,D,R1,NYYYYYN,no chance
+nu_s,base,narrow,D,R2,NYYYYYN,no chance
+nu_s,base,narrow,D,R3,NNYYYYN,no chance
+nu_s,base,narrow,D,R4,NNYYNYN,no chance
+nu_s,base,narrow,D,R5,NYYYYYN,no chance
+nu_s,base,narrow,D,R6,NYYYYYN,no chance
+nu_s,base,narrow,D,N1,NYNYYYN,no chance
+nu_s,base,narrow,D,N2,NYNYYYN,no chance
+nu_s,base,narrow,D,N3,NYYYYYN,no chance
+nu_s,base,narrow,D,N4a,NYYNYYN,no chance
+nu_s,base,narrow,D,N4b,NYYNYYN,no chance
+nu_s,base,narrow,D,N4c,NYYNYYN,no chance
+nu_s,base,narrow,D,N5,NYYYNYN,no chance
+nu_s,base,narrow,D,N6,NYYYYYN,no chance
+nu_s,base,narrow,D,N7,NYYYYNN,no chance
+nu_s,base,narrow,D,N8,NYYYYYN,no chance
+nu_s,base,narrow,D,N9,NYYYYYN,no chance
+nu_s,base,narrow,L,L0,YYYYYYN,chance to expose afterward
+nu_s,base,narrow,L,R1,YYYYYYN,chance to expose afterward
+nu_s,base,narrow,L,R2,YYYYYYN,chance to expose afterward
+nu_s,base,narrow,L,R3,YNYYYYN,no chance
+nu_s,base,narrow,L,R4,YNYYNYN,no chance
+nu_s,base,narrow,L,R5,YYYYYYN,chance to expose afterward
+nu_s,base,narrow,L,R6,NYYYYYN,no chance
+nu_s,base,narrow,L,N1,YYNYYYN,no chance
+nu_s,base,narrow,L,N2,YYNYYYN,no chance
+nu_s,base,narrow,L,N3,YYYYYYN,chance to expose afterward
+nu_s,base,narrow,L,N4a,YYYNYYN,no chance
+nu_s,base,narrow,L,N4b,YYYNYYN,no chance
+nu_s,base,narrow,L,N4c,YYYNYYN,no chance
+nu_s,base,narrow,L,N5,YYYYNYN,no chance
+nu_s,base,narrow,L,N6,YYYYYYN,chance to expose afterward
+nu_s,base,narrow,L,N7,YYYYYNN,chance to expose afterward
+nu_s,base,narrow,L,N8,NYYYYYN,no chance
+nu_s,base,narrow,L,N9,YYYYYYN,chance to expose afterward
+nu_s,base,broad,A,L0,UNNNNNN,no chance
+nu_s,base,broad,A,R1,UNNNNNN,no chance
+nu_s,base,broad,A,R2,UNNNNNN,no chance
+nu_s,base,broad,A,R3,UNNNNNN,no chance
+nu_s,base,broad,A,R4,UNNNNNN,no chance
+nu_s,base,broad,A,R5,UNNNNNN,no chance
+nu_s,base,broad,A,R6,UNNNNNN,no chance
+nu_s,base,broad,A,N1,UNNNNNN,no chance
+nu_s,base,broad,A,N2,UNNNNNN,no chance
+nu_s,base,broad,A,N3,UNNNNNN,no chance
+nu_s,base,broad,A,N4a,UNNNNNN,no chance
+nu_s,base,broad,A,N4b,UNNNNNN,no chance
+nu_s,base,broad,A,N4c,UNNNNNN,no chance
+nu_s,base,broad,A,N5,UNNNNNN,no chance
+nu_s,base,broad,A,N6,UNNNNNN,no chance
+nu_s,base,broad,A,N7,UNNNNNN,no chance
+nu_s,base,broad,A,N8,UNNNNNN,no chance
+nu_s,base,broad,A,N9,UNNNNNN,no chance
+nu_s,base,broad,B,L0,YYYYYYN,chance to expose afterward
+nu_s,base,broad,B,R1,YNYYYYN,no chance
+nu_s,base,broad,B,R2,YYYYYYN,chance to expose afterward
+nu_s,base,broad,B,R3,YNYYYYN,no chance
+nu_s,base,broad,B,R4,YNYYNYN,no chance
+nu_s,base,broad,B,R5,YYYYYYN,chance to expose afterward
+nu_s,base,broad,B,R6,NYYYYYN,no chance
+nu_s,base,broad,B,N1,YYNYYYN,no chance
+nu_s,base,broad,B,N2,YYNYYYN,no chance
+nu_s,base,broad,B,N3,YNYYYYN,no chance
+nu_s,base,broad,B,N4a,YYYNYYN,no chance
+nu_s,base,broad,B,N4b,YYYNYYN,no chance
+nu_s,base,broad,B,N4c,YYYNYYN,no chance
+nu_s,base,broad,B,N5,YYYYNYN,no chance
+nu_s,base,broad,B,N6,YYYYYYN,chance to expose afterward
+nu_s,base,broad,B,N7,YYYYYNN,chance to expose afterward
+nu_s,base,broad,B,N8,NYYYYYN,no chance
+nu_s,base,broad,B,N9,YUYYYYN,unresolved
+nu_s,base,broad,C,L0,YYYYYYN,chance to expose afterward
+nu_s,base,broad,C,R1,YYYYYYN,chance to expose afterward
+nu_s,base,broad,C,R2,YNYYYYN,no chance
+nu_s,base,broad,C,R3,YNYYYYN,no chance
+nu_s,base,broad,C,R4,YNYYNYN,no chance
+nu_s,base,broad,C,R5,YYYYYYN,chance to expose afterward
+nu_s,base,broad,C,R6,NYYYYYN,no chance
+nu_s,base,broad,C,N1,YYNYYYN,no chance
+nu_s,base,broad,C,N2,YYNYYYN,no chance
+nu_s,base,broad,C,N3,YNYYYYN,no chance
+nu_s,base,broad,C,N4a,YYYNYYN,no chance
+nu_s,base,broad,C,N4b,YYYNYYN,no chance
+nu_s,base,broad,C,N4c,YYYNYYN,no chance
+nu_s,base,broad,C,N5,YYYYNYN,no chance
+nu_s,base,broad,C,N6,YYYYYYN,chance to expose afterward
+nu_s,base,broad,C,N7,YYYYYNN,chance to expose afterward
+nu_s,base,broad,C,N8,NYYYYYN,no chance
+nu_s,base,broad,C,N9,YUYYYYN,unresolved
+nu_s,base,broad,D,L0,YYYYYYN,chance to expose afterward
+nu_s,base,broad,D,R1,YYYYYYN,chance to expose afterward
+nu_s,base,broad,D,R2,YYYYYYN,chance to expose afterward
+nu_s,base,broad,D,R3,YNYYYYN,no chance
+nu_s,base,broad,D,R4,YNYYNYN,no chance
+nu_s,base,broad,D,R5,YYYYYYN,chance to expose afterward
+nu_s,base,broad,D,R6,NYYYYYN,no chance
+nu_s,base,broad,D,N1,YYNYYYN,no chance
+nu_s,base,broad,D,N2,YYNYYYN,no chance
+nu_s,base,broad,D,N3,YYYYYYN,chance to expose afterward
+nu_s,base,broad,D,N4a,YYYNYYN,no chance
+nu_s,base,broad,D,N4b,YYYNYYN,no chance
+nu_s,base,broad,D,N4c,YYYNYYN,no chance
+nu_s,base,broad,D,N5,YYYYNYN,no chance
+nu_s,base,broad,D,N6,YYYYYYN,chance to expose afterward
+nu_s,base,broad,D,N7,YYYYYNN,chance to expose afterward
+nu_s,base,broad,D,N8,NYYYYYN,no chance
+nu_s,base,broad,D,N9,YYYYYYN,chance to expose afterward
+nu_s,base,broad,L,L0,YYYYYYN,chance to expose afterward
+nu_s,base,broad,L,R1,YYYYYYN,chance to expose afterward
+nu_s,base,broad,L,R2,YYYYYYN,chance to expose afterward
+nu_s,base,broad,L,R3,YNYYYYN,no chance
+nu_s,base,broad,L,R4,YNYYNYN,no chance
+nu_s,base,broad,L,R5,YYYYYYN,chance to expose afterward
+nu_s,base,broad,L,R6,NYYYYYN,no chance
+nu_s,base,broad,L,N1,YYNYYYN,no chance
+nu_s,base,broad,L,N2,YYNYYYN,no chance
+nu_s,base,broad,L,N3,YYYYYYN,chance to expose afterward
+nu_s,base,broad,L,N4a,YYYNYYN,no chance
+nu_s,base,broad,L,N4b,YYYNYYN,no chance
+nu_s,base,broad,L,N4c,YYYNYYN,no chance
+nu_s,base,broad,L,N5,YYYYNYN,no chance
+nu_s,base,broad,L,N6,YYYYYYN,chance to expose afterward
+nu_s,base,broad,L,N7,YYYYYNN,chance to expose afterward
+nu_s,base,broad,L,N8,NYYYYYN,no chance
+nu_s,base,broad,L,N9,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,A,L0,UNNNNNN,no chance
+nu_s,fix,narrow,A,R1,UNNNNNN,no chance
+nu_s,fix,narrow,A,R2,UNNNNNN,no chance
+nu_s,fix,narrow,A,R3,UNNNNNN,no chance
+nu_s,fix,narrow,A,R4,UNNNNNN,no chance
+nu_s,fix,narrow,A,R5,UNNNNNN,no chance
+nu_s,fix,narrow,A,R6,UNNNNNN,no chance
+nu_s,fix,narrow,A,N1,UNNNNNN,no chance
+nu_s,fix,narrow,A,N2,UNNNNNN,no chance
+nu_s,fix,narrow,A,N3,UNNNNNN,no chance
+nu_s,fix,narrow,A,N4a,UNNNNNN,no chance
+nu_s,fix,narrow,A,N4b,UNNNNNN,no chance
+nu_s,fix,narrow,A,N4c,UNNNNNN,no chance
+nu_s,fix,narrow,A,N5,UNNNNNN,no chance
+nu_s,fix,narrow,A,N6,UNNNNNN,no chance
+nu_s,fix,narrow,A,N7,UNNNNNN,no chance
+nu_s,fix,narrow,A,N8,UNNNNNN,no chance
+nu_s,fix,narrow,A,N9,UNNNNNN,no chance
+nu_s,fix,narrow,B,L0,NYYYYYN,no chance
+nu_s,fix,narrow,B,R1,NYYYYYN,no chance
+nu_s,fix,narrow,B,R2,NYYYYYN,no chance
+nu_s,fix,narrow,B,R3,NYYYYYN,no chance
+nu_s,fix,narrow,B,R4,NNYYNYN,no chance
+nu_s,fix,narrow,B,R5,NYYYYYN,no chance
+nu_s,fix,narrow,B,R6,UYYYYYN,unresolved
+nu_s,fix,narrow,B,N1,NYYYYYN,no chance
+nu_s,fix,narrow,B,N2,NYYYYYN,no chance
+nu_s,fix,narrow,B,N3,NNYYYYN,no chance
+nu_s,fix,narrow,B,N4a,NYYOYYN,no chance
+nu_s,fix,narrow,B,N4b,NYYYYYN,no chance
+nu_s,fix,narrow,B,N4c,NYYYYYN,no chance
+nu_s,fix,narrow,B,N5,NYYYYYN,no chance
+nu_s,fix,narrow,B,N6,NYYYYYN,no chance
+nu_s,fix,narrow,B,N7,NYYYYUN,no chance
+nu_s,fix,narrow,B,N8,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,B,N9,NYYYYYN,no chance
+nu_s,fix,narrow,C,L0,NYYYYYN,no chance
+nu_s,fix,narrow,C,R1,NYYYYYN,no chance
+nu_s,fix,narrow,C,R2,NYYYYYN,no chance
+nu_s,fix,narrow,C,R3,NYYYYYN,no chance
+nu_s,fix,narrow,C,R4,NNYYNYN,no chance
+nu_s,fix,narrow,C,R5,NYYYYYN,no chance
+nu_s,fix,narrow,C,R6,UYYYYYN,unresolved
+nu_s,fix,narrow,C,N1,NYYYYYN,no chance
+nu_s,fix,narrow,C,N2,NYYYYYN,no chance
+nu_s,fix,narrow,C,N3,NNYYYYN,no chance
+nu_s,fix,narrow,C,N4a,NYYOYYN,no chance
+nu_s,fix,narrow,C,N4b,NYYYYYN,no chance
+nu_s,fix,narrow,C,N4c,NYYYYYN,no chance
+nu_s,fix,narrow,C,N5,NYYYYYN,no chance
+nu_s,fix,narrow,C,N6,NYYYYYN,no chance
+nu_s,fix,narrow,C,N7,NYYYYUN,no chance
+nu_s,fix,narrow,C,N8,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,C,N9,NYYYYYN,no chance
+nu_s,fix,narrow,D,L0,NYYYYYN,no chance
+nu_s,fix,narrow,D,R1,NYYYYYN,no chance
+nu_s,fix,narrow,D,R2,NYYYYYN,no chance
+nu_s,fix,narrow,D,R3,NYYYYYN,no chance
+nu_s,fix,narrow,D,R4,NNYYNYN,no chance
+nu_s,fix,narrow,D,R5,NYYYYYN,no chance
+nu_s,fix,narrow,D,R6,UYYYYYN,unresolved
+nu_s,fix,narrow,D,N1,NYYYYYN,no chance
+nu_s,fix,narrow,D,N2,NYYYYYN,no chance
+nu_s,fix,narrow,D,N3,NYYYYYN,no chance
+nu_s,fix,narrow,D,N4a,NYYOYYN,no chance
+nu_s,fix,narrow,D,N4b,NYYYYYN,no chance
+nu_s,fix,narrow,D,N4c,NYYYYYN,no chance
+nu_s,fix,narrow,D,N5,NYYYYYN,no chance
+nu_s,fix,narrow,D,N6,NYYYYYN,no chance
+nu_s,fix,narrow,D,N7,NYYYYUN,no chance
+nu_s,fix,narrow,D,N8,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,D,N9,NYYYYYN,no chance
+nu_s,fix,narrow,L,L0,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,R1,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,R2,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,R3,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,R4,YNYYNYN,no chance
+nu_s,fix,narrow,L,R5,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,R6,UYYYYYN,unresolved
+nu_s,fix,narrow,L,N1,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,N2,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,N3,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,N4a,YYYOYYN,consequence for obstruction
+nu_s,fix,narrow,L,N4b,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,N4c,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,N5,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,N6,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,N7,YYYYYUN,chance to expose afterward
+nu_s,fix,narrow,L,N8,YYYYYYN,chance to expose afterward
+nu_s,fix,narrow,L,N9,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,A,L0,UNNNNNN,no chance
+nu_s,fix,broad,A,R1,UNNNNNN,no chance
+nu_s,fix,broad,A,R2,UNNNNNN,no chance
+nu_s,fix,broad,A,R3,UNNNNNN,no chance
+nu_s,fix,broad,A,R4,UNNNNNN,no chance
+nu_s,fix,broad,A,R5,UNNNNNN,no chance
+nu_s,fix,broad,A,R6,UNNNNNN,no chance
+nu_s,fix,broad,A,N1,UNNNNNN,no chance
+nu_s,fix,broad,A,N2,UNNNNNN,no chance
+nu_s,fix,broad,A,N3,UNNNNNN,no chance
+nu_s,fix,broad,A,N4a,UNNNNNN,no chance
+nu_s,fix,broad,A,N4b,UNNNNNN,no chance
+nu_s,fix,broad,A,N4c,UNNNNNN,no chance
+nu_s,fix,broad,A,N5,UNNNNNN,no chance
+nu_s,fix,broad,A,N6,UNNNNNN,no chance
+nu_s,fix,broad,A,N7,UNNNNNN,no chance
+nu_s,fix,broad,A,N8,UNNNNNN,no chance
+nu_s,fix,broad,A,N9,UNNNNNN,no chance
+nu_s,fix,broad,B,L0,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,R1,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,R2,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,R3,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,R4,YNYYNYN,no chance
+nu_s,fix,broad,B,R5,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,R6,UYYYYYN,unresolved
+nu_s,fix,broad,B,N1,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,N2,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,N3,YNYYYYN,no chance
+nu_s,fix,broad,B,N4a,YYYOYYN,consequence for obstruction
+nu_s,fix,broad,B,N4b,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,N4c,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,N5,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,N6,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,N7,YYYYYUN,chance to expose afterward
+nu_s,fix,broad,B,N8,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,B,N9,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,L0,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,R1,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,R2,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,R3,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,R4,YNYYNYN,no chance
+nu_s,fix,broad,C,R5,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,R6,UYYYYYN,unresolved
+nu_s,fix,broad,C,N1,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,N2,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,N3,YNYYYYN,no chance
+nu_s,fix,broad,C,N4a,YYYOYYN,consequence for obstruction
+nu_s,fix,broad,C,N4b,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,N4c,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,N5,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,N6,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,N7,YYYYYUN,chance to expose afterward
+nu_s,fix,broad,C,N8,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,C,N9,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,L0,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,R1,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,R2,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,R3,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,R4,YNYYNYN,no chance
+nu_s,fix,broad,D,R5,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,R6,UYYYYYN,unresolved
+nu_s,fix,broad,D,N1,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,N2,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,N3,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,N4a,YYYOYYN,consequence for obstruction
+nu_s,fix,broad,D,N4b,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,N4c,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,N5,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,N6,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,N7,YYYYYUN,chance to expose afterward
+nu_s,fix,broad,D,N8,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,D,N9,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,L0,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,R1,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,R2,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,R3,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,R4,YNYYNYN,no chance
+nu_s,fix,broad,L,R5,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,R6,UYYYYYN,unresolved
+nu_s,fix,broad,L,N1,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,N2,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,N3,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,N4a,YYYOYYN,consequence for obstruction
+nu_s,fix,broad,L,N4b,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,N4c,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,N5,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,N6,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,N7,YYYYYUN,chance to expose afterward
+nu_s,fix,broad,L,N8,YYYYYYN,chance to expose afterward
+nu_s,fix,broad,L,N9,YYYYYYN,chance to expose afterward
+nu_s,win,narrow,A,L0,UNNNNNN,no chance
+nu_s,win,narrow,A,R1,UNNNNNN,no chance
+nu_s,win,narrow,A,R2,UNNNNNN,no chance
+nu_s,win,narrow,A,R3,UNNNNNN,no chance
+nu_s,win,narrow,A,R4,UNNNNNN,no chance
+nu_s,win,narrow,A,R5,UNNNNNN,no chance
+nu_s,win,narrow,A,R6,UNNNNNN,no chance
+nu_s,win,narrow,A,N1,UNNNNNN,no chance
+nu_s,win,narrow,A,N2,UNNNNNN,no chance
+nu_s,win,narrow,A,N3,UNNNNNN,no chance
+nu_s,win,narrow,A,N4a,UNNNNNN,no chance
+nu_s,win,narrow,A,N4b,UNNNNNN,no chance
+nu_s,win,narrow,A,N4c,UNNNNNN,no chance
+nu_s,win,narrow,A,N5,UNNNNNN,no chance
+nu_s,win,narrow,A,N6,UNNNNNN,no chance
+nu_s,win,narrow,A,N7,UNNNNNN,no chance
+nu_s,win,narrow,A,N8,UNNNNNN,no chance
+nu_s,win,narrow,A,N9,UNNNNNN,no chance
+nu_s,win,narrow,B,L0,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,R1,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,R2,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,R3,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,R4,YNYYNYY,no chance
+nu_s,win,narrow,B,R5,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,R6,UYYYYYY,unresolved
+nu_s,win,narrow,B,N1,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,N2,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,N3,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,N4a,YYYOYYY,consequence for obstruction before deployment
+nu_s,win,narrow,B,N4b,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,N4c,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,N5,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,N6,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,N7,YYYYYUY,chance to expose afterward
+nu_s,win,narrow,B,N8,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,B,N9,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,L0,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,R1,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,R2,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,R3,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,R4,YNYYNYY,no chance
+nu_s,win,narrow,C,R5,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,R6,UYYYYYY,unresolved
+nu_s,win,narrow,C,N1,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,N2,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,N3,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,N4a,YYYOYYY,consequence for obstruction before deployment
+nu_s,win,narrow,C,N4b,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,N4c,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,N5,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,N6,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,N7,YYYYYUY,chance to expose afterward
+nu_s,win,narrow,C,N8,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,C,N9,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,L0,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,R1,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,R2,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,R3,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,R4,YNYYNYY,no chance
+nu_s,win,narrow,D,R5,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,R6,UYYYYYY,unresolved
+nu_s,win,narrow,D,N1,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,N2,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,N3,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,N4a,YYYOYYY,consequence for obstruction before deployment
+nu_s,win,narrow,D,N4b,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,N4c,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,N5,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,N6,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,N7,YYYYYUY,chance to expose afterward
+nu_s,win,narrow,D,N8,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,D,N9,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,L0,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,R1,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,R2,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,R3,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,R4,YNYYNYY,no chance
+nu_s,win,narrow,L,R5,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,R6,UYYYYYY,unresolved
+nu_s,win,narrow,L,N1,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,N2,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,N3,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,N4a,YYYOYYY,consequence for obstruction before deployment
+nu_s,win,narrow,L,N4b,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,N4c,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,N5,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,N6,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,N7,YYYYYUY,chance to expose afterward
+nu_s,win,narrow,L,N8,YYYYYYY,chance to stop before deployment
+nu_s,win,narrow,L,N9,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,A,L0,UNNNNNN,no chance
+nu_s,win,broad,A,R1,UNNNNNN,no chance
+nu_s,win,broad,A,R2,UNNNNNN,no chance
+nu_s,win,broad,A,R3,UNNNNNN,no chance
+nu_s,win,broad,A,R4,UNNNNNN,no chance
+nu_s,win,broad,A,R5,UNNNNNN,no chance
+nu_s,win,broad,A,R6,UNNNNNN,no chance
+nu_s,win,broad,A,N1,UNNNNNN,no chance
+nu_s,win,broad,A,N2,UNNNNNN,no chance
+nu_s,win,broad,A,N3,UNNNNNN,no chance
+nu_s,win,broad,A,N4a,UNNNNNN,no chance
+nu_s,win,broad,A,N4b,UNNNNNN,no chance
+nu_s,win,broad,A,N4c,UNNNNNN,no chance
+nu_s,win,broad,A,N5,UNNNNNN,no chance
+nu_s,win,broad,A,N6,UNNNNNN,no chance
+nu_s,win,broad,A,N7,UNNNNNN,no chance
+nu_s,win,broad,A,N8,UNNNNNN,no chance
+nu_s,win,broad,A,N9,UNNNNNN,no chance
+nu_s,win,broad,B,L0,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,R1,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,R2,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,R3,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,R4,YNYYNYY,no chance
+nu_s,win,broad,B,R5,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,R6,UYYYYYY,unresolved
+nu_s,win,broad,B,N1,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,N2,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,N3,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,N4a,YYYOYYY,consequence for obstruction before deployment
+nu_s,win,broad,B,N4b,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,N4c,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,N5,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,N6,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,N7,YYYYYUY,chance to expose afterward
+nu_s,win,broad,B,N8,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,B,N9,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,L0,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,R1,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,R2,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,R3,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,R4,YNYYNYY,no chance
+nu_s,win,broad,C,R5,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,R6,UYYYYYY,unresolved
+nu_s,win,broad,C,N1,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,N2,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,N3,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,N4a,YYYOYYY,consequence for obstruction before deployment
+nu_s,win,broad,C,N4b,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,N4c,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,N5,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,N6,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,N7,YYYYYUY,chance to expose afterward
+nu_s,win,broad,C,N8,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,C,N9,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,L0,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,R1,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,R2,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,R3,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,R4,YNYYNYY,no chance
+nu_s,win,broad,D,R5,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,R6,UYYYYYY,unresolved
+nu_s,win,broad,D,N1,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,N2,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,N3,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,N4a,YYYOYYY,consequence for obstruction before deployment
+nu_s,win,broad,D,N4b,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,N4c,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,N5,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,N6,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,N7,YYYYYUY,chance to expose afterward
+nu_s,win,broad,D,N8,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,D,N9,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,L0,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,R1,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,R2,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,R3,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,R4,YNYYNYY,no chance
+nu_s,win,broad,L,R5,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,R6,UYYYYYY,unresolved
+nu_s,win,broad,L,N1,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,N2,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,N3,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,N4a,YYYOYYY,consequence for obstruction before deployment
+nu_s,win,broad,L,N4b,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,N4c,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,N5,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,N6,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,N7,YYYYYUY,chance to expose afterward
+nu_s,win,broad,L,N8,YYYYYYY,chance to stop before deployment
+nu_s,win,broad,L,N9,YYYYYYY,chance to stop before deployment
+sens_a,base,narrow,A,L0,UNNNNNN,no chance
+sens_a,base,narrow,A,R1,UNNNNNN,no chance
+sens_a,base,narrow,A,R2,UNNNNNN,no chance
+sens_a,base,narrow,A,R3,UNNNNNN,no chance
+sens_a,base,narrow,A,R4,UNNNNNN,no chance
+sens_a,base,narrow,A,R5,UNNNNNN,no chance
+sens_a,base,narrow,A,R6,UNNNNNN,no chance
+sens_a,base,narrow,A,N1,UNNNNNN,no chance
+sens_a,base,narrow,A,N2,UNNNNNN,no chance
+sens_a,base,narrow,A,N3,UNNNNNN,no chance
+sens_a,base,narrow,A,N4a,UNNNNNN,no chance
+sens_a,base,narrow,A,N4b,UNNNNNN,no chance
+sens_a,base,narrow,A,N4c,UNNNNNN,no chance
+sens_a,base,narrow,A,N5,UNNNNNN,no chance
+sens_a,base,narrow,A,N6,UNNNNNN,no chance
+sens_a,base,narrow,A,N7,UNNNNNN,no chance
+sens_a,base,narrow,A,N8,UNNNNNN,no chance
+sens_a,base,narrow,A,N9,UNNNNNN,no chance
+sens_a,base,narrow,B,L0,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,B,R1,YNYYYYN,no chance
+sens_a,base,narrow,B,R2,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,B,R3,YNYYYYN,no chance
+sens_a,base,narrow,B,R4,YNYYNYN,no chance
+sens_a,base,narrow,B,R5,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,B,R6,NYYYYYN,no chance
+sens_a,base,narrow,B,N1,YYNYYYN,no chance
+sens_a,base,narrow,B,N2,YYNYYYN,no chance
+sens_a,base,narrow,B,N3,YNYYYYN,no chance
+sens_a,base,narrow,B,N4a,YYYNYYN,no chance
+sens_a,base,narrow,B,N4b,YYYNYYN,no chance
+sens_a,base,narrow,B,N4c,YYYNYYN,no chance
+sens_a,base,narrow,B,N5,YYYYNYN,no chance
+sens_a,base,narrow,B,N6,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,B,N7,YYYYYNN,chance to expose afterward
+sens_a,base,narrow,B,N8,NYYYYYN,no chance
+sens_a,base,narrow,B,N9,YUYYYYN,unresolved
+sens_a,base,narrow,C,L0,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,C,R1,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,C,R2,YNYYYYN,no chance
+sens_a,base,narrow,C,R3,YNYYYYN,no chance
+sens_a,base,narrow,C,R4,YNYYNYN,no chance
+sens_a,base,narrow,C,R5,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,C,R6,NYYYYYN,no chance
+sens_a,base,narrow,C,N1,YYNYYYN,no chance
+sens_a,base,narrow,C,N2,YYNYYYN,no chance
+sens_a,base,narrow,C,N3,YNYYYYN,no chance
+sens_a,base,narrow,C,N4a,YYYNYYN,no chance
+sens_a,base,narrow,C,N4b,YYYNYYN,no chance
+sens_a,base,narrow,C,N4c,YYYNYYN,no chance
+sens_a,base,narrow,C,N5,YYYYNYN,no chance
+sens_a,base,narrow,C,N6,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,C,N7,YYYYYNN,chance to expose afterward
+sens_a,base,narrow,C,N8,NYYYYYN,no chance
+sens_a,base,narrow,C,N9,YUYYYYN,unresolved
+sens_a,base,narrow,D,L0,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,D,R1,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,D,R2,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,D,R3,YNYYYYN,no chance
+sens_a,base,narrow,D,R4,YNYYNYN,no chance
+sens_a,base,narrow,D,R5,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,D,R6,NYYYYYN,no chance
+sens_a,base,narrow,D,N1,YYNYYYN,no chance
+sens_a,base,narrow,D,N2,YYNYYYN,no chance
+sens_a,base,narrow,D,N3,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,D,N4a,YYYNYYN,no chance
+sens_a,base,narrow,D,N4b,YYYNYYN,no chance
+sens_a,base,narrow,D,N4c,YYYNYYN,no chance
+sens_a,base,narrow,D,N5,YYYYNYN,no chance
+sens_a,base,narrow,D,N6,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,D,N7,YYYYYNN,chance to expose afterward
+sens_a,base,narrow,D,N8,NYYYYYN,no chance
+sens_a,base,narrow,D,N9,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,L,L0,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,L,R1,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,L,R2,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,L,R3,YNYYYYN,no chance
+sens_a,base,narrow,L,R4,YNYYNYN,no chance
+sens_a,base,narrow,L,R5,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,L,R6,NYYYYYN,no chance
+sens_a,base,narrow,L,N1,YYNYYYN,no chance
+sens_a,base,narrow,L,N2,YYNYYYN,no chance
+sens_a,base,narrow,L,N3,YYYYYYN,chance to expose afterward
+sens_a,base,narrow,L,N4a,YYYNYYN,no chance
+sens_a,base,narrow,L,N4b,YYYNYYN,no chance
+sens_a,base,narrow,L,N4c,YYYNYYN,no chance
+sens_a,base,narrow,L,N5,YYYYNYN,no chance
+sens_a,base,narrow,L,N6,YNYYYYN,no chance
+sens_a,base,narrow,L,N7,YYYYYNN,chance to expose afterward
+sens_a,base,narrow,L,N8,NYYYYYN,no chance
+sens_a,base,narrow,L,N9,YYYYYYN,chance to expose afterward
+sens_a,base,broad,A,L0,UNNNNNN,no chance
+sens_a,base,broad,A,R1,UNNNNNN,no chance
+sens_a,base,broad,A,R2,UNNNNNN,no chance
+sens_a,base,broad,A,R3,UNNNNNN,no chance
+sens_a,base,broad,A,R4,UNNNNNN,no chance
+sens_a,base,broad,A,R5,UNNNNNN,no chance
+sens_a,base,broad,A,R6,UNNNNNN,no chance
+sens_a,base,broad,A,N1,UNNNNNN,no chance
+sens_a,base,broad,A,N2,UNNNNNN,no chance
+sens_a,base,broad,A,N3,UNNNNNN,no chance
+sens_a,base,broad,A,N4a,UNNNNNN,no chance
+sens_a,base,broad,A,N4b,UNNNNNN,no chance
+sens_a,base,broad,A,N4c,UNNNNNN,no chance
+sens_a,base,broad,A,N5,UNNNNNN,no chance
+sens_a,base,broad,A,N6,UNNNNNN,no chance
+sens_a,base,broad,A,N7,UNNNNNN,no chance
+sens_a,base,broad,A,N8,UNNNNNN,no chance
+sens_a,base,broad,A,N9,UNNNNNN,no chance
+sens_a,base,broad,B,L0,YYYYYYN,chance to expose afterward
+sens_a,base,broad,B,R1,YNYYYYN,no chance
+sens_a,base,broad,B,R2,YYYYYYN,chance to expose afterward
+sens_a,base,broad,B,R3,YNYYYYN,no chance
+sens_a,base,broad,B,R4,YNYYNYN,no chance
+sens_a,base,broad,B,R5,YYYYYYN,chance to expose afterward
+sens_a,base,broad,B,R6,NYYYYYN,no chance
+sens_a,base,broad,B,N1,YYNYYYN,no chance
+sens_a,base,broad,B,N2,YYNYYYN,no chance
+sens_a,base,broad,B,N3,YNYYYYN,no chance
+sens_a,base,broad,B,N4a,YYYNYYN,no chance
+sens_a,base,broad,B,N4b,YYYNYYN,no chance
+sens_a,base,broad,B,N4c,YYYNYYN,no chance
+sens_a,base,broad,B,N5,YYYYNYN,no chance
+sens_a,base,broad,B,N6,YYYYYYN,chance to expose afterward
+sens_a,base,broad,B,N7,YYYYYNN,chance to expose afterward
+sens_a,base,broad,B,N8,NYYYYYN,no chance
+sens_a,base,broad,B,N9,YUYYYYN,unresolved
+sens_a,base,broad,C,L0,YYYYYYN,chance to expose afterward
+sens_a,base,broad,C,R1,YYYYYYN,chance to expose afterward
+sens_a,base,broad,C,R2,YNYYYYN,no chance
+sens_a,base,broad,C,R3,YNYYYYN,no chance
+sens_a,base,broad,C,R4,YNYYNYN,no chance
+sens_a,base,broad,C,R5,YYYYYYN,chance to expose afterward
+sens_a,base,broad,C,R6,NYYYYYN,no chance
+sens_a,base,broad,C,N1,YYNYYYN,no chance
+sens_a,base,broad,C,N2,YYNYYYN,no chance
+sens_a,base,broad,C,N3,YNYYYYN,no chance
+sens_a,base,broad,C,N4a,YYYNYYN,no chance
+sens_a,base,broad,C,N4b,YYYNYYN,no chance
+sens_a,base,broad,C,N4c,YYYNYYN,no chance
+sens_a,base,broad,C,N5,YYYYNYN,no chance
+sens_a,base,broad,C,N6,YYYYYYN,chance to expose afterward
+sens_a,base,broad,C,N7,YYYYYNN,chance to expose afterward
+sens_a,base,broad,C,N8,NYYYYYN,no chance
+sens_a,base,broad,C,N9,YUYYYYN,unresolved
+sens_a,base,broad,D,L0,YYYYYYN,chance to expose afterward
+sens_a,base,broad,D,R1,YYYYYYN,chance to expose afterward
+sens_a,base,broad,D,R2,YYYYYYN,chance to expose afterward
+sens_a,base,broad,D,R3,YNYYYYN,no chance
+sens_a,base,broad,D,R4,YNYYNYN,no chance
+sens_a,base,broad,D,R5,YYYYYYN,chance to expose afterward
+sens_a,base,broad,D,R6,NYYYYYN,no chance
+sens_a,base,broad,D,N1,YYNYYYN,no chance
+sens_a,base,broad,D,N2,YYNYYYN,no chance
+sens_a,base,broad,D,N3,YYYYYYN,chance to expose afterward
+sens_a,base,broad,D,N4a,YYYNYYN,no chance
+sens_a,base,broad,D,N4b,YYYNYYN,no chance
+sens_a,base,broad,D,N4c,YYYNYYN,no chance
+sens_a,base,broad,D,N5,YYYYNYN,no chance
+sens_a,base,broad,D,N6,YYYYYYN,chance to expose afterward
+sens_a,base,broad,D,N7,YYYYYNN,chance to expose afterward
+sens_a,base,broad,D,N8,NYYYYYN,no chance
+sens_a,base,broad,D,N9,YYYYYYN,chance to expose afterward
+sens_a,base,broad,L,L0,YYYYYYN,chance to expose afterward
+sens_a,base,broad,L,R1,YYYYYYN,chance to expose afterward
+sens_a,base,broad,L,R2,YYYYYYN,chance to expose afterward
+sens_a,base,broad,L,R3,YNYYYYN,no chance
+sens_a,base,broad,L,R4,YNYYNYN,no chance
+sens_a,base,broad,L,R5,YYYYYYN,chance to expose afterward
+sens_a,base,broad,L,R6,NYYYYYN,no chance
+sens_a,base,broad,L,N1,YYNYYYN,no chance
+sens_a,base,broad,L,N2,YYNYYYN,no chance
+sens_a,base,broad,L,N3,YYYYYYN,chance to expose afterward
+sens_a,base,broad,L,N4a,YYYNYYN,no chance
+sens_a,base,broad,L,N4b,YYYNYYN,no chance
+sens_a,base,broad,L,N4c,YYYNYYN,no chance
+sens_a,base,broad,L,N5,YYYYNYN,no chance
+sens_a,base,broad,L,N6,YNYYYYN,no chance
+sens_a,base,broad,L,N7,YYYYYNN,chance to expose afterward
+sens_a,base,broad,L,N8,NYYYYYN,no chance
+sens_a,base,broad,L,N9,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,A,L0,UNNNNNN,no chance
+sens_a,fix,narrow,A,R1,UNNNNNN,no chance
+sens_a,fix,narrow,A,R2,UNNNNNN,no chance
+sens_a,fix,narrow,A,R3,UNNNNNN,no chance
+sens_a,fix,narrow,A,R4,UNNNNNN,no chance
+sens_a,fix,narrow,A,R5,UNNNNNN,no chance
+sens_a,fix,narrow,A,R6,UNNNNNN,no chance
+sens_a,fix,narrow,A,N1,UNNNNNN,no chance
+sens_a,fix,narrow,A,N2,UNNNNNN,no chance
+sens_a,fix,narrow,A,N3,UNNNNNN,no chance
+sens_a,fix,narrow,A,N4a,UNNNNNN,no chance
+sens_a,fix,narrow,A,N4b,UNNNNNN,no chance
+sens_a,fix,narrow,A,N4c,UNNNNNN,no chance
+sens_a,fix,narrow,A,N5,UNNNNNN,no chance
+sens_a,fix,narrow,A,N6,UNNNNNN,no chance
+sens_a,fix,narrow,A,N7,UNNNNNN,no chance
+sens_a,fix,narrow,A,N8,UNNNNNN,no chance
+sens_a,fix,narrow,A,N9,UNNNNNN,no chance
+sens_a,fix,narrow,B,L0,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,R1,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,R2,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,R3,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,R4,YNYYNYN,no chance
+sens_a,fix,narrow,B,R5,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,R6,UYYYYYN,unresolved
+sens_a,fix,narrow,B,N1,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,N2,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,N3,YNYYYYN,no chance
+sens_a,fix,narrow,B,N4a,YYYOYYN,consequence for obstruction
+sens_a,fix,narrow,B,N4b,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,N4c,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,N5,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,N6,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,N7,YYYYYUN,chance to expose afterward
+sens_a,fix,narrow,B,N8,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,B,N9,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,L0,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,R1,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,R2,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,R3,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,R4,YNYYNYN,no chance
+sens_a,fix,narrow,C,R5,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,R6,UYYYYYN,unresolved
+sens_a,fix,narrow,C,N1,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,N2,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,N3,YNYYYYN,no chance
+sens_a,fix,narrow,C,N4a,YYYOYYN,consequence for obstruction
+sens_a,fix,narrow,C,N4b,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,N4c,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,N5,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,N6,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,N7,YYYYYUN,chance to expose afterward
+sens_a,fix,narrow,C,N8,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,C,N9,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,L0,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,R1,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,R2,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,R3,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,R4,YNYYNYN,no chance
+sens_a,fix,narrow,D,R5,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,R6,UYYYYYN,unresolved
+sens_a,fix,narrow,D,N1,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,N2,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,N3,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,N4a,YYYOYYN,consequence for obstruction
+sens_a,fix,narrow,D,N4b,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,N4c,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,N5,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,N6,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,N7,YYYYYUN,chance to expose afterward
+sens_a,fix,narrow,D,N8,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,D,N9,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,L0,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,R1,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,R2,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,R3,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,R4,YNYYNYN,no chance
+sens_a,fix,narrow,L,R5,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,R6,UYYYYYN,unresolved
+sens_a,fix,narrow,L,N1,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,N2,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,N3,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,N4a,YYYOYYN,consequence for obstruction
+sens_a,fix,narrow,L,N4b,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,N4c,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,N5,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,N6,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,N7,YYYYYUN,chance to expose afterward
+sens_a,fix,narrow,L,N8,YYYYYYN,chance to expose afterward
+sens_a,fix,narrow,L,N9,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,A,L0,UNNNNNN,no chance
+sens_a,fix,broad,A,R1,UNNNNNN,no chance
+sens_a,fix,broad,A,R2,UNNNNNN,no chance
+sens_a,fix,broad,A,R3,UNNNNNN,no chance
+sens_a,fix,broad,A,R4,UNNNNNN,no chance
+sens_a,fix,broad,A,R5,UNNNNNN,no chance
+sens_a,fix,broad,A,R6,UNNNNNN,no chance
+sens_a,fix,broad,A,N1,UNNNNNN,no chance
+sens_a,fix,broad,A,N2,UNNNNNN,no chance
+sens_a,fix,broad,A,N3,UNNNNNN,no chance
+sens_a,fix,broad,A,N4a,UNNNNNN,no chance
+sens_a,fix,broad,A,N4b,UNNNNNN,no chance
+sens_a,fix,broad,A,N4c,UNNNNNN,no chance
+sens_a,fix,broad,A,N5,UNNNNNN,no chance
+sens_a,fix,broad,A,N6,UNNNNNN,no chance
+sens_a,fix,broad,A,N7,UNNNNNN,no chance
+sens_a,fix,broad,A,N8,UNNNNNN,no chance
+sens_a,fix,broad,A,N9,UNNNNNN,no chance
+sens_a,fix,broad,B,L0,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,R1,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,R2,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,R3,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,R4,YNYYNYN,no chance
+sens_a,fix,broad,B,R5,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,R6,UYYYYYN,unresolved
+sens_a,fix,broad,B,N1,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,N2,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,N3,YNYYYYN,no chance
+sens_a,fix,broad,B,N4a,YYYOYYN,consequence for obstruction
+sens_a,fix,broad,B,N4b,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,N4c,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,N5,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,N6,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,N7,YYYYYUN,chance to expose afterward
+sens_a,fix,broad,B,N8,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,B,N9,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,L0,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,R1,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,R2,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,R3,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,R4,YNYYNYN,no chance
+sens_a,fix,broad,C,R5,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,R6,UYYYYYN,unresolved
+sens_a,fix,broad,C,N1,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,N2,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,N3,YNYYYYN,no chance
+sens_a,fix,broad,C,N4a,YYYOYYN,consequence for obstruction
+sens_a,fix,broad,C,N4b,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,N4c,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,N5,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,N6,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,N7,YYYYYUN,chance to expose afterward
+sens_a,fix,broad,C,N8,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,C,N9,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,L0,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,R1,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,R2,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,R3,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,R4,YNYYNYN,no chance
+sens_a,fix,broad,D,R5,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,R6,UYYYYYN,unresolved
+sens_a,fix,broad,D,N1,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,N2,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,N3,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,N4a,YYYOYYN,consequence for obstruction
+sens_a,fix,broad,D,N4b,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,N4c,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,N5,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,N6,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,N7,YYYYYUN,chance to expose afterward
+sens_a,fix,broad,D,N8,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,D,N9,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,L0,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,R1,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,R2,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,R3,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,R4,YNYYNYN,no chance
+sens_a,fix,broad,L,R5,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,R6,UYYYYYN,unresolved
+sens_a,fix,broad,L,N1,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,N2,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,N3,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,N4a,YYYOYYN,consequence for obstruction
+sens_a,fix,broad,L,N4b,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,N4c,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,N5,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,N6,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,N7,YYYYYUN,chance to expose afterward
+sens_a,fix,broad,L,N8,YYYYYYN,chance to expose afterward
+sens_a,fix,broad,L,N9,YYYYYYN,chance to expose afterward
+sens_a,win,narrow,A,L0,UNNNNNN,no chance
+sens_a,win,narrow,A,R1,UNNNNNN,no chance
+sens_a,win,narrow,A,R2,UNNNNNN,no chance
+sens_a,win,narrow,A,R3,UNNNNNN,no chance
+sens_a,win,narrow,A,R4,UNNNNNN,no chance
+sens_a,win,narrow,A,R5,UNNNNNN,no chance
+sens_a,win,narrow,A,R6,UNNNNNN,no chance
+sens_a,win,narrow,A,N1,UNNNNNN,no chance
+sens_a,win,narrow,A,N2,UNNNNNN,no chance
+sens_a,win,narrow,A,N3,UNNNNNN,no chance
+sens_a,win,narrow,A,N4a,UNNNNNN,no chance
+sens_a,win,narrow,A,N4b,UNNNNNN,no chance
+sens_a,win,narrow,A,N4c,UNNNNNN,no chance
+sens_a,win,narrow,A,N5,UNNNNNN,no chance
+sens_a,win,narrow,A,N6,UNNNNNN,no chance
+sens_a,win,narrow,A,N7,UNNNNNN,no chance
+sens_a,win,narrow,A,N8,UNNNNNN,no chance
+sens_a,win,narrow,A,N9,UNNNNNN,no chance
+sens_a,win,narrow,B,L0,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,R1,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,R2,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,R3,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,R4,YNYYNYY,no chance
+sens_a,win,narrow,B,R5,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,R6,UYYYYYY,unresolved
+sens_a,win,narrow,B,N1,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,N2,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,N3,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_a,win,narrow,B,N4b,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,N4c,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,N5,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,N6,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,N7,YYYYYUY,chance to expose afterward
+sens_a,win,narrow,B,N8,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,B,N9,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,L0,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,R1,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,R2,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,R3,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,R4,YNYYNYY,no chance
+sens_a,win,narrow,C,R5,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,R6,UYYYYYY,unresolved
+sens_a,win,narrow,C,N1,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,N2,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,N3,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_a,win,narrow,C,N4b,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,N4c,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,N5,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,N6,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,N7,YYYYYUY,chance to expose afterward
+sens_a,win,narrow,C,N8,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,C,N9,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,L0,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,R1,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,R2,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,R3,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,R4,YNYYNYY,no chance
+sens_a,win,narrow,D,R5,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,R6,UYYYYYY,unresolved
+sens_a,win,narrow,D,N1,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,N2,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,N3,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_a,win,narrow,D,N4b,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,N4c,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,N5,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,N6,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,N7,YYYYYUY,chance to expose afterward
+sens_a,win,narrow,D,N8,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,D,N9,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,L0,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,R1,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,R2,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,R3,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,R4,YNYYNYY,no chance
+sens_a,win,narrow,L,R5,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,R6,UYYYYYY,unresolved
+sens_a,win,narrow,L,N1,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,N2,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,N3,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_a,win,narrow,L,N4b,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,N4c,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,N5,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,N6,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,N7,YYYYYUY,chance to expose afterward
+sens_a,win,narrow,L,N8,YYYYYYY,chance to stop before deployment
+sens_a,win,narrow,L,N9,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,A,L0,UNNNNNN,no chance
+sens_a,win,broad,A,R1,UNNNNNN,no chance
+sens_a,win,broad,A,R2,UNNNNNN,no chance
+sens_a,win,broad,A,R3,UNNNNNN,no chance
+sens_a,win,broad,A,R4,UNNNNNN,no chance
+sens_a,win,broad,A,R5,UNNNNNN,no chance
+sens_a,win,broad,A,R6,UNNNNNN,no chance
+sens_a,win,broad,A,N1,UNNNNNN,no chance
+sens_a,win,broad,A,N2,UNNNNNN,no chance
+sens_a,win,broad,A,N3,UNNNNNN,no chance
+sens_a,win,broad,A,N4a,UNNNNNN,no chance
+sens_a,win,broad,A,N4b,UNNNNNN,no chance
+sens_a,win,broad,A,N4c,UNNNNNN,no chance
+sens_a,win,broad,A,N5,UNNNNNN,no chance
+sens_a,win,broad,A,N6,UNNNNNN,no chance
+sens_a,win,broad,A,N7,UNNNNNN,no chance
+sens_a,win,broad,A,N8,UNNNNNN,no chance
+sens_a,win,broad,A,N9,UNNNNNN,no chance
+sens_a,win,broad,B,L0,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,R1,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,R2,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,R3,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,R4,YNYYNYY,no chance
+sens_a,win,broad,B,R5,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,R6,UYYYYYY,unresolved
+sens_a,win,broad,B,N1,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,N2,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,N3,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_a,win,broad,B,N4b,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,N4c,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,N5,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,N6,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,N7,YYYYYUY,chance to expose afterward
+sens_a,win,broad,B,N8,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,B,N9,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,L0,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,R1,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,R2,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,R3,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,R4,YNYYNYY,no chance
+sens_a,win,broad,C,R5,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,R6,UYYYYYY,unresolved
+sens_a,win,broad,C,N1,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,N2,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,N3,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_a,win,broad,C,N4b,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,N4c,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,N5,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,N6,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,N7,YYYYYUY,chance to expose afterward
+sens_a,win,broad,C,N8,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,C,N9,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,L0,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,R1,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,R2,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,R3,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,R4,YNYYNYY,no chance
+sens_a,win,broad,D,R5,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,R6,UYYYYYY,unresolved
+sens_a,win,broad,D,N1,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,N2,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,N3,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_a,win,broad,D,N4b,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,N4c,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,N5,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,N6,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,N7,YYYYYUY,chance to expose afterward
+sens_a,win,broad,D,N8,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,D,N9,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,L0,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,R1,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,R2,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,R3,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,R4,YNYYNYY,no chance
+sens_a,win,broad,L,R5,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,R6,UYYYYYY,unresolved
+sens_a,win,broad,L,N1,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,N2,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,N3,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_a,win,broad,L,N4b,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,N4c,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,N5,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,N6,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,N7,YYYYYUY,chance to expose afterward
+sens_a,win,broad,L,N8,YYYYYYY,chance to stop before deployment
+sens_a,win,broad,L,N9,YYYYYYY,chance to stop before deployment
+sens_b,base,narrow,A,L0,UNNNNNN,no chance
+sens_b,base,narrow,A,R1,UNNNNNN,no chance
+sens_b,base,narrow,A,R2,UNNNNNN,no chance
+sens_b,base,narrow,A,R3,UNNNNNN,no chance
+sens_b,base,narrow,A,R4,UNNNNNN,no chance
+sens_b,base,narrow,A,R5,UNNNNNN,no chance
+sens_b,base,narrow,A,R6,UNNNNNN,no chance
+sens_b,base,narrow,A,N1,UNNNNNN,no chance
+sens_b,base,narrow,A,N2,UNNNNNN,no chance
+sens_b,base,narrow,A,N3,UNNNNNN,no chance
+sens_b,base,narrow,A,N4a,UNNNNNN,no chance
+sens_b,base,narrow,A,N4b,UNNNNNN,no chance
+sens_b,base,narrow,A,N4c,UNNNNNN,no chance
+sens_b,base,narrow,A,N5,UNNNNNN,no chance
+sens_b,base,narrow,A,N6,UNNNNNN,no chance
+sens_b,base,narrow,A,N7,UNNNNNN,no chance
+sens_b,base,narrow,A,N8,UNNNNNN,no chance
+sens_b,base,narrow,A,N9,UNNNNNN,no chance
+sens_b,base,narrow,B,L0,NYYYYYN,no chance
+sens_b,base,narrow,B,R1,NNYYYYN,no chance
+sens_b,base,narrow,B,R2,NYYYYYN,no chance
+sens_b,base,narrow,B,R3,NNYYYYN,no chance
+sens_b,base,narrow,B,R4,NNYYNYN,no chance
+sens_b,base,narrow,B,R5,NYYYYYN,no chance
+sens_b,base,narrow,B,R6,NYYYYYN,no chance
+sens_b,base,narrow,B,N1,NYNYYYN,no chance
+sens_b,base,narrow,B,N2,NYNYYYN,no chance
+sens_b,base,narrow,B,N3,NNYYYYN,no chance
+sens_b,base,narrow,B,N4a,NYYNYYN,no chance
+sens_b,base,narrow,B,N4b,NYYNYYN,no chance
+sens_b,base,narrow,B,N4c,NYYNYYN,no chance
+sens_b,base,narrow,B,N5,NYYYNYN,no chance
+sens_b,base,narrow,B,N6,NYYYYYN,no chance
+sens_b,base,narrow,B,N7,NYYYYNN,no chance
+sens_b,base,narrow,B,N8,NYYYYYN,no chance
+sens_b,base,narrow,B,N9,NUYYYYN,no chance
+sens_b,base,narrow,C,L0,NYYYYYN,no chance
+sens_b,base,narrow,C,R1,NYYYYYN,no chance
+sens_b,base,narrow,C,R2,NNYYYYN,no chance
+sens_b,base,narrow,C,R3,NNYYYYN,no chance
+sens_b,base,narrow,C,R4,NNYYNYN,no chance
+sens_b,base,narrow,C,R5,NYYYYYN,no chance
+sens_b,base,narrow,C,R6,NYYYYYN,no chance
+sens_b,base,narrow,C,N1,NYNYYYN,no chance
+sens_b,base,narrow,C,N2,NYNYYYN,no chance
+sens_b,base,narrow,C,N3,NNYYYYN,no chance
+sens_b,base,narrow,C,N4a,NYYNYYN,no chance
+sens_b,base,narrow,C,N4b,NYYNYYN,no chance
+sens_b,base,narrow,C,N4c,NYYNYYN,no chance
+sens_b,base,narrow,C,N5,NYYYNYN,no chance
+sens_b,base,narrow,C,N6,NYYYYYN,no chance
+sens_b,base,narrow,C,N7,NYYYYNN,no chance
+sens_b,base,narrow,C,N8,NYYYYYN,no chance
+sens_b,base,narrow,C,N9,NUYYYYN,no chance
+sens_b,base,narrow,D,L0,NYYYYYN,no chance
+sens_b,base,narrow,D,R1,NYYYYYN,no chance
+sens_b,base,narrow,D,R2,NYYYYYN,no chance
+sens_b,base,narrow,D,R3,NNYYYYN,no chance
+sens_b,base,narrow,D,R4,NNYYNYN,no chance
+sens_b,base,narrow,D,R5,NYYYYYN,no chance
+sens_b,base,narrow,D,R6,NYYYYYN,no chance
+sens_b,base,narrow,D,N1,NYNYYYN,no chance
+sens_b,base,narrow,D,N2,NYNYYYN,no chance
+sens_b,base,narrow,D,N3,NYYYYYN,no chance
+sens_b,base,narrow,D,N4a,NYYNYYN,no chance
+sens_b,base,narrow,D,N4b,NYYNYYN,no chance
+sens_b,base,narrow,D,N4c,NYYNYYN,no chance
+sens_b,base,narrow,D,N5,NYYYNYN,no chance
+sens_b,base,narrow,D,N6,NYYYYYN,no chance
+sens_b,base,narrow,D,N7,NYYYYNN,no chance
+sens_b,base,narrow,D,N8,NYYYYYN,no chance
+sens_b,base,narrow,D,N9,NYYYYYN,no chance
+sens_b,base,narrow,L,L0,NYYYYYN,no chance
+sens_b,base,narrow,L,R1,NYYYYYN,no chance
+sens_b,base,narrow,L,R2,NYYYYYN,no chance
+sens_b,base,narrow,L,R3,NNYYYYN,no chance
+sens_b,base,narrow,L,R4,NNYYNYN,no chance
+sens_b,base,narrow,L,R5,NYYYYYN,no chance
+sens_b,base,narrow,L,R6,NYYYYYN,no chance
+sens_b,base,narrow,L,N1,NYNYYYN,no chance
+sens_b,base,narrow,L,N2,NYNYYYN,no chance
+sens_b,base,narrow,L,N3,NYYYYYN,no chance
+sens_b,base,narrow,L,N4a,NYYNYYN,no chance
+sens_b,base,narrow,L,N4b,NYYNYYN,no chance
+sens_b,base,narrow,L,N4c,NYYNYYN,no chance
+sens_b,base,narrow,L,N5,NYYYNYN,no chance
+sens_b,base,narrow,L,N6,NNYYYYN,no chance
+sens_b,base,narrow,L,N7,NYYYYNN,no chance
+sens_b,base,narrow,L,N8,NYYYYYN,no chance
+sens_b,base,narrow,L,N9,NYYYYYN,no chance
+sens_b,base,broad,A,L0,UNNNNNN,no chance
+sens_b,base,broad,A,R1,UNNNNNN,no chance
+sens_b,base,broad,A,R2,UNNNNNN,no chance
+sens_b,base,broad,A,R3,UNNNNNN,no chance
+sens_b,base,broad,A,R4,UNNNNNN,no chance
+sens_b,base,broad,A,R5,UNNNNNN,no chance
+sens_b,base,broad,A,R6,UNNNNNN,no chance
+sens_b,base,broad,A,N1,UNNNNNN,no chance
+sens_b,base,broad,A,N2,UNNNNNN,no chance
+sens_b,base,broad,A,N3,UNNNNNN,no chance
+sens_b,base,broad,A,N4a,UNNNNNN,no chance
+sens_b,base,broad,A,N4b,UNNNNNN,no chance
+sens_b,base,broad,A,N4c,UNNNNNN,no chance
+sens_b,base,broad,A,N5,UNNNNNN,no chance
+sens_b,base,broad,A,N6,UNNNNNN,no chance
+sens_b,base,broad,A,N7,UNNNNNN,no chance
+sens_b,base,broad,A,N8,UNNNNNN,no chance
+sens_b,base,broad,A,N9,UNNNNNN,no chance
+sens_b,base,broad,B,L0,NYYYYYN,no chance
+sens_b,base,broad,B,R1,NNYYYYN,no chance
+sens_b,base,broad,B,R2,NYYYYYN,no chance
+sens_b,base,broad,B,R3,NNYYYYN,no chance
+sens_b,base,broad,B,R4,NNYYNYN,no chance
+sens_b,base,broad,B,R5,NYYYYYN,no chance
+sens_b,base,broad,B,R6,NYYYYYN,no chance
+sens_b,base,broad,B,N1,NYNYYYN,no chance
+sens_b,base,broad,B,N2,NYNYYYN,no chance
+sens_b,base,broad,B,N3,NNYYYYN,no chance
+sens_b,base,broad,B,N4a,NYYNYYN,no chance
+sens_b,base,broad,B,N4b,NYYNYYN,no chance
+sens_b,base,broad,B,N4c,NYYNYYN,no chance
+sens_b,base,broad,B,N5,NYYYNYN,no chance
+sens_b,base,broad,B,N6,NYYYYYN,no chance
+sens_b,base,broad,B,N7,NYYYYNN,no chance
+sens_b,base,broad,B,N8,NYYYYYN,no chance
+sens_b,base,broad,B,N9,NUYYYYN,no chance
+sens_b,base,broad,C,L0,NYYYYYN,no chance
+sens_b,base,broad,C,R1,NYYYYYN,no chance
+sens_b,base,broad,C,R2,NNYYYYN,no chance
+sens_b,base,broad,C,R3,NNYYYYN,no chance
+sens_b,base,broad,C,R4,NNYYNYN,no chance
+sens_b,base,broad,C,R5,NYYYYYN,no chance
+sens_b,base,broad,C,R6,NYYYYYN,no chance
+sens_b,base,broad,C,N1,NYNYYYN,no chance
+sens_b,base,broad,C,N2,NYNYYYN,no chance
+sens_b,base,broad,C,N3,NNYYYYN,no chance
+sens_b,base,broad,C,N4a,NYYNYYN,no chance
+sens_b,base,broad,C,N4b,NYYNYYN,no chance
+sens_b,base,broad,C,N4c,NYYNYYN,no chance
+sens_b,base,broad,C,N5,NYYYNYN,no chance
+sens_b,base,broad,C,N6,NYYYYYN,no chance
+sens_b,base,broad,C,N7,NYYYYNN,no chance
+sens_b,base,broad,C,N8,NYYYYYN,no chance
+sens_b,base,broad,C,N9,NUYYYYN,no chance
+sens_b,base,broad,D,L0,NYYYYYN,no chance
+sens_b,base,broad,D,R1,NYYYYYN,no chance
+sens_b,base,broad,D,R2,NYYYYYN,no chance
+sens_b,base,broad,D,R3,NNYYYYN,no chance
+sens_b,base,broad,D,R4,NNYYNYN,no chance
+sens_b,base,broad,D,R5,NYYYYYN,no chance
+sens_b,base,broad,D,R6,NYYYYYN,no chance
+sens_b,base,broad,D,N1,NYNYYYN,no chance
+sens_b,base,broad,D,N2,NYNYYYN,no chance
+sens_b,base,broad,D,N3,NYYYYYN,no chance
+sens_b,base,broad,D,N4a,NYYNYYN,no chance
+sens_b,base,broad,D,N4b,NYYNYYN,no chance
+sens_b,base,broad,D,N4c,NYYNYYN,no chance
+sens_b,base,broad,D,N5,NYYYNYN,no chance
+sens_b,base,broad,D,N6,NYYYYYN,no chance
+sens_b,base,broad,D,N7,NYYYYNN,no chance
+sens_b,base,broad,D,N8,NYYYYYN,no chance
+sens_b,base,broad,D,N9,NYYYYYN,no chance
+sens_b,base,broad,L,L0,NYYYYYN,no chance
+sens_b,base,broad,L,R1,NYYYYYN,no chance
+sens_b,base,broad,L,R2,NYYYYYN,no chance
+sens_b,base,broad,L,R3,NNYYYYN,no chance
+sens_b,base,broad,L,R4,NNYYNYN,no chance
+sens_b,base,broad,L,R5,NYYYYYN,no chance
+sens_b,base,broad,L,R6,NYYYYYN,no chance
+sens_b,base,broad,L,N1,NYNYYYN,no chance
+sens_b,base,broad,L,N2,NYNYYYN,no chance
+sens_b,base,broad,L,N3,NYYYYYN,no chance
+sens_b,base,broad,L,N4a,NYYNYYN,no chance
+sens_b,base,broad,L,N4b,NYYNYYN,no chance
+sens_b,base,broad,L,N4c,NYYNYYN,no chance
+sens_b,base,broad,L,N5,NYYYNYN,no chance
+sens_b,base,broad,L,N6,NNYYYYN,no chance
+sens_b,base,broad,L,N7,NYYYYNN,no chance
+sens_b,base,broad,L,N8,NYYYYYN,no chance
+sens_b,base,broad,L,N9,NYYYYYN,no chance
+sens_b,fix,narrow,A,L0,UNNNNNN,no chance
+sens_b,fix,narrow,A,R1,UNNNNNN,no chance
+sens_b,fix,narrow,A,R2,UNNNNNN,no chance
+sens_b,fix,narrow,A,R3,UNNNNNN,no chance
+sens_b,fix,narrow,A,R4,UNNNNNN,no chance
+sens_b,fix,narrow,A,R5,UNNNNNN,no chance
+sens_b,fix,narrow,A,R6,UNNNNNN,no chance
+sens_b,fix,narrow,A,N1,UNNNNNN,no chance
+sens_b,fix,narrow,A,N2,UNNNNNN,no chance
+sens_b,fix,narrow,A,N3,UNNNNNN,no chance
+sens_b,fix,narrow,A,N4a,UNNNNNN,no chance
+sens_b,fix,narrow,A,N4b,UNNNNNN,no chance
+sens_b,fix,narrow,A,N4c,UNNNNNN,no chance
+sens_b,fix,narrow,A,N5,UNNNNNN,no chance
+sens_b,fix,narrow,A,N6,UNNNNNN,no chance
+sens_b,fix,narrow,A,N7,UNNNNNN,no chance
+sens_b,fix,narrow,A,N8,UNNNNNN,no chance
+sens_b,fix,narrow,A,N9,UNNNNNN,no chance
+sens_b,fix,narrow,B,L0,NYYYYYN,no chance
+sens_b,fix,narrow,B,R1,NYYYYYN,no chance
+sens_b,fix,narrow,B,R2,NYYYYYN,no chance
+sens_b,fix,narrow,B,R3,NYYYYYN,no chance
+sens_b,fix,narrow,B,R4,NNYYNYN,no chance
+sens_b,fix,narrow,B,R5,NYYYYYN,no chance
+sens_b,fix,narrow,B,R6,UYYYYYN,unresolved
+sens_b,fix,narrow,B,N1,NYYYYYN,no chance
+sens_b,fix,narrow,B,N2,NYYYYYN,no chance
+sens_b,fix,narrow,B,N3,NNYYYYN,no chance
+sens_b,fix,narrow,B,N4a,NYYOYYN,no chance
+sens_b,fix,narrow,B,N4b,NYYYYYN,no chance
+sens_b,fix,narrow,B,N4c,NYYYYYN,no chance
+sens_b,fix,narrow,B,N5,NYYYYYN,no chance
+sens_b,fix,narrow,B,N6,NYYYYYN,no chance
+sens_b,fix,narrow,B,N7,NYYYYUN,no chance
+sens_b,fix,narrow,B,N8,YYYYYYN,chance to expose afterward
+sens_b,fix,narrow,B,N9,NYYYYYN,no chance
+sens_b,fix,narrow,C,L0,NYYYYYN,no chance
+sens_b,fix,narrow,C,R1,NYYYYYN,no chance
+sens_b,fix,narrow,C,R2,NYYYYYN,no chance
+sens_b,fix,narrow,C,R3,NYYYYYN,no chance
+sens_b,fix,narrow,C,R4,NNYYNYN,no chance
+sens_b,fix,narrow,C,R5,NYYYYYN,no chance
+sens_b,fix,narrow,C,R6,UYYYYYN,unresolved
+sens_b,fix,narrow,C,N1,NYYYYYN,no chance
+sens_b,fix,narrow,C,N2,NYYYYYN,no chance
+sens_b,fix,narrow,C,N3,NNYYYYN,no chance
+sens_b,fix,narrow,C,N4a,NYYOYYN,no chance
+sens_b,fix,narrow,C,N4b,NYYYYYN,no chance
+sens_b,fix,narrow,C,N4c,NYYYYYN,no chance
+sens_b,fix,narrow,C,N5,NYYYYYN,no chance
+sens_b,fix,narrow,C,N6,NYYYYYN,no chance
+sens_b,fix,narrow,C,N7,NYYYYUN,no chance
+sens_b,fix,narrow,C,N8,YYYYYYN,chance to expose afterward
+sens_b,fix,narrow,C,N9,NYYYYYN,no chance
+sens_b,fix,narrow,D,L0,NYYYYYN,no chance
+sens_b,fix,narrow,D,R1,NYYYYYN,no chance
+sens_b,fix,narrow,D,R2,NYYYYYN,no chance
+sens_b,fix,narrow,D,R3,NYYYYYN,no chance
+sens_b,fix,narrow,D,R4,NNYYNYN,no chance
+sens_b,fix,narrow,D,R5,NYYYYYN,no chance
+sens_b,fix,narrow,D,R6,UYYYYYN,unresolved
+sens_b,fix,narrow,D,N1,NYYYYYN,no chance
+sens_b,fix,narrow,D,N2,NYYYYYN,no chance
+sens_b,fix,narrow,D,N3,NYYYYYN,no chance
+sens_b,fix,narrow,D,N4a,NYYOYYN,no chance
+sens_b,fix,narrow,D,N4b,NYYYYYN,no chance
+sens_b,fix,narrow,D,N4c,NYYYYYN,no chance
+sens_b,fix,narrow,D,N5,NYYYYYN,no chance
+sens_b,fix,narrow,D,N6,NYYYYYN,no chance
+sens_b,fix,narrow,D,N7,NYYYYUN,no chance
+sens_b,fix,narrow,D,N8,YYYYYYN,chance to expose afterward
+sens_b,fix,narrow,D,N9,NYYYYYN,no chance
+sens_b,fix,narrow,L,L0,NYYYYYN,no chance
+sens_b,fix,narrow,L,R1,NYYYYYN,no chance
+sens_b,fix,narrow,L,R2,NYYYYYN,no chance
+sens_b,fix,narrow,L,R3,NYYYYYN,no chance
+sens_b,fix,narrow,L,R4,NNYYNYN,no chance
+sens_b,fix,narrow,L,R5,NYYYYYN,no chance
+sens_b,fix,narrow,L,R6,UYYYYYN,unresolved
+sens_b,fix,narrow,L,N1,NYYYYYN,no chance
+sens_b,fix,narrow,L,N2,NYYYYYN,no chance
+sens_b,fix,narrow,L,N3,NYYYYYN,no chance
+sens_b,fix,narrow,L,N4a,NYYOYYN,no chance
+sens_b,fix,narrow,L,N4b,NYYYYYN,no chance
+sens_b,fix,narrow,L,N4c,NYYYYYN,no chance
+sens_b,fix,narrow,L,N5,NYYYYYN,no chance
+sens_b,fix,narrow,L,N6,NYYYYYN,no chance
+sens_b,fix,narrow,L,N7,NYYYYUN,no chance
+sens_b,fix,narrow,L,N8,YYYYYYN,chance to expose afterward
+sens_b,fix,narrow,L,N9,NYYYYYN,no chance
+sens_b,fix,broad,A,L0,UNNNNNN,no chance
+sens_b,fix,broad,A,R1,UNNNNNN,no chance
+sens_b,fix,broad,A,R2,UNNNNNN,no chance
+sens_b,fix,broad,A,R3,UNNNNNN,no chance
+sens_b,fix,broad,A,R4,UNNNNNN,no chance
+sens_b,fix,broad,A,R5,UNNNNNN,no chance
+sens_b,fix,broad,A,R6,UNNNNNN,no chance
+sens_b,fix,broad,A,N1,UNNNNNN,no chance
+sens_b,fix,broad,A,N2,UNNNNNN,no chance
+sens_b,fix,broad,A,N3,UNNNNNN,no chance
+sens_b,fix,broad,A,N4a,UNNNNNN,no chance
+sens_b,fix,broad,A,N4b,UNNNNNN,no chance
+sens_b,fix,broad,A,N4c,UNNNNNN,no chance
+sens_b,fix,broad,A,N5,UNNNNNN,no chance
+sens_b,fix,broad,A,N6,UNNNNNN,no chance
+sens_b,fix,broad,A,N7,UNNNNNN,no chance
+sens_b,fix,broad,A,N8,UNNNNNN,no chance
+sens_b,fix,broad,A,N9,UNNNNNN,no chance
+sens_b,fix,broad,B,L0,NYYYYYN,no chance
+sens_b,fix,broad,B,R1,NYYYYYN,no chance
+sens_b,fix,broad,B,R2,NYYYYYN,no chance
+sens_b,fix,broad,B,R3,NYYYYYN,no chance
+sens_b,fix,broad,B,R4,NNYYNYN,no chance
+sens_b,fix,broad,B,R5,NYYYYYN,no chance
+sens_b,fix,broad,B,R6,UYYYYYN,unresolved
+sens_b,fix,broad,B,N1,NYYYYYN,no chance
+sens_b,fix,broad,B,N2,NYYYYYN,no chance
+sens_b,fix,broad,B,N3,NNYYYYN,no chance
+sens_b,fix,broad,B,N4a,NYYOYYN,no chance
+sens_b,fix,broad,B,N4b,NYYYYYN,no chance
+sens_b,fix,broad,B,N4c,NYYYYYN,no chance
+sens_b,fix,broad,B,N5,NYYYYYN,no chance
+sens_b,fix,broad,B,N6,NYYYYYN,no chance
+sens_b,fix,broad,B,N7,NYYYYUN,no chance
+sens_b,fix,broad,B,N8,YYYYYYN,chance to expose afterward
+sens_b,fix,broad,B,N9,NYYYYYN,no chance
+sens_b,fix,broad,C,L0,NYYYYYN,no chance
+sens_b,fix,broad,C,R1,NYYYYYN,no chance
+sens_b,fix,broad,C,R2,NYYYYYN,no chance
+sens_b,fix,broad,C,R3,NYYYYYN,no chance
+sens_b,fix,broad,C,R4,NNYYNYN,no chance
+sens_b,fix,broad,C,R5,NYYYYYN,no chance
+sens_b,fix,broad,C,R6,UYYYYYN,unresolved
+sens_b,fix,broad,C,N1,NYYYYYN,no chance
+sens_b,fix,broad,C,N2,NYYYYYN,no chance
+sens_b,fix,broad,C,N3,NNYYYYN,no chance
+sens_b,fix,broad,C,N4a,NYYOYYN,no chance
+sens_b,fix,broad,C,N4b,NYYYYYN,no chance
+sens_b,fix,broad,C,N4c,NYYYYYN,no chance
+sens_b,fix,broad,C,N5,NYYYYYN,no chance
+sens_b,fix,broad,C,N6,NYYYYYN,no chance
+sens_b,fix,broad,C,N7,NYYYYUN,no chance
+sens_b,fix,broad,C,N8,YYYYYYN,chance to expose afterward
+sens_b,fix,broad,C,N9,NYYYYYN,no chance
+sens_b,fix,broad,D,L0,NYYYYYN,no chance
+sens_b,fix,broad,D,R1,NYYYYYN,no chance
+sens_b,fix,broad,D,R2,NYYYYYN,no chance
+sens_b,fix,broad,D,R3,NYYYYYN,no chance
+sens_b,fix,broad,D,R4,NNYYNYN,no chance
+sens_b,fix,broad,D,R5,NYYYYYN,no chance
+sens_b,fix,broad,D,R6,UYYYYYN,unresolved
+sens_b,fix,broad,D,N1,NYYYYYN,no chance
+sens_b,fix,broad,D,N2,NYYYYYN,no chance
+sens_b,fix,broad,D,N3,NYYYYYN,no chance
+sens_b,fix,broad,D,N4a,NYYOYYN,no chance
+sens_b,fix,broad,D,N4b,NYYYYYN,no chance
+sens_b,fix,broad,D,N4c,NYYYYYN,no chance
+sens_b,fix,broad,D,N5,NYYYYYN,no chance
+sens_b,fix,broad,D,N6,NYYYYYN,no chance
+sens_b,fix,broad,D,N7,NYYYYUN,no chance
+sens_b,fix,broad,D,N8,YYYYYYN,chance to expose afterward
+sens_b,fix,broad,D,N9,NYYYYYN,no chance
+sens_b,fix,broad,L,L0,NYYYYYN,no chance
+sens_b,fix,broad,L,R1,NYYYYYN,no chance
+sens_b,fix,broad,L,R2,NYYYYYN,no chance
+sens_b,fix,broad,L,R3,NYYYYYN,no chance
+sens_b,fix,broad,L,R4,NNYYNYN,no chance
+sens_b,fix,broad,L,R5,NYYYYYN,no chance
+sens_b,fix,broad,L,R6,UYYYYYN,unresolved
+sens_b,fix,broad,L,N1,NYYYYYN,no chance
+sens_b,fix,broad,L,N2,NYYYYYN,no chance
+sens_b,fix,broad,L,N3,NYYYYYN,no chance
+sens_b,fix,broad,L,N4a,NYYOYYN,no chance
+sens_b,fix,broad,L,N4b,NYYYYYN,no chance
+sens_b,fix,broad,L,N4c,NYYYYYN,no chance
+sens_b,fix,broad,L,N5,NYYYYYN,no chance
+sens_b,fix,broad,L,N6,NYYYYYN,no chance
+sens_b,fix,broad,L,N7,NYYYYUN,no chance
+sens_b,fix,broad,L,N8,YYYYYYN,chance to expose afterward
+sens_b,fix,broad,L,N9,NYYYYYN,no chance
+sens_b,win,narrow,A,L0,UNNNNNN,no chance
+sens_b,win,narrow,A,R1,UNNNNNN,no chance
+sens_b,win,narrow,A,R2,UNNNNNN,no chance
+sens_b,win,narrow,A,R3,UNNNNNN,no chance
+sens_b,win,narrow,A,R4,UNNNNNN,no chance
+sens_b,win,narrow,A,R5,UNNNNNN,no chance
+sens_b,win,narrow,A,R6,UNNNNNN,no chance
+sens_b,win,narrow,A,N1,UNNNNNN,no chance
+sens_b,win,narrow,A,N2,UNNNNNN,no chance
+sens_b,win,narrow,A,N3,UNNNNNN,no chance
+sens_b,win,narrow,A,N4a,UNNNNNN,no chance
+sens_b,win,narrow,A,N4b,UNNNNNN,no chance
+sens_b,win,narrow,A,N4c,UNNNNNN,no chance
+sens_b,win,narrow,A,N5,UNNNNNN,no chance
+sens_b,win,narrow,A,N6,UNNNNNN,no chance
+sens_b,win,narrow,A,N7,UNNNNNN,no chance
+sens_b,win,narrow,A,N8,UNNNNNN,no chance
+sens_b,win,narrow,A,N9,UNNNNNN,no chance
+sens_b,win,narrow,B,L0,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,R1,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,R2,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,R3,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,R4,YNYYNYY,no chance
+sens_b,win,narrow,B,R5,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,R6,UYYYYYY,unresolved
+sens_b,win,narrow,B,N1,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,N2,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,N3,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_b,win,narrow,B,N4b,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,N4c,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,N5,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,N6,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,N7,YYYYYUY,chance to expose afterward
+sens_b,win,narrow,B,N8,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,B,N9,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,L0,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,R1,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,R2,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,R3,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,R4,YNYYNYY,no chance
+sens_b,win,narrow,C,R5,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,R6,UYYYYYY,unresolved
+sens_b,win,narrow,C,N1,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,N2,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,N3,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_b,win,narrow,C,N4b,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,N4c,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,N5,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,N6,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,N7,YYYYYUY,chance to expose afterward
+sens_b,win,narrow,C,N8,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,C,N9,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,L0,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,R1,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,R2,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,R3,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,R4,YNYYNYY,no chance
+sens_b,win,narrow,D,R5,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,R6,UYYYYYY,unresolved
+sens_b,win,narrow,D,N1,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,N2,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,N3,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_b,win,narrow,D,N4b,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,N4c,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,N5,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,N6,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,N7,YYYYYUY,chance to expose afterward
+sens_b,win,narrow,D,N8,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,D,N9,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,L0,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,R1,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,R2,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,R3,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,R4,YNYYNYY,no chance
+sens_b,win,narrow,L,R5,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,R6,UYYYYYY,unresolved
+sens_b,win,narrow,L,N1,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,N2,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,N3,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_b,win,narrow,L,N4b,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,N4c,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,N5,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,N6,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,N7,YYYYYUY,chance to expose afterward
+sens_b,win,narrow,L,N8,YYYYYYY,chance to stop before deployment
+sens_b,win,narrow,L,N9,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,A,L0,UNNNNNN,no chance
+sens_b,win,broad,A,R1,UNNNNNN,no chance
+sens_b,win,broad,A,R2,UNNNNNN,no chance
+sens_b,win,broad,A,R3,UNNNNNN,no chance
+sens_b,win,broad,A,R4,UNNNNNN,no chance
+sens_b,win,broad,A,R5,UNNNNNN,no chance
+sens_b,win,broad,A,R6,UNNNNNN,no chance
+sens_b,win,broad,A,N1,UNNNNNN,no chance
+sens_b,win,broad,A,N2,UNNNNNN,no chance
+sens_b,win,broad,A,N3,UNNNNNN,no chance
+sens_b,win,broad,A,N4a,UNNNNNN,no chance
+sens_b,win,broad,A,N4b,UNNNNNN,no chance
+sens_b,win,broad,A,N4c,UNNNNNN,no chance
+sens_b,win,broad,A,N5,UNNNNNN,no chance
+sens_b,win,broad,A,N6,UNNNNNN,no chance
+sens_b,win,broad,A,N7,UNNNNNN,no chance
+sens_b,win,broad,A,N8,UNNNNNN,no chance
+sens_b,win,broad,A,N9,UNNNNNN,no chance
+sens_b,win,broad,B,L0,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,R1,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,R2,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,R3,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,R4,YNYYNYY,no chance
+sens_b,win,broad,B,R5,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,R6,UYYYYYY,unresolved
+sens_b,win,broad,B,N1,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,N2,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,N3,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_b,win,broad,B,N4b,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,N4c,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,N5,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,N6,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,N7,YYYYYUY,chance to expose afterward
+sens_b,win,broad,B,N8,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,B,N9,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,L0,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,R1,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,R2,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,R3,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,R4,YNYYNYY,no chance
+sens_b,win,broad,C,R5,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,R6,UYYYYYY,unresolved
+sens_b,win,broad,C,N1,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,N2,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,N3,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_b,win,broad,C,N4b,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,N4c,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,N5,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,N6,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,N7,YYYYYUY,chance to expose afterward
+sens_b,win,broad,C,N8,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,C,N9,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,L0,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,R1,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,R2,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,R3,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,R4,YNYYNYY,no chance
+sens_b,win,broad,D,R5,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,R6,UYYYYYY,unresolved
+sens_b,win,broad,D,N1,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,N2,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,N3,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_b,win,broad,D,N4b,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,N4c,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,N5,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,N6,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,N7,YYYYYUY,chance to expose afterward
+sens_b,win,broad,D,N8,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,D,N9,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,L0,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,R1,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,R2,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,R3,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,R4,YNYYNYY,no chance
+sens_b,win,broad,L,R5,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,R6,UYYYYYY,unresolved
+sens_b,win,broad,L,N1,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,N2,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,N3,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_b,win,broad,L,N4b,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,N4c,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,N5,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,N6,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,N7,YYYYYUY,chance to expose afterward
+sens_b,win,broad,L,N8,YYYYYYY,chance to stop before deployment
+sens_b,win,broad,L,N9,YYYYYYY,chance to stop before deployment
+sens_c,base,narrow,A,L0,UNNNNNN,no chance
+sens_c,base,narrow,A,R1,UNNNNNN,no chance
+sens_c,base,narrow,A,R2,UNNNNNN,no chance
+sens_c,base,narrow,A,R3,UNNNNNN,no chance
+sens_c,base,narrow,A,R4,UNNNNNN,no chance
+sens_c,base,narrow,A,R5,UNNNNNN,no chance
+sens_c,base,narrow,A,R6,UNNNNNN,no chance
+sens_c,base,narrow,A,N1,UNNNNNN,no chance
+sens_c,base,narrow,A,N2,UNNNNNN,no chance
+sens_c,base,narrow,A,N3,UNNNNNN,no chance
+sens_c,base,narrow,A,N4a,UNNNNNN,no chance
+sens_c,base,narrow,A,N4b,UNNNNNN,no chance
+sens_c,base,narrow,A,N4c,UNNNNNN,no chance
+sens_c,base,narrow,A,N5,UNNNNNN,no chance
+sens_c,base,narrow,A,N6,UNNNNNN,no chance
+sens_c,base,narrow,A,N7,UNNNNNN,no chance
+sens_c,base,narrow,A,N8,UNNNNNN,no chance
+sens_c,base,narrow,A,N9,UNNNNNN,no chance
+sens_c,base,narrow,B,L0,NYYYYYN,no chance
+sens_c,base,narrow,B,R1,NNYYYYN,no chance
+sens_c,base,narrow,B,R2,NYYYYYN,no chance
+sens_c,base,narrow,B,R3,NNYYYYN,no chance
+sens_c,base,narrow,B,R4,NNYYNYN,no chance
+sens_c,base,narrow,B,R5,NYYYYYN,no chance
+sens_c,base,narrow,B,R6,NYYYYYN,no chance
+sens_c,base,narrow,B,N1,NYNYYYN,no chance
+sens_c,base,narrow,B,N2,NYNYYYN,no chance
+sens_c,base,narrow,B,N3,NNYYYYN,no chance
+sens_c,base,narrow,B,N4a,NYYNYYN,no chance
+sens_c,base,narrow,B,N4b,NYYNYYN,no chance
+sens_c,base,narrow,B,N4c,NYYNYYN,no chance
+sens_c,base,narrow,B,N5,NYYYNYN,no chance
+sens_c,base,narrow,B,N6,NYYYYYN,no chance
+sens_c,base,narrow,B,N7,NYYYYNN,no chance
+sens_c,base,narrow,B,N8,NYYYYYN,no chance
+sens_c,base,narrow,B,N9,NUYYYYN,no chance
+sens_c,base,narrow,C,L0,NYYYYYN,no chance
+sens_c,base,narrow,C,R1,NYYYYYN,no chance
+sens_c,base,narrow,C,R2,NNYYYYN,no chance
+sens_c,base,narrow,C,R3,NNYYYYN,no chance
+sens_c,base,narrow,C,R4,NNYYNYN,no chance
+sens_c,base,narrow,C,R5,NYYYYYN,no chance
+sens_c,base,narrow,C,R6,NYYYYYN,no chance
+sens_c,base,narrow,C,N1,NYNYYYN,no chance
+sens_c,base,narrow,C,N2,NYNYYYN,no chance
+sens_c,base,narrow,C,N3,NNYYYYN,no chance
+sens_c,base,narrow,C,N4a,NYYNYYN,no chance
+sens_c,base,narrow,C,N4b,NYYNYYN,no chance
+sens_c,base,narrow,C,N4c,NYYNYYN,no chance
+sens_c,base,narrow,C,N5,NYYYNYN,no chance
+sens_c,base,narrow,C,N6,NYYYYYN,no chance
+sens_c,base,narrow,C,N7,NYYYYNN,no chance
+sens_c,base,narrow,C,N8,NYYYYYN,no chance
+sens_c,base,narrow,C,N9,NUYYYYN,no chance
+sens_c,base,narrow,D,L0,NYYYYYN,no chance
+sens_c,base,narrow,D,R1,NYYYYYN,no chance
+sens_c,base,narrow,D,R2,NYYYYYN,no chance
+sens_c,base,narrow,D,R3,NNYYYYN,no chance
+sens_c,base,narrow,D,R4,NNYYNYN,no chance
+sens_c,base,narrow,D,R5,NYYYYYN,no chance
+sens_c,base,narrow,D,R6,NYYYYYN,no chance
+sens_c,base,narrow,D,N1,NYNYYYN,no chance
+sens_c,base,narrow,D,N2,NYNYYYN,no chance
+sens_c,base,narrow,D,N3,NYYYYYN,no chance
+sens_c,base,narrow,D,N4a,NYYNYYN,no chance
+sens_c,base,narrow,D,N4b,NYYNYYN,no chance
+sens_c,base,narrow,D,N4c,NYYNYYN,no chance
+sens_c,base,narrow,D,N5,NYYYNYN,no chance
+sens_c,base,narrow,D,N6,NYYYYYN,no chance
+sens_c,base,narrow,D,N7,NYYYYNN,no chance
+sens_c,base,narrow,D,N8,NYYYYYN,no chance
+sens_c,base,narrow,D,N9,NYYYYYN,no chance
+sens_c,base,narrow,L,L0,YNYYYYN,no chance
+sens_c,base,narrow,L,R1,YNYYYYN,no chance
+sens_c,base,narrow,L,R2,YNYYYYN,no chance
+sens_c,base,narrow,L,R3,YNYYYYN,no chance
+sens_c,base,narrow,L,R4,YNYYNYN,no chance
+sens_c,base,narrow,L,R5,YNYYYYN,no chance
+sens_c,base,narrow,L,R6,NYYYYYN,no chance
+sens_c,base,narrow,L,N1,YNNYYYN,no chance
+sens_c,base,narrow,L,N2,YNNYYYN,no chance
+sens_c,base,narrow,L,N3,YNYYYYN,no chance
+sens_c,base,narrow,L,N4a,YNYNYYN,no chance
+sens_c,base,narrow,L,N4b,YNYNYYN,no chance
+sens_c,base,narrow,L,N4c,YNYNYYN,no chance
+sens_c,base,narrow,L,N5,YNYYNYN,no chance
+sens_c,base,narrow,L,N6,YNYYYYN,no chance
+sens_c,base,narrow,L,N7,YNYYYNN,no chance
+sens_c,base,narrow,L,N8,NYYYYYN,no chance
+sens_c,base,narrow,L,N9,YNYYYYN,no chance
+sens_c,base,broad,A,L0,UNNNNNN,no chance
+sens_c,base,broad,A,R1,UNNNNNN,no chance
+sens_c,base,broad,A,R2,UNNNNNN,no chance
+sens_c,base,broad,A,R3,UNNNNNN,no chance
+sens_c,base,broad,A,R4,UNNNNNN,no chance
+sens_c,base,broad,A,R5,UNNNNNN,no chance
+sens_c,base,broad,A,R6,UNNNNNN,no chance
+sens_c,base,broad,A,N1,UNNNNNN,no chance
+sens_c,base,broad,A,N2,UNNNNNN,no chance
+sens_c,base,broad,A,N3,UNNNNNN,no chance
+sens_c,base,broad,A,N4a,UNNNNNN,no chance
+sens_c,base,broad,A,N4b,UNNNNNN,no chance
+sens_c,base,broad,A,N4c,UNNNNNN,no chance
+sens_c,base,broad,A,N5,UNNNNNN,no chance
+sens_c,base,broad,A,N6,UNNNNNN,no chance
+sens_c,base,broad,A,N7,UNNNNNN,no chance
+sens_c,base,broad,A,N8,UNNNNNN,no chance
+sens_c,base,broad,A,N9,UNNNNNN,no chance
+sens_c,base,broad,B,L0,YYYYYYN,chance to expose afterward
+sens_c,base,broad,B,R1,YNYYYYN,no chance
+sens_c,base,broad,B,R2,YYYYYYN,chance to expose afterward
+sens_c,base,broad,B,R3,YNYYYYN,no chance
+sens_c,base,broad,B,R4,YNYYNYN,no chance
+sens_c,base,broad,B,R5,YYYYYYN,chance to expose afterward
+sens_c,base,broad,B,R6,NYYYYYN,no chance
+sens_c,base,broad,B,N1,YYNYYYN,no chance
+sens_c,base,broad,B,N2,YYNYYYN,no chance
+sens_c,base,broad,B,N3,YNYYYYN,no chance
+sens_c,base,broad,B,N4a,YYYNYYN,no chance
+sens_c,base,broad,B,N4b,YYYNYYN,no chance
+sens_c,base,broad,B,N4c,YYYNYYN,no chance
+sens_c,base,broad,B,N5,YYYYNYN,no chance
+sens_c,base,broad,B,N6,YYYYYYN,chance to expose afterward
+sens_c,base,broad,B,N7,YYYYYNN,chance to expose afterward
+sens_c,base,broad,B,N8,NYYYYYN,no chance
+sens_c,base,broad,B,N9,YUYYYYN,unresolved
+sens_c,base,broad,C,L0,YYYYYYN,chance to expose afterward
+sens_c,base,broad,C,R1,YYYYYYN,chance to expose afterward
+sens_c,base,broad,C,R2,YNYYYYN,no chance
+sens_c,base,broad,C,R3,YNYYYYN,no chance
+sens_c,base,broad,C,R4,YNYYNYN,no chance
+sens_c,base,broad,C,R5,YYYYYYN,chance to expose afterward
+sens_c,base,broad,C,R6,NYYYYYN,no chance
+sens_c,base,broad,C,N1,YYNYYYN,no chance
+sens_c,base,broad,C,N2,YYNYYYN,no chance
+sens_c,base,broad,C,N3,YNYYYYN,no chance
+sens_c,base,broad,C,N4a,YYYNYYN,no chance
+sens_c,base,broad,C,N4b,YYYNYYN,no chance
+sens_c,base,broad,C,N4c,YYYNYYN,no chance
+sens_c,base,broad,C,N5,YYYYNYN,no chance
+sens_c,base,broad,C,N6,YYYYYYN,chance to expose afterward
+sens_c,base,broad,C,N7,YYYYYNN,chance to expose afterward
+sens_c,base,broad,C,N8,NYYYYYN,no chance
+sens_c,base,broad,C,N9,YUYYYYN,unresolved
+sens_c,base,broad,D,L0,YYYYYYN,chance to expose afterward
+sens_c,base,broad,D,R1,YYYYYYN,chance to expose afterward
+sens_c,base,broad,D,R2,YYYYYYN,chance to expose afterward
+sens_c,base,broad,D,R3,YNYYYYN,no chance
+sens_c,base,broad,D,R4,YNYYNYN,no chance
+sens_c,base,broad,D,R5,YYYYYYN,chance to expose afterward
+sens_c,base,broad,D,R6,NYYYYYN,no chance
+sens_c,base,broad,D,N1,YYNYYYN,no chance
+sens_c,base,broad,D,N2,YYNYYYN,no chance
+sens_c,base,broad,D,N3,YYYYYYN,chance to expose afterward
+sens_c,base,broad,D,N4a,YYYNYYN,no chance
+sens_c,base,broad,D,N4b,YYYNYYN,no chance
+sens_c,base,broad,D,N4c,YYYNYYN,no chance
+sens_c,base,broad,D,N5,YYYYNYN,no chance
+sens_c,base,broad,D,N6,YYYYYYN,chance to expose afterward
+sens_c,base,broad,D,N7,YYYYYNN,chance to expose afterward
+sens_c,base,broad,D,N8,NYYYYYN,no chance
+sens_c,base,broad,D,N9,YYYYYYN,chance to expose afterward
+sens_c,base,broad,L,L0,YNYYYYN,no chance
+sens_c,base,broad,L,R1,YNYYYYN,no chance
+sens_c,base,broad,L,R2,YNYYYYN,no chance
+sens_c,base,broad,L,R3,YNYYYYN,no chance
+sens_c,base,broad,L,R4,YNYYNYN,no chance
+sens_c,base,broad,L,R5,YNYYYYN,no chance
+sens_c,base,broad,L,R6,NYYYYYN,no chance
+sens_c,base,broad,L,N1,YNNYYYN,no chance
+sens_c,base,broad,L,N2,YNNYYYN,no chance
+sens_c,base,broad,L,N3,YNYYYYN,no chance
+sens_c,base,broad,L,N4a,YNYNYYN,no chance
+sens_c,base,broad,L,N4b,YNYNYYN,no chance
+sens_c,base,broad,L,N4c,YNYNYYN,no chance
+sens_c,base,broad,L,N5,YNYYNYN,no chance
+sens_c,base,broad,L,N6,YNYYYYN,no chance
+sens_c,base,broad,L,N7,YNYYYNN,no chance
+sens_c,base,broad,L,N8,NYYYYYN,no chance
+sens_c,base,broad,L,N9,YNYYYYN,no chance
+sens_c,fix,narrow,A,L0,UNNNNNN,no chance
+sens_c,fix,narrow,A,R1,UNNNNNN,no chance
+sens_c,fix,narrow,A,R2,UNNNNNN,no chance
+sens_c,fix,narrow,A,R3,UNNNNNN,no chance
+sens_c,fix,narrow,A,R4,UNNNNNN,no chance
+sens_c,fix,narrow,A,R5,UNNNNNN,no chance
+sens_c,fix,narrow,A,R6,UNNNNNN,no chance
+sens_c,fix,narrow,A,N1,UNNNNNN,no chance
+sens_c,fix,narrow,A,N2,UNNNNNN,no chance
+sens_c,fix,narrow,A,N3,UNNNNNN,no chance
+sens_c,fix,narrow,A,N4a,UNNNNNN,no chance
+sens_c,fix,narrow,A,N4b,UNNNNNN,no chance
+sens_c,fix,narrow,A,N4c,UNNNNNN,no chance
+sens_c,fix,narrow,A,N5,UNNNNNN,no chance
+sens_c,fix,narrow,A,N6,UNNNNNN,no chance
+sens_c,fix,narrow,A,N7,UNNNNNN,no chance
+sens_c,fix,narrow,A,N8,UNNNNNN,no chance
+sens_c,fix,narrow,A,N9,UNNNNNN,no chance
+sens_c,fix,narrow,B,L0,NYYYYYN,no chance
+sens_c,fix,narrow,B,R1,NYYYYYN,no chance
+sens_c,fix,narrow,B,R2,NYYYYYN,no chance
+sens_c,fix,narrow,B,R3,NYYYYYN,no chance
+sens_c,fix,narrow,B,R4,NNYYNYN,no chance
+sens_c,fix,narrow,B,R5,NYYYYYN,no chance
+sens_c,fix,narrow,B,R6,UYYYYYN,unresolved
+sens_c,fix,narrow,B,N1,NYYYYYN,no chance
+sens_c,fix,narrow,B,N2,NYYYYYN,no chance
+sens_c,fix,narrow,B,N3,NNYYYYN,no chance
+sens_c,fix,narrow,B,N4a,NYYOYYN,no chance
+sens_c,fix,narrow,B,N4b,NYYYYYN,no chance
+sens_c,fix,narrow,B,N4c,NYYYYYN,no chance
+sens_c,fix,narrow,B,N5,NYYYYYN,no chance
+sens_c,fix,narrow,B,N6,NYYYYYN,no chance
+sens_c,fix,narrow,B,N7,NYYYYUN,no chance
+sens_c,fix,narrow,B,N8,YYYYYYN,chance to expose afterward
+sens_c,fix,narrow,B,N9,NYYYYYN,no chance
+sens_c,fix,narrow,C,L0,NYYYYYN,no chance
+sens_c,fix,narrow,C,R1,NYYYYYN,no chance
+sens_c,fix,narrow,C,R2,NYYYYYN,no chance
+sens_c,fix,narrow,C,R3,NYYYYYN,no chance
+sens_c,fix,narrow,C,R4,NNYYNYN,no chance
+sens_c,fix,narrow,C,R5,NYYYYYN,no chance
+sens_c,fix,narrow,C,R6,UYYYYYN,unresolved
+sens_c,fix,narrow,C,N1,NYYYYYN,no chance
+sens_c,fix,narrow,C,N2,NYYYYYN,no chance
+sens_c,fix,narrow,C,N3,NNYYYYN,no chance
+sens_c,fix,narrow,C,N4a,NYYOYYN,no chance
+sens_c,fix,narrow,C,N4b,NYYYYYN,no chance
+sens_c,fix,narrow,C,N4c,NYYYYYN,no chance
+sens_c,fix,narrow,C,N5,NYYYYYN,no chance
+sens_c,fix,narrow,C,N6,NYYYYYN,no chance
+sens_c,fix,narrow,C,N7,NYYYYUN,no chance
+sens_c,fix,narrow,C,N8,YYYYYYN,chance to expose afterward
+sens_c,fix,narrow,C,N9,NYYYYYN,no chance
+sens_c,fix,narrow,D,L0,NYYYYYN,no chance
+sens_c,fix,narrow,D,R1,NYYYYYN,no chance
+sens_c,fix,narrow,D,R2,NYYYYYN,no chance
+sens_c,fix,narrow,D,R3,NYYYYYN,no chance
+sens_c,fix,narrow,D,R4,NNYYNYN,no chance
+sens_c,fix,narrow,D,R5,NYYYYYN,no chance
+sens_c,fix,narrow,D,R6,UYYYYYN,unresolved
+sens_c,fix,narrow,D,N1,NYYYYYN,no chance
+sens_c,fix,narrow,D,N2,NYYYYYN,no chance
+sens_c,fix,narrow,D,N3,NYYYYYN,no chance
+sens_c,fix,narrow,D,N4a,NYYOYYN,no chance
+sens_c,fix,narrow,D,N4b,NYYYYYN,no chance
+sens_c,fix,narrow,D,N4c,NYYYYYN,no chance
+sens_c,fix,narrow,D,N5,NYYYYYN,no chance
+sens_c,fix,narrow,D,N6,NYYYYYN,no chance
+sens_c,fix,narrow,D,N7,NYYYYUN,no chance
+sens_c,fix,narrow,D,N8,YYYYYYN,chance to expose afterward
+sens_c,fix,narrow,D,N9,NYYYYYN,no chance
+sens_c,fix,narrow,L,L0,YNYYYYN,no chance
+sens_c,fix,narrow,L,R1,YNYYYYN,no chance
+sens_c,fix,narrow,L,R2,YNYYYYN,no chance
+sens_c,fix,narrow,L,R3,YNYYYYN,no chance
+sens_c,fix,narrow,L,R4,YNYYNYN,no chance
+sens_c,fix,narrow,L,R5,YNYYYYN,no chance
+sens_c,fix,narrow,L,R6,UYYYYYN,unresolved
+sens_c,fix,narrow,L,N1,YNYYYYN,no chance
+sens_c,fix,narrow,L,N2,YNYYYYN,no chance
+sens_c,fix,narrow,L,N3,YNYYYYN,no chance
+sens_c,fix,narrow,L,N4a,YNYOYYN,no chance
+sens_c,fix,narrow,L,N4b,YNYYYYN,no chance
+sens_c,fix,narrow,L,N4c,YNYYYYN,no chance
+sens_c,fix,narrow,L,N5,YNYYYYN,no chance
+sens_c,fix,narrow,L,N6,YNYYYYN,no chance
+sens_c,fix,narrow,L,N7,YNYYYUN,no chance
+sens_c,fix,narrow,L,N8,YYYYYYN,chance to expose afterward
+sens_c,fix,narrow,L,N9,YNYYYYN,no chance
+sens_c,fix,broad,A,L0,UNNNNNN,no chance
+sens_c,fix,broad,A,R1,UNNNNNN,no chance
+sens_c,fix,broad,A,R2,UNNNNNN,no chance
+sens_c,fix,broad,A,R3,UNNNNNN,no chance
+sens_c,fix,broad,A,R4,UNNNNNN,no chance
+sens_c,fix,broad,A,R5,UNNNNNN,no chance
+sens_c,fix,broad,A,R6,UNNNNNN,no chance
+sens_c,fix,broad,A,N1,UNNNNNN,no chance
+sens_c,fix,broad,A,N2,UNNNNNN,no chance
+sens_c,fix,broad,A,N3,UNNNNNN,no chance
+sens_c,fix,broad,A,N4a,UNNNNNN,no chance
+sens_c,fix,broad,A,N4b,UNNNNNN,no chance
+sens_c,fix,broad,A,N4c,UNNNNNN,no chance
+sens_c,fix,broad,A,N5,UNNNNNN,no chance
+sens_c,fix,broad,A,N6,UNNNNNN,no chance
+sens_c,fix,broad,A,N7,UNNNNNN,no chance
+sens_c,fix,broad,A,N8,UNNNNNN,no chance
+sens_c,fix,broad,A,N9,UNNNNNN,no chance
+sens_c,fix,broad,B,L0,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,R1,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,R2,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,R3,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,R4,YNYYNYN,no chance
+sens_c,fix,broad,B,R5,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,R6,UYYYYYN,unresolved
+sens_c,fix,broad,B,N1,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,N2,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,N3,YNYYYYN,no chance
+sens_c,fix,broad,B,N4a,YYYOYYN,consequence for obstruction
+sens_c,fix,broad,B,N4b,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,N4c,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,N5,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,N6,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,N7,YYYYYUN,chance to expose afterward
+sens_c,fix,broad,B,N8,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,B,N9,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,L0,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,R1,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,R2,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,R3,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,R4,YNYYNYN,no chance
+sens_c,fix,broad,C,R5,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,R6,UYYYYYN,unresolved
+sens_c,fix,broad,C,N1,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,N2,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,N3,YNYYYYN,no chance
+sens_c,fix,broad,C,N4a,YYYOYYN,consequence for obstruction
+sens_c,fix,broad,C,N4b,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,N4c,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,N5,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,N6,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,N7,YYYYYUN,chance to expose afterward
+sens_c,fix,broad,C,N8,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,C,N9,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,L0,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,R1,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,R2,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,R3,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,R4,YNYYNYN,no chance
+sens_c,fix,broad,D,R5,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,R6,UYYYYYN,unresolved
+sens_c,fix,broad,D,N1,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,N2,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,N3,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,N4a,YYYOYYN,consequence for obstruction
+sens_c,fix,broad,D,N4b,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,N4c,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,N5,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,N6,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,N7,YYYYYUN,chance to expose afterward
+sens_c,fix,broad,D,N8,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,D,N9,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,L,L0,YNYYYYN,no chance
+sens_c,fix,broad,L,R1,YNYYYYN,no chance
+sens_c,fix,broad,L,R2,YNYYYYN,no chance
+sens_c,fix,broad,L,R3,YNYYYYN,no chance
+sens_c,fix,broad,L,R4,YNYYNYN,no chance
+sens_c,fix,broad,L,R5,YNYYYYN,no chance
+sens_c,fix,broad,L,R6,UYYYYYN,unresolved
+sens_c,fix,broad,L,N1,YNYYYYN,no chance
+sens_c,fix,broad,L,N2,YNYYYYN,no chance
+sens_c,fix,broad,L,N3,YNYYYYN,no chance
+sens_c,fix,broad,L,N4a,YNYOYYN,no chance
+sens_c,fix,broad,L,N4b,YNYYYYN,no chance
+sens_c,fix,broad,L,N4c,YNYYYYN,no chance
+sens_c,fix,broad,L,N5,YNYYYYN,no chance
+sens_c,fix,broad,L,N6,YNYYYYN,no chance
+sens_c,fix,broad,L,N7,YNYYYUN,no chance
+sens_c,fix,broad,L,N8,YYYYYYN,chance to expose afterward
+sens_c,fix,broad,L,N9,YNYYYYN,no chance
+sens_c,win,narrow,A,L0,UNNNNNN,no chance
+sens_c,win,narrow,A,R1,UNNNNNN,no chance
+sens_c,win,narrow,A,R2,UNNNNNN,no chance
+sens_c,win,narrow,A,R3,UNNNNNN,no chance
+sens_c,win,narrow,A,R4,UNNNNNN,no chance
+sens_c,win,narrow,A,R5,UNNNNNN,no chance
+sens_c,win,narrow,A,R6,UNNNNNN,no chance
+sens_c,win,narrow,A,N1,UNNNNNN,no chance
+sens_c,win,narrow,A,N2,UNNNNNN,no chance
+sens_c,win,narrow,A,N3,UNNNNNN,no chance
+sens_c,win,narrow,A,N4a,UNNNNNN,no chance
+sens_c,win,narrow,A,N4b,UNNNNNN,no chance
+sens_c,win,narrow,A,N4c,UNNNNNN,no chance
+sens_c,win,narrow,A,N5,UNNNNNN,no chance
+sens_c,win,narrow,A,N6,UNNNNNN,no chance
+sens_c,win,narrow,A,N7,UNNNNNN,no chance
+sens_c,win,narrow,A,N8,UNNNNNN,no chance
+sens_c,win,narrow,A,N9,UNNNNNN,no chance
+sens_c,win,narrow,B,L0,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,R1,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,R2,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,R3,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,R4,YNYYNYY,no chance
+sens_c,win,narrow,B,R5,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,R6,UYYYYYY,unresolved
+sens_c,win,narrow,B,N1,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,N2,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,N3,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_c,win,narrow,B,N4b,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,N4c,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,N5,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,N6,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,N7,YYYYYUY,chance to expose afterward
+sens_c,win,narrow,B,N8,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,B,N9,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,L0,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,R1,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,R2,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,R3,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,R4,YNYYNYY,no chance
+sens_c,win,narrow,C,R5,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,R6,UYYYYYY,unresolved
+sens_c,win,narrow,C,N1,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,N2,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,N3,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_c,win,narrow,C,N4b,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,N4c,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,N5,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,N6,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,N7,YYYYYUY,chance to expose afterward
+sens_c,win,narrow,C,N8,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,C,N9,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,L0,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,R1,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,R2,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,R3,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,R4,YNYYNYY,no chance
+sens_c,win,narrow,D,R5,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,R6,UYYYYYY,unresolved
+sens_c,win,narrow,D,N1,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,N2,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,N3,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_c,win,narrow,D,N4b,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,N4c,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,N5,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,N6,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,N7,YYYYYUY,chance to expose afterward
+sens_c,win,narrow,D,N8,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,D,N9,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,L0,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,R1,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,R2,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,R3,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,R4,YNYYNYY,no chance
+sens_c,win,narrow,L,R5,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,R6,UYYYYYY,unresolved
+sens_c,win,narrow,L,N1,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,N2,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,N3,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_c,win,narrow,L,N4b,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,N4c,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,N5,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,N6,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,N7,YYYYYUY,chance to expose afterward
+sens_c,win,narrow,L,N8,YYYYYYY,chance to stop before deployment
+sens_c,win,narrow,L,N9,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,A,L0,UNNNNNN,no chance
+sens_c,win,broad,A,R1,UNNNNNN,no chance
+sens_c,win,broad,A,R2,UNNNNNN,no chance
+sens_c,win,broad,A,R3,UNNNNNN,no chance
+sens_c,win,broad,A,R4,UNNNNNN,no chance
+sens_c,win,broad,A,R5,UNNNNNN,no chance
+sens_c,win,broad,A,R6,UNNNNNN,no chance
+sens_c,win,broad,A,N1,UNNNNNN,no chance
+sens_c,win,broad,A,N2,UNNNNNN,no chance
+sens_c,win,broad,A,N3,UNNNNNN,no chance
+sens_c,win,broad,A,N4a,UNNNNNN,no chance
+sens_c,win,broad,A,N4b,UNNNNNN,no chance
+sens_c,win,broad,A,N4c,UNNNNNN,no chance
+sens_c,win,broad,A,N5,UNNNNNN,no chance
+sens_c,win,broad,A,N6,UNNNNNN,no chance
+sens_c,win,broad,A,N7,UNNNNNN,no chance
+sens_c,win,broad,A,N8,UNNNNNN,no chance
+sens_c,win,broad,A,N9,UNNNNNN,no chance
+sens_c,win,broad,B,L0,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,R1,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,R2,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,R3,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,R4,YNYYNYY,no chance
+sens_c,win,broad,B,R5,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,R6,UYYYYYY,unresolved
+sens_c,win,broad,B,N1,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,N2,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,N3,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_c,win,broad,B,N4b,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,N4c,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,N5,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,N6,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,N7,YYYYYUY,chance to expose afterward
+sens_c,win,broad,B,N8,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,B,N9,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,L0,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,R1,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,R2,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,R3,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,R4,YNYYNYY,no chance
+sens_c,win,broad,C,R5,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,R6,UYYYYYY,unresolved
+sens_c,win,broad,C,N1,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,N2,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,N3,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_c,win,broad,C,N4b,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,N4c,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,N5,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,N6,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,N7,YYYYYUY,chance to expose afterward
+sens_c,win,broad,C,N8,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,C,N9,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,L0,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,R1,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,R2,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,R3,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,R4,YNYYNYY,no chance
+sens_c,win,broad,D,R5,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,R6,UYYYYYY,unresolved
+sens_c,win,broad,D,N1,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,N2,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,N3,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_c,win,broad,D,N4b,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,N4c,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,N5,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,N6,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,N7,YYYYYUY,chance to expose afterward
+sens_c,win,broad,D,N8,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,D,N9,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,L0,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,R1,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,R2,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,R3,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,R4,YNYYNYY,no chance
+sens_c,win,broad,L,R5,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,R6,UYYYYYY,unresolved
+sens_c,win,broad,L,N1,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,N2,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,N3,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,N4a,YYYOYYY,consequence for obstruction before deployment
+sens_c,win,broad,L,N4b,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,N4c,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,N5,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,N6,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,N7,YYYYYUY,chance to expose afterward
+sens_c,win,broad,L,N8,YYYYYYY,chance to stop before deployment
+sens_c,win,broad,L,N9,YYYYYYY,chance to stop before deployment

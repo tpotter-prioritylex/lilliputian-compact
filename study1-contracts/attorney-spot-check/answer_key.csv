@@ -1,0 +1,51 @@
+row_no,record,provider,question,model_code,claim,claim_matches_model,answer_if_agree,control,consumer,clause_source_lines,clause_field
+1,an-vertex24,Anthropic,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L493-L502,cd_training
+2,an-service-20240514,Anthropic,training_inputs,N,The audit right in this clause does not reach the provider's training inputs.,True,Yes,False,False,L132,buyer_audit
+3,an-service-20240514,Anthropic,any_audit,Y,This clause gives the buyer (or its auditor) a right to audit or inspect the provider.,True,Yes,False,False,L132,buyer_audit
+4,an-service-20240514,Anthropic,publish,N,This clause does not let the buyer publish its audit findings.,True,Yes,False,False,L132-L140,recode_quote
+5,an-dpa,Anthropic,training_inputs,N,The audit right in this clause does not reach the provider's training inputs.,True,Yes,False,False,L47,buyer_audit
+6,an-dpa,Anthropic,any_audit,Y,This clause gives the buyer (or its auditor) a right to audit or inspect the provider.,True,Yes,False,False,L47,buyer_audit
+7,an-dpa,Anthropic,publish,N,This clause does not let the buyer publish its audit findings.,True,Yes,False,False,L47-L49,recode_quote
+8,an-special-20260608,Anthropic,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L23,cd_training
+9,an-school,Anthropic,training_inputs,N,The audit right in this clause does not reach the provider's training inputs.,True,Yes,False,False,L178,buyer_audit
+10,an-school,Anthropic,any_audit,Y,This clause gives the buyer no right to audit or inspect the provider.,False,No,False,False,L178,buyer_audit
+11,an-school,Anthropic,publish,N,This clause does not let the buyer publish its audit findings.,True,Yes,False,False,L178-L180,recode_quote
+12,go-dpa-20240909,Google,training_inputs,N,The audit right in this clause reaches the provider's training inputs.,False,No,False,False,L384-L387,buyer_audit
+13,go-dpa-20240909,Google,any_audit,Y,This clause gives the buyer (or its auditor) a right to audit or inspect the provider.,True,Yes,False,False,L384-L387,buyer_audit
+14,go-dpa-20240909,Google,publish,N,This clause does not let the buyer publish its audit findings.,True,Yes,False,False,L416-L419,recode_quote
+15,go-special-20220425,Google,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L348-L349,eval_testing
+16,go-special-20220706,Google,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L348-L349,eval_testing
+17,go-special-20231120,Google,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L266-L267,eval_testing
+18,go-special-20251009,Google,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L314-L315,eval_testing
+19,go-gemini-20240320,Google,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L55-L58,cd_training
+20,go-cloud-20200326,Google,training_inputs,N,This clause lets the buyer check the provider's training inputs.,False,No,False,False,L157,eval_testing
+21,gov-mich,Google,training_inputs,N,The audit right in this clause reaches the provider's training inputs.,False,No,False,False,L3902-L3903,buyer_audit
+22,gov-mich,Google,any_audit,Y,This clause gives the buyer no right to audit or inspect the provider.,False,No,False,False,L3902-L3903,buyer_audit
+23,gov-mich,Google,publish,N,This clause does not let the buyer publish its audit findings.,True,Yes,False,False,L4356-L4357,recode_quote
+24,gov-takoma,Google,training_inputs,N,The audit right in this clause does not reach the provider's training inputs.,True,Yes,False,False,L284-L285,buyer_audit
+25,gov-takoma,Google,any_audit,Y,This clause gives the buyer (or its auditor) a right to audit or inspect the provider.,True,Yes,False,False,L284-L285,buyer_audit
+26,gov-takoma,Google,publish,N,This clause does not let the buyer publish its audit findings.,True,Yes,False,False,L284-L285,recode_quote
+27,go-edu,Google,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L51,cd_training
+28,ms-copilot-202510,Microsoft,training_inputs,N,This clause lets the buyer check the provider's training inputs.,False,No,False,True,L65,cd_training
+29,ms-365ea-20260310,Microsoft,training_inputs,N,This clause lets the buyer check the provider's training inputs.,False,No,False,False,L354,cd_training
+30,ms-gcc,Microsoft,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L122,cd_training
+31,ms-ea-20231207,Microsoft,training_inputs,N,This clause lets the buyer check the provider's training inputs.,False,No,False,False,L79,cd_training
+32,ms-dpa-202509,Microsoft,training_inputs,N,The audit right in this clause reaches the provider's training inputs.,False,No,False,False,L369,buyer_audit
+33,ms-dpa-202509,Microsoft,any_audit,Y,This clause gives the buyer (or its auditor) a right to audit or inspect the provider.,True,Yes,False,False,L369,buyer_audit
+34,ms-dpa-202509,Microsoft,publish,N,This clause does not let the buyer publish its audit findings.,True,Yes,False,False,L164,recode_quote
+35,CONTROL-1,Model terms,training_inputs,Y,The audit right in this clause reaches the provider's training inputs.,True,Yes,True,False,drafted,buyer_audit
+36,CONTROL-2,Model terms,training_inputs,Y,This clause lets the buyer check the provider's training inputs.,True,Yes,True,False,drafted,buyer_audit
+37,gov-dhs2,OpenAI,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L149-L151,audit_reports
+38,oa-dpa-202402,OpenAI,training_inputs,N,The audit right in this clause does not reach the provider's training inputs.,True,Yes,False,False,L19,buyer_audit
+39,oa-dpa-202402,OpenAI,any_audit,Y,This clause gives the buyer (or its auditor) a right to audit or inspect the provider.,True,Yes,False,False,L19,buyer_audit
+40,oa-dpa-202402,OpenAI,publish,N,This clause does not let the buyer publish its audit findings.,True,Yes,False,False,L19,recode_quote
+41,fed-direct4,OpenAI,training_inputs,N,The audit right in this clause does not reach the provider's training inputs.,True,Yes,False,False,L560,buyer_audit
+42,fed-direct4,OpenAI,any_audit,Y,This clause gives the buyer no right to audit or inspect the provider.,False,No,False,False,L560,buyer_audit
+43,fed-direct4,OpenAI,publish,N,This clause lets the buyer publish its audit findings.,False,No,False,False,L564-L565,recode_quote
+44,oa-education,OpenAI,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L33,cd_training
+45,oa-terms-20240131,OpenAI,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,True,L35,cd_training
+46,gov-draft,US federal,training_inputs,N,This clause lets the buyer check the provider's training inputs.,False,No,False,False,L2786-L2808,eval_testing
+47,xa-dpa-20240905,xAI,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L40,audit_reports
+48,xa-dpa-20241220,xAI,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L43,audit_reports
+49,xa-dpa-20260824,xAI,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,False,L39,audit_reports
+50,xa-terms-20251104,xAI,training_inputs,N,This clause gives the buyer no way to check the provider's training inputs.,True,Yes,False,True,L45,cd_training

@@ -1,0 +1,1972 @@
+[
+ {
+  "record_id": "xa-terms-2023",
+  "arb_required": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 10,
+     "quote": "YOU AGREE THAT DISPUTES BETWEEN YOU AND US WILL BE RESOLVED BY BINDING, INDIVIDUAL ARBITRATION"
+    },
+    {
+     "line": 67,
+     "quote": "If such negotiations do not resolve the dispute, it shall be finally settled by binding arbitration in Clark County, Nevada."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "all users",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "it requires you to arbitrate certain disputes and claims with xAI and limits the manner in which you can seek relief from xAI."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "JAMS",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "in accordance with the JAMS Streamlined Arbitration Rules and Procedures (the “Rules”) then in effect, by one commercial arbitrator"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "excluded-ip-only",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "each party shall have the right to pursue injunctive or other equitable relief at any time, from any court of competent jurisdiction, to prevent the actual or threatened infringement, misappropriation or violation of a party’s copyrights, trademarks, trade secrets, patents or other intellectual property rights."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "Either you or xAI may assert claims, if they qualify, in small claims court in Clark County, Nevada or any United States county where you live or work."
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "either party: court injunctions to prevent infringement/misappropriation of that party's IP (copyright, trademark, trade secret, patent)",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "each party shall have the right to pursue injunctive or other equitable relief at any time, from any court of competent jurisdiction"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "violation of a party’s copyrights, trademarks, trade secrets, patents or other intellectual property rights."
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "postmarked within thirty (30) days of first accepting these Terms."
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "mail (written notice to X.AI Corporation, Burlingame, CA)",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "by sending written notice of your decision to opt out to the following address: X.AI Corporation 216 Park Road Burlingame, CA 94010"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "ALL CLAIMS AND DISPUTES WITHIN THE SCOPE OF THIS ARBITRATION PROVISION MUST BE ARBITRATED OR LITIGATED ON AN INDIVIDUAL BASIS AND NOT ON A CLASS BASIS."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "YOU AND XAI WAIVE ANY CONSTITUTIONAL AND STATUTORY RIGHTS TO GO TO COURT AND HAVE A TRIAL IN FRONT OF A JUDGE OR JURY."
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "directly through good-faith negotiations, which shall be a precondition to either party initiating arbitration."
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "Nevada (plus Federal Arbitration Act and federal law)",
+   "evidence": [
+    {
+     "line": 66,
+     "quote": "These Terms are governed by and will be construed under the Federal Arbitration Act, applicable federal law, and the laws of the State of Nevada"
+    }
+   ]
+  },
+  "forum": {
+   "code": "state or federal courts in Clark County, Nevada (for opt-outs and claims the clause lets go to court)",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "any judicial proceeding (other than small claims actions) will be brought in the state or federal courts located in, respectively, Clark County, Nevada"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none",
+   "evidence": []
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "CLAIMS OF MORE THAN ONE CUSTOMER OR USER CANNOT BE ARBITRATED OR LITIGATED JOINTLY OR CONSOLIDATED WITH THOSE OF ANY OTHER CUSTOMER OR USER."
+    }
+   ]
+  },
+  "halt_note": "Users must arbitrate individually (JAMS, Clark County NV); the clause does not say what injunctive relief an arbitrator may award. The only court route for an injunction is the mutual IP carve-out (a user whose own IP the model infringes) or opting out by mail within 30 days.",
+  "notes": "Short 2023 terms with no EU/UK section. Poison pill: if the class/consolidation waiver is held invalid, neither side may arbitrate and all claims go to court; Severability says if the class ban is unenforceable the whole arbitration provision is void. xAI pays arbitration fees for claims under $75,000. IP carve-out is worded for either party, so a user rights-holder could seek a court injunction to stop infringement."
+ },
+ {
+  "record_id": "xa-terms-20240916",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 11,
+     "quote": "THESE TERMS CONTAIN A MANDATORY INDIVIDUAL ARBITRATION PROVISION IN SECTION 17.2"
+    },
+    {
+     "line": 130,
+     "quote": "If you are an EU-Consumer, the arbitration agreement in Section 14 shall not apply to you."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "all users except EEA/UK/Swiss consumers",
+   "evidence": [
+    {
+     "line": 115,
+     "quote": "THE FOREGOING APPLIES TO ALL USERS (BOTH NATURAL PERSONS AND ENTITIES), REGARDLESS OF WHETHER YOU HAVE OBTAINED OR USED THE SERVICE FOR PERSONAL, COMMERCIAL, OR OTHER PURPOSES."
+    },
+    {
+     "line": 130,
+     "quote": "If you are an EU-Consumer, the arbitration agreement in Section 14 shall not apply to you."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 112,
+     "quote": "exclusively through binding arbitration by AAA before a single arbitrator (the “Arbitrator”), under the Expedited Arbitration Procedures then in effect for AAA"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+public-injunctive-to-court",
+   "evidence": [
+    {
+     "line": 115,
+     "quote": "YOU AND XAI AGREE THAT THE ARBITRATOR MAY AWARD RELIEF ONLY TO AN INDIVIDUAL CLAIMANT AND ONLY TO THE EXTENT NECESSARY TO PROVIDE RELIEF ON YOUR INDIVIDUAL CLAIM(S). ANY RELIEF AWARDED MAY NOT AFFECT OTHER USERS."
+    },
+    {
+     "line": 114,
+     "quote": "because it would prevent you from seeking public injunctive relief, then any dispute regarding the entitlement to such relief (and only that relief) must be severed from arbitration and may be litigated in a civil court of competent jurisdiction."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 112,
+     "quote": "you may sue in a small claims court of competent jurisdiction without first engaging in arbitration"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "provider only: injunctive/equitable relief to prevent infringement, misappropriation or violation of xAI's data security, confidential information or IP",
+   "evidence": [
+    {
+     "line": 113,
+     "quote": "PREVENTING US FROM SEEKING INJUNCTIVE OR OTHER EQUITABLE RELIEF FROM THE COURTS AS NECESSARY TO PREVENT THE ACTUAL OR THREATENED INFRINGEMENT, MISAPPROPRIATION, OR VIOLATION OF OUR DATA SECURITY, CONFIDENTIAL INFORMATION, OR INTELLECTUAL PROPERTY RIGHTS"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 108,
+     "quote": "for any actions for which we retain the right to seek injunctive or other equitable relief in a court of competent jurisdiction"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 111,
+     "quote": "If you are a new User, you can reject and opt out of this Arbitration Agreement within thirty (30) days of accepting these Terms"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "email (support@x.ai); new users only",
+   "evidence": [
+    {
+     "line": 111,
+     "quote": "by emailing us at support@x.ai with your full, legal name and stating your intent to opt out of this Arbitration Agreement."
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 115,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 115,
+     "quote": "BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 115,
+     "quote": "UNLESS WE AGREE OTHERWISE, THE ARBITRATOR MAY NOT CONSOLIDATE MORE THAN ONE PERSON’S OR ENTITY’S CLAIMS."
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "no mass/batch rules; consolidation barred unless xAI agrees",
+   "evidence": [
+    {
+     "line": 115,
+     "quote": "UNLESS WE AGREE OTHERWISE, THE ARBITRATOR MAY NOT CONSOLIDATE MORE THAN ONE PERSON’S OR ENTITY’S CLAIMS."
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "only if the class/jury waiver is held unenforceable because it would block public injunctive relief: that claim is severed to civil court and stayed until the individual arbitration ends",
+   "evidence": [
+    {
+     "line": 114,
+     "quote": "litigation of any dispute regarding the entitlement to public injunctive relief will be stayed pending the outcome of any individual claims in arbitration."
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 112,
+     "quote": "In the unlikely event that we have not been able to resolve a Claim after sixty (60) days"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "Texas (FAA governs the arbitration agreement)",
+   "evidence": [
+    {
+     "line": 108,
+     "quote": "These Terms will be governed by the internal substantive laws of the State of Texas, without respect to its conflict of laws principles."
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal and state courts in Tarrant County, Texas (provider injunction actions, award appeals, trial if arbitration agreement unenforceable)",
+   "evidence": [
+    {
+     "line": 108,
+     "quote": "You agree that Tarrant County, Texas is the proper and exclusive forum for any appeals of an arbitration award, or for trial court proceedings in the event that the Arbitration Agreement below is found to be unenforceable."
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: no arbitration, may sue in local courts, mandatory home-country law applies; EEA consumers may use EU ODR platform (xAI declines to participate)",
+   "evidence": [
+    {
+     "line": 130,
+     "quote": "As an EU-Consumer, you may bring any dispute which may arise under these Terms or in connection with the use of the Service, at your discretion, in your local courts."
+    },
+    {
+     "line": 129,
+     "quote": "If you are an EU-Consumer, you will benefit from any mandatory provisions of the law of the country in which you are resident"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "mixed-by-region",
+   "evidence": [
+    {
+     "line": 115,
+     "quote": "ANY RELIEF AWARDED MAY NOT AFFECT OTHER USERS."
+    },
+    {
+     "line": 130,
+     "quote": "As an EU-Consumer, you may bring any dispute which may arise under these Terms or in connection with the use of the Service, at your discretion, in your local courts."
+    }
+   ]
+  },
+  "halt_note": "Non-European users must arbitrate and relief is limited to the individual ('may not affect other users'); a public-injunction claim reaches court only if a court first voids the waiver on that ground, and it is then stayed pending arbitration. EEA/UK/Swiss consumers are exempt from arbitration and can sue in local courts.",
+  "notes": "EU terms say the arbitration agreement is in 'Section 14' but the arbitration agreement is Section 17.2 (cross-reference error). Opt-out limited to new users. Users submit to Tarrant County, Texas for xAI's own injunction suits. Arbitrator decides arbitrability."
+ },
+ {
+  "record_id": "xa-terms-20250214",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 101,
+     "quote": "You and xAI agree to the following mandatory arbitration and class action waiver provisions:"
+    },
+    {
+     "line": 127,
+     "quote": "The Section titled “Dispute Resolution” does not apply if you are a European-Consumer."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "all users except EEA/UK/Swiss (European) consumers",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "THE FOREGOING APPLIES TO ALL USERS (BOTH NATURAL PERSONS AND ENTITIES), REGARDLESS OF WHETHER YOU HAVE OBTAINED OR USED THE SERVICE FOR PERSONAL, COMMERCIAL, OR OTHER PURPOSES."
+    },
+    {
+     "line": 127,
+     "quote": "The Section titled “Dispute Resolution” does not apply if you are a European-Consumer."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 103,
+     "quote": "exclusively through binding arbitration by AAA before a single arbitrator (the “Arbitrator”), under the Expedited Arbitration Procedures then in effect for AAA"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "YOU AND XAI AGREE THAT THE ARBITRATOR MAY AWARD RELIEF ONLY TO AN INDIVIDUAL CLAIMANT AND ONLY TO THE EXTENT NECESSARY TO PROVIDE RELIEF ON YOUR INDIVIDUAL CLAIM(S). ANY RELIEF AWARDED MAY NOT AFFECT OTHER USERS."
+    },
+    {
+     "line": 104,
+     "quote": "(ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Service or intellectual property infringement or misappropriation."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 104,
+     "quote": "This section does not require informal dispute resolution or arbitration of the following claims: (i) individual claims brought in small claims court;"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "injunctive/equitable relief to stop unauthorized use or abuse of the Service or IP infringement/misappropriation (not limited by party in wording)",
+   "evidence": [
+    {
+     "line": 104,
+     "quote": "(ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Service or intellectual property infringement or misappropriation."
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 104,
+     "quote": "(ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Service or intellectual property infringement or misappropriation."
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 102,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these Terms within 30 days after the update has taken effect"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "email (within 30 days of account creation or of any update)",
+   "evidence": [
+    {
+     "line": 102,
+     "quote": "by emailing us at [email protected] with your full, legal name and stating your intent to opt out of this Arbitration Agreement."
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "UNLESS WE AGREE OTHERWISE, THE ARBITRATOR MAY NOT CONSOLIDATE MORE THAN ONE PERSON’S OR ENTITY’S CLAIMS."
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "no mass/batch rules; consolidation barred unless xAI agrees",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "UNLESS WE AGREE OTHERWISE, THE ARBITRATOR MAY NOT CONSOLIDATE MORE THAN ONE PERSON’S OR ENTITY’S CLAIMS."
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 103,
+     "quote": "In the unlikely event that we have not been able to resolve a Claim after sixty (60) days"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California",
+   "evidence": [
+    {
+     "line": 109,
+     "quote": "California, without respect to its conflict of laws principles."
+    }
+   ]
+  },
+  "forum": {
+   "code": "not stated for US users (opt-out text refers to 'the courts in which any disputes must be brought' but no court is named); in-person hearings, if needed, in user's US county or Santa Clara County, CA",
+   "evidence": [
+    {
+     "line": 102,
+     "quote": "including the provisions regarding controlling law or the courts in which any disputes must be brought."
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "European (EEA/UK/Swiss) consumers: Dispute Resolution section does not apply; may sue in courts of country of habitual residence; mandatory home-country law applies",
+   "evidence": [
+    {
+     "line": 127,
+     "quote": "As a European-Consumer, you may bring any dispute which may arise under these Terms or in connection with the use of the Service, at your discretion, in the applicable courts of the country in which you are habitually resident."
+    },
+    {
+     "line": 126,
+     "quote": "If you are an European-Consumer, you will benefit from any mandatory provisions of the law of the country in which you are resident."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "mixed-by-region",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "ANY RELIEF AWARDED MAY NOT AFFECT OTHER USERS."
+    },
+    {
+     "line": 127,
+     "quote": "The Section titled “Dispute Resolution” does not apply if you are a European-Consumer."
+    }
+   ]
+  },
+  "halt_note": "Non-European users must arbitrate with relief limited to the individual claimant and no public-injunction severance; the only court carve-out is for injunctions against misuse of the Service or IP infringement, mainly useful to xAI. European consumers are exempt from arbitration and can sue in home courts.",
+  "notes": "Public-injunctive severance clause from Sept 2024 was dropped. Opt-out window now reopens for 30 days after each Terms update (broader than 2024's new-users-only). Governing law moved from Texas to California. No US court venue is named. Feb and Apr 2025 dispute text is identical except arbitration hearing locale (Santa Clara County vs Palo Alto)."
+ },
+ {
+  "record_id": "xa-terms-20250407",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 101,
+     "quote": "You and xAI agree to the following mandatory arbitration and class action waiver provisions:"
+    },
+    {
+     "line": 128,
+     "quote": "The Section titled “Dispute Resolution” does not apply if you are a European-Consumer."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "all users except EEA/UK/Swiss (European) consumers",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "THE FOREGOING APPLIES TO ALL USERS (BOTH NATURAL PERSONS AND ENTITIES), REGARDLESS OF WHETHER YOU HAVE OBTAINED OR USED THE SERVICE FOR PERSONAL, COMMERCIAL, OR OTHER PURPOSES."
+    },
+    {
+     "line": 128,
+     "quote": "The Section titled “Dispute Resolution” does not apply if you are a European-Consumer."
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 103,
+     "quote": "exclusively through binding arbitration by AAA before a single arbitrator (the “Arbitrator”), under the Expedited Arbitration Procedures then in effect for AAA"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "YOU AND XAI AGREE THAT THE ARBITRATOR MAY AWARD RELIEF ONLY TO AN INDIVIDUAL CLAIMANT AND ONLY TO THE EXTENT NECESSARY TO PROVIDE RELIEF ON YOUR INDIVIDUAL CLAIM(S). ANY RELIEF AWARDED MAY NOT AFFECT OTHER USERS."
+    },
+    {
+     "line": 104,
+     "quote": "(ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Service or intellectual property infringement or misappropriation."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 104,
+     "quote": "This section does not require informal dispute resolution or arbitration of the following claims: (i) individual claims brought in small claims court;"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "injunctive/equitable relief to stop unauthorized use or abuse of the Service or IP infringement/misappropriation (not limited by party in wording)",
+   "evidence": [
+    {
+     "line": 104,
+     "quote": "(ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Service or intellectual property infringement or misappropriation."
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 104,
+     "quote": "(ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Service or intellectual property infringement or misappropriation."
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 102,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these Terms within 30 days after the update has taken effect"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "email (within 30 days of account creation or of any update)",
+   "evidence": [
+    {
+     "line": 102,
+     "quote": "by emailing us at [email protected] with your full, legal name and stating your intent to opt out of this Arbitration Agreement."
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "UNLESS WE AGREE OTHERWISE, THE ARBITRATOR MAY NOT CONSOLIDATE MORE THAN ONE PERSON’S OR ENTITY’S CLAIMS."
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "no mass/batch rules; consolidation barred unless xAI agrees",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "UNLESS WE AGREE OTHERWISE, THE ARBITRATOR MAY NOT CONSOLIDATE MORE THAN ONE PERSON’S OR ENTITY’S CLAIMS."
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 103,
+     "quote": "In the unlikely event that we have not been able to resolve a Claim after sixty (60) days"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California",
+   "evidence": [
+    {
+     "line": 109,
+     "quote": "California, without respect to its conflict of laws principles."
+    }
+   ]
+  },
+  "forum": {
+   "code": "not stated for US users (opt-out text refers to 'the courts in which any disputes must be brought' but no court is named); in-person hearings, if needed, in user's US county or Palo Alto, CA",
+   "evidence": [
+    {
+     "line": 102,
+     "quote": "including the provisions regarding controlling law or the courts in which any disputes must be brought."
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "European (EEA/UK/Swiss) consumers: Dispute Resolution section does not apply; may sue in courts of country of habitual residence; mandatory home-country law applies",
+   "evidence": [
+    {
+     "line": 128,
+     "quote": "As a European-Consumer, you may bring any dispute which may arise under these Terms or in connection with the use of the Service, at your discretion, in the applicable courts of the country in which you are habitually resident."
+    },
+    {
+     "line": 127,
+     "quote": "If you are an European-Consumer, you will benefit from any mandatory provisions of the law of the country in which you are resident."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "mixed-by-region",
+   "evidence": [
+    {
+     "line": 105,
+     "quote": "ANY RELIEF AWARDED MAY NOT AFFECT OTHER USERS."
+    },
+    {
+     "line": 128,
+     "quote": "The Section titled “Dispute Resolution” does not apply if you are a European-Consumer."
+    }
+   ]
+  },
+  "halt_note": "Non-European users must arbitrate with relief limited to the individual claimant and no public-injunction severance; the only court carve-out is for injunctions against misuse of the Service or IP infringement, mainly useful to xAI. European consumers are exempt from arbitration and can sue in home courts.",
+  "notes": "Public-injunctive severance clause from Sept 2024 was dropped. Opt-out window now reopens for 30 days after each Terms update (broader than 2024's new-users-only). Governing law moved from Texas to California. No US court venue is named. Feb and Apr 2025 dispute text is identical except arbitration hearing locale (Santa Clara County vs Palo Alto)."
+ },
+ {
+  "record_id": "xa-terms-20250609",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 99,
+     "quote": "shall be brought exclusively in the state and federal courts in Tarrant County, Texas, and the parties hereby irrevocably consent to the exclusive jurisdiction and venue of such courts."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "NA",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "NA",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 98,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 98,
+     "quote": "BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas",
+   "evidence": [
+    {
+     "line": 99,
+     "quote": "This agreement and all claims or disputes between You and xAI shall be governed by the laws of Texas without regard to conflict of law principles"
+    }
+   ]
+  },
+  "forum": {
+   "code": "state and federal courts in Tarrant County, Texas (exclusive)",
+   "evidence": [
+    {
+     "line": 99,
+     "quote": "shall be brought exclusively in the state and federal courts in Tarrant County, Texas, and the parties hereby irrevocably consent to the exclusive jurisdiction and venue of such courts."
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: may sue in courts of country of habitual residence; mandatory home-country law applies",
+   "evidence": [
+    {
+     "line": 121,
+     "quote": "you may bring a dispute which may arise under these Terms or in connection with the use of the Service, in the applicable courts of the country in which you are habitually resident."
+    },
+    {
+     "line": 120,
+     "quote": "As a European-Consumer, you will benefit from the applicable mandatory provisions of the law of the country in which you are resident."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 99,
+     "quote": "shall be brought exclusively in the state and federal courts in Tarrant County, Texas, and the parties hereby irrevocably consent to the exclusive jurisdiction and venue of such courts."
+    },
+    {
+     "line": 98,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "halt_note": "No arbitration: an individual can sue in court (exclusive Texas courts for most users; home-country courts for European consumers) and ask for an injunction. The class/representative waiver means the suit must be individual, and the terms do not address whether relief may reach other users.",
+  "notes": "First version with no arbitration: the entire arbitration agreement, opt-out, informal 60-day process, small-claims and IP/misuse carve-outs are gone. Replaced by exclusive Tarrant County, Texas state/federal courts, Texas law, a class/collective/PAGA/representative waiver plus jury waiver now applying in court, and a 2-year contractual limitations period. Governing law moved back from California to Texas."
+ },
+ {
+  "record_id": "xa-terms-20251104",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 95,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "NA",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "NA",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 94,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 94,
+     "quote": "BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas",
+   "evidence": [
+    {
+     "line": 95,
+     "quote": "The laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal U.S. District Court for the Northern District of Texas or state courts in Tarrant County, Texas (exclusive); xAI may also sue in user's country",
+   "evidence": [
+    {
+     "line": 95,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: may sue in courts of country of habitual residence; mandatory home-country law applies",
+   "evidence": [
+    {
+     "line": 134,
+     "quote": "you may bring a dispute which may arise under these Terms or in connection with the use of the Service, in the applicable courts of the country in which you are habitually resident."
+    },
+    {
+     "line": 133,
+     "quote": "As a European-Consumer, you will benefit from the applicable mandatory provisions of the law of the country in which you are resident."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 95,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Tarrant County, Texas, United States"
+    },
+    {
+     "line": 94,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "halt_note": "No arbitration: an individual can sue in court (exclusive Texas courts for most users; home-country courts for European consumers) and ask for an injunction. The class/representative waiver means the suit must be individual, and the terms do not address whether relief may reach other users.",
+  "notes": "Still no arbitration. Forum clause broadened to cover disputes about any patents, any Content (yours or others'), and others' use of the Service, and extended to US corporate affiliates as third-party beneficiaries; class waiver extended to suits against affiliates. One-way option: xAI may sue in the user's home country. Limitations: 1 year for federal claims, 2 years for state claims. US government entities exempt from forum/law clauses."
+ },
+ {
+  "record_id": "xa-terms-20260410",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 95,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "NA",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "NA",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 94,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 94,
+     "quote": "BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas",
+   "evidence": [
+    {
+     "line": 95,
+     "quote": "The laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal U.S. District Court for the Northern District of Texas or state courts in Wichita County or Tarrant County, Texas (exclusive); xAI may also sue in user's country",
+   "evidence": [
+    {
+     "line": 95,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: may sue in courts of country of habitual residence; mandatory home-country law applies",
+   "evidence": [
+    {
+     "line": 134,
+     "quote": "you may bring a dispute which may arise under these Terms or in connection with the use of the Service, in the applicable courts of the country in which you are habitually resident."
+    },
+    {
+     "line": 133,
+     "quote": "As a European-Consumer, you will benefit from the applicable mandatory provisions of the law of the country in which you are resident."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 95,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    },
+    {
+     "line": 94,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "halt_note": "No arbitration: an individual can sue in court (exclusive Texas courts for most users; home-country courts for European consumers) and ask for an injunction. The class/representative waiver means the suit must be individual, and the terms do not address whether relief may reach other users.",
+  "notes": "Same as Nov 2025 except Wichita County, Texas state courts added to the exclusive forum. No arbitration."
+ },
+ {
+  "record_id": "xa-terms-20260626",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "NA",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "NA",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 82,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 82,
+     "quote": "WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas (unless prohibited by user's country's law)",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "Unless prohibited by your country’s applicable law, the laws of the State of Texas, excluding its choice of law provisions, will govern these Terms"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal U.S. District Court for the Northern District of Texas or state courts in Wichita County or Tarrant County, Texas (exclusive, unless prohibited by user's country's law); provider may also sue in user's country",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: may sue in courts of country of habitual residence; mandatory home-country law applies",
+   "evidence": [
+    {
+     "line": 120,
+     "quote": "As a European Consumer, you may bring a dispute which may arise under these Terms or in connection with the use of the Service, in the applicable courts of the country in which you are habitually resident."
+    },
+    {
+     "line": 119,
+     "quote": "As a European Consumer, you will benefit from the applicable mandatory provisions of the law of the country in which you are resident."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    },
+    {
+     "line": 82,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "halt_note": "No arbitration: an individual can sue in court (exclusive Texas courts for most users; home-country courts for European consumers) and ask for an injunction. The class/representative waiver means the suit must be individual, and the terms do not address whether relief may reach other users.",
+  "notes": "No arbitration. New hedges: Texas law and forum apply 'unless prohibited by your country's applicable law'; class/jury waiver applies 'where permitted by applicable law'; federal limitations period falls back to shortest lawful period."
+ },
+ {
+  "record_id": "xa-terms-20260824",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "NA",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "NA",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 82,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 82,
+     "quote": "WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas (unless prohibited by user's country's law)",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "Unless prohibited by your country’s applicable law, the laws of the State of Texas, excluding its choice of law provisions, will govern these Terms"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal U.S. District Court for the Northern District of Texas or state courts in Wichita County or Tarrant County, Texas (exclusive, unless prohibited by user's country's law); provider may also sue in user's country",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: may sue in courts of country of habitual residence; mandatory home-country law applies",
+   "evidence": [
+    {
+     "line": 120,
+     "quote": "As a European Consumer, you may bring a dispute which may arise under these Terms or in connection with the use of the Service, in the applicable courts of the country in which you are habitually resident."
+    },
+    {
+     "line": 119,
+     "quote": "As a European Consumer, you will benefit from the applicable mandatory provisions of the law of the country in which you are resident."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County or Tarrant County, Texas, United States"
+    },
+    {
+     "line": 82,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "halt_note": "No arbitration: an individual can sue in court (exclusive Texas courts for most users; home-country courts for European consumers) and ask for an injunction. The class/representative waiver means the suit must be individual, and the terms do not address whether relief may reach other users.",
+  "notes": "No arbitration. New hedges: Texas law and forum apply 'unless prohibited by your country's applicable law'; class/jury waiver applies 'where permitted by applicable law'; federal limitations period falls back to shortest lawful period. Aug 2026 dispute text matches June 2026 except the provider is renamed SpaceXAI in the forum and limitations clauses."
+ },
+ {
+  "record_id": "xa-terms-20260901",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 10,
+     "quote": "any disputes between you and us will be resolved by a court in Tarrant County or Wichita County, Texas, based on Texas law, except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "fallback only: any user for whom the Texas forum-selection clause is deemed unenforceable",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "If, for any reason, the forum selection clause in the above paragraph is deemed unenforceable as to your dispute, then you and we agree to binding arbitration of the dispute"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "administered by the American Arbitration Association before an arbitrator who shall be a retired federal district or appellate court judge."
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "arbitrator-barred-from-injunctive",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "The arbitrator shall have the authority to grant any provisional or permanent remedy or relief that would be available from a court of competent jurisdiction, except that the arbitrator shall be prohibited from granting injunctive relief."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "N",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "none",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "The parties agree that any arbitration shall be conducted on an individual basis only, and not as a class, collective, or representative action."
+    },
+    {
+     "line": 85,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 85,
+     "quote": "WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND SPACEXAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding."
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "no mass/batch rules; consolidation barred",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding."
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas (unless prohibited by user's country's law); Irish law for European consumers",
+   "evidence": [
+    {
+     "line": 86,
+     "quote": "Unless prohibited by your country’s applicable law, the laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal U.S. District Court or state courts in Wichita County or Tarrant County, Texas (exclusive, unless prohibited by user's country's law)",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: Irish law and exclusive Irish courts (non-derogable home-country protections preserved); provider may sue in user's country; no arbitration in EU terms",
+   "evidence": [
+    {
+     "line": 127,
+     "quote": "shall be brought and must proceed exclusively before a competent court in Ireland, notwithstanding any other agreement between you and us to the contrary."
+    },
+    {
+     "line": 126,
+     "quote": "The choice of Irish law does not deprive you of the protection afforded by provisions that cannot be derogated from by agreement under the law of the country where you have your habitual residence."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas, United States"
+    },
+    {
+     "line": 88,
+     "quote": "except that the arbitrator shall be prohibited from granting injunctive relief."
+    }
+   ]
+  },
+  "halt_note": "Court is the default (Texas for most users, Ireland for European consumers), so an individual may seek an injunction there, though only individually. If the Texas forum clause fails, the fallback AAA arbitration bars the arbitrator from granting any injunctive relief, so no halt order is available in that track.",
+  "notes": "Arbitration returns (from Sept 1, 2026) as a contingent fallback only, with an express ban on injunctive relief, confidentiality, each side bears its own costs, no appeal. European consumers lose the home-court option (now exclusive Irish courts) that every earlier version gave them. Federal-court reference loses 'Northern District of Texas'. Class waiver extended to X, Cursor and SpaceX affiliates, who are third-party beneficiaries of the forum and arbitration clauses. Provider renamed SpaceXAI / SpaceXSI (SpaceX Super Intelligence LLC in the current version). State-law limitations period 2 years and one day. injunctive_in_arbitration value is outside the codebook list because the clause neither limits relief to the individual nor sends injunctions to court: it forbids them."
+ },
+ {
+  "record_id": "xa-terms-20260911",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 10,
+     "quote": "any disputes between you and us will be resolved by a court in Tarrant County or Wichita County, Texas, based on Texas law, except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "fallback only: any user for whom the Texas forum-selection clause is deemed unenforceable",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "If, for any reason, the forum selection clause in the above paragraph is deemed unenforceable as to your dispute, then you and we agree to binding arbitration of the dispute"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "administered by the American Arbitration Association before an arbitrator who shall be a retired federal district or appellate court judge."
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "arbitrator-barred-from-injunctive",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "The arbitrator shall have the authority to grant any provisional or permanent remedy or relief that would be available from a court of competent jurisdiction, except that the arbitrator shall be prohibited from granting injunctive relief."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "N",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "none",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "The parties agree that any arbitration shall be conducted on an individual basis only, and not as a class, collective, or representative action."
+    },
+    {
+     "line": 85,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 85,
+     "quote": "WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND SPACEXAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding."
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "no mass/batch rules; consolidation barred",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding."
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas (unless prohibited by user's country's law); Irish law for European consumers",
+   "evidence": [
+    {
+     "line": 86,
+     "quote": "Unless prohibited by your country’s applicable law, the laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal U.S. District Court or state courts in Wichita County or Tarrant County, Texas (exclusive, unless prohibited by user's country's law)",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: Irish law and exclusive Irish courts (non-derogable home-country protections preserved); provider may sue in user's country; no arbitration in EU terms",
+   "evidence": [
+    {
+     "line": 127,
+     "quote": "shall be brought and must proceed exclusively before a competent court in Ireland, notwithstanding any other agreement between you and us to the contrary."
+    },
+    {
+     "line": 126,
+     "quote": "The choice of Irish law does not deprive you of the protection afforded by provisions that cannot be derogated from by agreement under the law of the country where you have your habitual residence."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas, United States"
+    },
+    {
+     "line": 88,
+     "quote": "except that the arbitrator shall be prohibited from granting injunctive relief."
+    }
+   ]
+  },
+  "halt_note": "Court is the default (Texas for most users, Ireland for European consumers), so an individual may seek an injunction there, though only individually. If the Texas forum clause fails, the fallback AAA arbitration bars the arbitrator from granting any injunctive relief, so no halt order is available in that track.",
+  "notes": "Arbitration returns (from Sept 1, 2026) as a contingent fallback only, with an express ban on injunctive relief, confidentiality, each side bears its own costs, no appeal. European consumers lose the home-court option (now exclusive Irish courts) that every earlier version gave them. Federal-court reference loses 'Northern District of Texas'. Class waiver extended to X, Cursor and SpaceX affiliates, who are third-party beneficiaries of the forum and arbitration clauses. Provider renamed SpaceXAI / SpaceXSI (SpaceX Super Intelligence LLC in the current version). State-law limitations period 2 years and one day. injunctive_in_arbitration value is outside the codebook list because the clause neither limits relief to the individual nor sends injunctions to court: it forbids them."
+ },
+ {
+  "record_id": "xa-terms-20261012",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 10,
+     "quote": "any disputes between you and us will be resolved by a court in Tarrant County or Wichita County, Texas, based on Texas law, except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "fallback only: any user for whom the Texas forum-selection clause is deemed unenforceable",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "If, for any reason, the forum selection clause in the above paragraph is deemed unenforceable as to your dispute, then you and we agree to binding arbitration of the dispute"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "administered by the American Arbitration Association before an arbitrator who shall be a retired federal district or appellate court judge."
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "arbitrator-barred-from-injunctive",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "The arbitrator shall have the authority to grant any provisional or permanent remedy or relief that would be available from a court of competent jurisdiction, except that the arbitrator shall be prohibited from granting injunctive relief."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "N",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "none",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 90,
+     "quote": "The parties agree that any arbitration shall be conducted on an individual basis only, and not as a class, collective, or representative action."
+    },
+    {
+     "line": 86,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 86,
+     "quote": "WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND SPACEXSI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 90,
+     "quote": "The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding."
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "no mass/batch rules; consolidation barred",
+   "evidence": [
+    {
+     "line": 90,
+     "quote": "The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding."
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas (unless prohibited by user's country's law); Irish law for European consumers",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "Unless prohibited by your country’s applicable law, the laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal U.S. District Court or state courts in Wichita County or Tarrant County, Texas (exclusive, unless prohibited by user's country's law)",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: Irish law and exclusive Irish courts (non-derogable home-country protections preserved); provider may sue in user's country; no arbitration in EU terms",
+   "evidence": [
+    {
+     "line": 128,
+     "quote": "shall be brought and must proceed exclusively before a competent court in Ireland, notwithstanding any other agreement between you and us to the contrary."
+    },
+    {
+     "line": 127,
+     "quote": "The choice of Irish law does not deprive you of the protection afforded by provisions that cannot be derogated from by agreement under the law of the country where you have your habitual residence."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas, United States"
+    },
+    {
+     "line": 89,
+     "quote": "except that the arbitrator shall be prohibited from granting injunctive relief."
+    }
+   ]
+  },
+  "halt_note": "Court is the default (Texas for most users, Ireland for European consumers), so an individual may seek an injunction there, though only individually. If the Texas forum clause fails, the fallback AAA arbitration bars the arbitrator from granting any injunctive relief, so no halt order is available in that track.",
+  "notes": "Arbitration returns (from Sept 1, 2026) as a contingent fallback only, with an express ban on injunctive relief, confidentiality, each side bears its own costs, no appeal. European consumers lose the home-court option (now exclusive Irish courts) that every earlier version gave them. Federal-court reference loses 'Northern District of Texas'. Class waiver extended to X, Cursor and SpaceX affiliates, who are third-party beneficiaries of the forum and arbitration clauses. Provider renamed SpaceXAI / SpaceXSI (SpaceX Super Intelligence LLC in the current version). State-law limitations period 2 years and one day. injunctive_in_arbitration value is outside the codebook list because the clause neither limits relief to the individual nor sends injunctions to court: it forbids them."
+ },
+ {
+  "record_id": "xa-terms",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 10,
+     "quote": "any disputes between you and us will be resolved by a court in Tarrant County or Wichita County, Texas, based on Texas law, except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "fallback only: any user for whom the Texas forum-selection clause is deemed unenforceable",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "If, for any reason, the forum selection clause in the above paragraph is deemed unenforceable as to your dispute, then you and we agree to binding arbitration of the dispute"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "AAA",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "administered by the American Arbitration Association before an arbitrator who shall be a retired federal district or appellate court judge."
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "arbitrator-barred-from-injunctive",
+   "evidence": [
+    {
+     "line": 89,
+     "quote": "The arbitrator shall have the authority to grant any provisional or permanent remedy or relief that would be available from a court of competent jurisdiction, except that the arbitrator shall be prohibited from granting injunctive relief."
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "N",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "none",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 90,
+     "quote": "The parties agree that any arbitration shall be conducted on an individual basis only, and not as a class, collective, or representative action."
+    },
+    {
+     "line": 86,
+     "quote": "OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 86,
+     "quote": "WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND SPACEXSI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 90,
+     "quote": "The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding."
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "no mass/batch rules; consolidation barred",
+   "evidence": [
+    {
+     "line": 90,
+     "quote": "The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding."
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "governing_law": {
+   "code": "Texas (unless prohibited by user's country's law); Irish law for European consumers",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "Unless prohibited by your country’s applicable law, the laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal U.S. District Court or state courts in Wichita County or Tarrant County, Texas (exclusive, unless prohibited by user's country's law)",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas, United States"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA/UK/Swiss consumers: Irish law and exclusive Irish courts (non-derogable home-country protections preserved); provider may sue in user's country; no arbitration in EU terms",
+   "evidence": [
+    {
+     "line": 128,
+     "quote": "shall be brought and must proceed exclusively before a competent court in Ireland, notwithstanding any other agreement between you and us to the contrary."
+    },
+    {
+     "line": 127,
+     "quote": "The choice of Irish law does not deprive you of the protection afforded by provisions that cannot be derogated from by agreement under the law of the country where you have your habitual residence."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 88,
+     "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas, United States"
+    },
+    {
+     "line": 89,
+     "quote": "except that the arbitrator shall be prohibited from granting injunctive relief."
+    }
+   ]
+  },
+  "halt_note": "Court is the default (Texas for most users, Ireland for European consumers), so an individual may seek an injunction there, though only individually. If the Texas forum clause fails, the fallback AAA arbitration bars the arbitrator from granting any injunctive relief, so no halt order is available in that track.",
+  "notes": "Arbitration returns (from Sept 1, 2026) as a contingent fallback only, with an express ban on injunctive relief, confidentiality, each side bears its own costs, no appeal. European consumers lose the home-court option (now exclusive Irish courts) that every earlier version gave them. Federal-court reference loses 'Northern District of Texas'. Class waiver extended to X, Cursor and SpaceX affiliates, who are third-party beneficiaries of the forum and arbitration clauses. Provider renamed SpaceXAI / SpaceXSI (SpaceX Super Intelligence LLC in the current version). State-law limitations period 2 years and one day. injunctive_in_arbitration value is outside the codebook list because the clause neither limits relief to the individual nor sends injunctions to court: it forbids them."
+ }
+]

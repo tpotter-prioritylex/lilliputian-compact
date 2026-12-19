@@ -1,0 +1,1198 @@
+[
+ {
+  "record_id": "an-terms-20240501",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California",
+  "forum": "state or federal courts located in San Francisco, California (exclusive)",
+  "regional_exceptions": "none (user waives claims under laws of other jurisdictions; no EU/UK carve-out in this text)",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause and no class or jury waiver: a user's dispute goes to state or federal court in San Francisco, which can hear a request for injunctive relief. Nothing in the terms limits the scope of relief a user may seek.",
+  "notes": "Equitable-relief clause runs one way: the user concedes irreparable harm and waives opposition to injunctions and any bond if the user breaches Section 3 (Use of Our Services); nothing comparable runs in the user's favor.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "arb_who": [],
+   "arb_forum_rules": [],
+   "injunctive_in_arbitration": [],
+   "small_claims_carveout": [],
+   "provider_court_carveout": [],
+   "provider_carveout_asymmetric": [],
+   "optout_days": [],
+   "optout_method": [],
+   "class_waiver": [],
+   "jury_waiver": [],
+   "mass_arb_rules": [],
+   "mass_arb_detail": [],
+   "public_injunctive": [],
+   "informal_period_days": [],
+   "governing_law": [
+    {
+     "line": 96,
+     "quote": "Our Terms will be governed by, and construed and interpreted in accordance with, the laws of the State of California without giving effect to conflict of law principles."
+    }
+   ],
+   "forum": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 96,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 96,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 95,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 95,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms-20240613",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California",
+  "forum": "state or federal courts located in San Francisco, California (exclusive)",
+  "regional_exceptions": "none (user waives claims under laws of other jurisdictions; no EU/UK carve-out in this text)",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause and no class or jury waiver: a user's dispute goes to state or federal court in San Francisco, which can hear a request for injunctive relief. Nothing in the terms limits the scope of relief a user may seek.",
+  "notes": "Equitable-relief clause runs one way: the user concedes irreparable harm and waives opposition to injunctions and any bond if the user breaches Section 3 (Use of Our Services); nothing comparable runs in the user's favor.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "arb_who": [],
+   "arb_forum_rules": [],
+   "injunctive_in_arbitration": [],
+   "small_claims_carveout": [],
+   "provider_court_carveout": [],
+   "provider_carveout_asymmetric": [],
+   "optout_days": [],
+   "optout_method": [],
+   "class_waiver": [],
+   "jury_waiver": [],
+   "mass_arb_rules": [],
+   "mass_arb_detail": [],
+   "public_injunctive": [],
+   "informal_period_days": [],
+   "governing_law": [
+    {
+     "line": 96,
+     "quote": "Our Terms will be governed by, and construed and interpreted in accordance with, the laws of the State of California without giving effect to conflict of law principles."
+    }
+   ],
+   "forum": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 96,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 96,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 95,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 95,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms-20250415",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California",
+  "forum": "state or federal courts located in San Francisco, California (exclusive)",
+  "regional_exceptions": "none (user waives claims under laws of other jurisdictions; no EU/UK carve-out in this text)",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause and no class or jury waiver: a user's dispute goes to state or federal court in San Francisco, which can hear a request for injunctive relief. Nothing in the terms limits the scope of relief a user may seek.",
+  "notes": "Equitable-relief clause runs one way: the user concedes irreparable harm and waives opposition to injunctions and any bond if the user breaches Section 3 (Use of Our Services); nothing comparable runs in the user's favor.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 99,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "arb_who": [],
+   "arb_forum_rules": [],
+   "injunctive_in_arbitration": [],
+   "small_claims_carveout": [],
+   "provider_court_carveout": [],
+   "provider_carveout_asymmetric": [],
+   "optout_days": [],
+   "optout_method": [],
+   "class_waiver": [],
+   "jury_waiver": [],
+   "mass_arb_rules": [],
+   "mass_arb_detail": [],
+   "public_injunctive": [],
+   "informal_period_days": [],
+   "governing_law": [
+    {
+     "line": 99,
+     "quote": "Our Terms will be governed by, and construed and interpreted in accordance with, the laws of the State of California without giving effect to conflict of law principles."
+    }
+   ],
+   "forum": [
+    {
+     "line": 99,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 99,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 99,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 99,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 98,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 98,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "go-terms-20220105",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California",
+  "forum": "federal or state courts of Santa Clara County, California (exclusive)",
+  "regional_exceptions": "none specific; general statement that rights that cannot be limited by contract are not restricted",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration and no class or jury waiver; disputes go to state or federal court in Santa Clara County, which can hear injunction requests. The terms do not limit the relief a user may seek.",
+  "notes": "This is the Google LLC (US-contracting) version of the general Google Terms of Service; it has no AI-specific dispute terms and no separate EU dispute section, though definitions name EU affiliates.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA"
+    }
+   ],
+   "arb_who": [],
+   "arb_forum_rules": [],
+   "injunctive_in_arbitration": [],
+   "small_claims_carveout": [],
+   "provider_court_carveout": [],
+   "provider_carveout_asymmetric": [],
+   "optout_days": [],
+   "optout_method": [],
+   "class_waiver": [],
+   "jury_waiver": [],
+   "mass_arb_rules": [],
+   "mass_arb_detail": [],
+   "public_injunctive": [],
+   "informal_period_days": [],
+   "governing_law": [
+    {
+     "line": 191,
+     "quote": "California law will govern all disputes arising out of or relating to these terms, service-specific additional terms, or any related services, regardless of conflict of laws rules."
+    }
+   ],
+   "forum": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 193,
+     "quote": "By law, you have certain rights that can’t be limited by a contract like these terms of service. These terms are in no way intended to restrict those rights."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA"
+    }
+   ],
+   "notes": [
+    {
+     "line": 47,
+     "quote": "Google services are provided by, and you’re contracting with:"
+    },
+    {
+     "line": 203,
+     "quote": "including the following companies that provide consumer services in the EU: Google Ireland Limited, Google Commerce Limited, and Google Dialer Inc."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "ms-copilot",
+  "arb_required": "Y-regional",
+  "arb_who": "US residents (or US principal place of business), via Microsoft Services Agreement section 15",
+  "arb_forum_rules": "not stated",
+  "injunctive_in_arbitration": "not stated",
+  "small_claims_carveout": "not stated",
+  "provider_court_carveout": "not stated",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "not stated",
+  "optout_method": "NA",
+  "class_waiver": "Y",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "not stated",
+  "mass_arb_detail": "not stated in this text (incorporated MSA section 15 governs)",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "not stated (incorporated Microsoft Services Agreement)",
+  "forum": "not stated (incorporated Microsoft Services Agreement)",
+  "regional_exceptions": "arbitration notice applies only to US users; no other regional terms stated",
+  "halt_by_individual": "mixed-by-region",
+  "halt_note": "US users are pointed to the binding arbitration clause and class action waiver in MSA section 15, but this text does not state the scope of relief an arbitrator may award. Non-US users are outside that notice; their forum is not stated here.",
+  "notes": "Supplemental terms only; all dispute mechanics live in the incorporated Microsoft Services Agreement, not in this packet. Terms say they control over conflicting MSA language but contain no dispute terms of their own. Class action waiver is coded Y only because the notice names one.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 1,
+     "quote": "If you live in (or your principal place of business is in) the United States, please read the binding arbitration clause and class action waiver in section 15 of the Microsoft Services Agreement."
+    }
+   ],
+   "arb_who": [
+    {
+     "line": 1,
+     "quote": "If you live in (or your principal place of business is in) the United States, please read the binding arbitration clause"
+    }
+   ],
+   "arb_forum_rules": [],
+   "injunctive_in_arbitration": [],
+   "small_claims_carveout": [],
+   "provider_court_carveout": [],
+   "provider_carveout_asymmetric": [],
+   "optout_days": [],
+   "optout_method": [],
+   "class_waiver": [
+    {
+     "line": 1,
+     "quote": "please read the binding arbitration clause and class action waiver in section 15 of the Microsoft Services Agreement"
+    }
+   ],
+   "jury_waiver": [],
+   "mass_arb_rules": [],
+   "mass_arb_detail": [],
+   "public_injunctive": [],
+   "informal_period_days": [],
+   "governing_law": [
+    {
+     "line": 84,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    }
+   ],
+   "forum": [
+    {
+     "line": 84,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 1,
+     "quote": "If you live in (or your principal place of business is in) the United States, please read the binding arbitration clause"
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 1,
+     "quote": "It affects how disputes relating to these terms are resolved."
+    }
+   ],
+   "notes": [
+    {
+     "line": 88,
+     "quote": "If any of the language in those other agreements conflicts with the language in these Terms, the language in these Terms controls."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "ms-copilot-202410",
+  "arb_required": "Y-regional",
+  "arb_who": "US residents (or US principal place of business), via Microsoft Services Agreement section 15",
+  "arb_forum_rules": "not stated",
+  "injunctive_in_arbitration": "not stated",
+  "small_claims_carveout": "not stated",
+  "provider_court_carveout": "not stated",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "not stated",
+  "optout_method": "NA",
+  "class_waiver": "Y",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "not stated",
+  "mass_arb_detail": "not stated in this text (incorporated MSA section 15 governs)",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "not stated (incorporated Microsoft Services Agreement)",
+  "forum": "not stated (incorporated Microsoft Services Agreement)",
+  "regional_exceptions": "arbitration notice applies only to US users; no other regional terms stated",
+  "halt_by_individual": "mixed-by-region",
+  "halt_note": "US users are pointed to the binding arbitration clause and class action waiver in MSA section 15, but this text does not state the scope of relief an arbitrator may award. Non-US users are outside that notice; their forum is not stated here.",
+  "notes": "Copilot AI Experiences supplemental terms; MSA and Image Creator Terms incorporated by reference, and this Agreement controls on conflict, but it has no dispute terms of its own. Class action waiver coded Y only because the notice names one.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 25,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT."
+    }
+   ],
+   "arb_who": [
+    {
+     "line": 25,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE"
+    }
+   ],
+   "arb_forum_rules": [],
+   "injunctive_in_arbitration": [],
+   "small_claims_carveout": [],
+   "provider_court_carveout": [],
+   "provider_carveout_asymmetric": [],
+   "optout_days": [],
+   "optout_method": [],
+   "class_waiver": [
+    {
+     "line": 25,
+     "quote": "PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT"
+    }
+   ],
+   "jury_waiver": [],
+   "mass_arb_rules": [],
+   "mass_arb_detail": [],
+   "public_injunctive": [],
+   "informal_period_days": [],
+   "governing_law": [
+    {
+     "line": 5,
+     "quote": "Your use of the Online Services is governed by these terms (this \"Agreement\"), the Microsoft Services Agreement, as well as the Image Creator Terms (to the extent applicable) which are both incorporated by reference."
+    }
+   ],
+   "forum": [
+    {
+     "line": 5,
+     "quote": "Your use of the Online Services is governed by these terms (this \"Agreement\"), the Microsoft Services Agreement, as well as the Image Creator Terms (to the extent applicable) which are both incorporated by reference."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 25,
+     "quote": "IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE"
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 25,
+     "quote": "IT AFFECTS HOW DISPUTES RELATING TO THIS AGREEMENT ARE RESOLVED."
+    }
+   ],
+   "notes": [
+    {
+     "line": 5,
+     "quote": "If there is any conflict between this Agreement, the Microsoft Services Agreement, and the Image Creator Terms, the conflicting provision in this Agreement will control."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "ms-copilot-202606",
+  "arb_required": "not stated",
+  "arb_who": "not stated",
+  "arb_forum_rules": "not stated",
+  "injunctive_in_arbitration": "not stated",
+  "small_claims_carveout": "not stated",
+  "provider_court_carveout": "not stated",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "not stated",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "not stated",
+  "mass_arb_detail": "not stated",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "not stated (incorporated Microsoft Services Agreement)",
+  "forum": "not stated (incorporated Microsoft Services Agreement)",
+  "regional_exceptions": "none stated",
+  "halt_by_individual": "arbitration-unclear-scope",
+  "halt_note": "This text contains no arbitration, class-waiver, governing-law or forum language; it only binds users (even logged-out users) to the Microsoft Services Agreement, whose dispute terms are not in this packet. Coded unclear-scope with low confidence: the codebook has no 'not stated' halt code, and whether arbitration applies cannot be read from this text.",
+  "notes": "Unlike the Oct 2024 and Aug 2026 Copilot terms, this June 2026 version drops the US arbitration notice entirely. Binding effect of MSA arbitration must be checked in the MSA version in force; not inferred here.",
+  "evidence": {
+   "arb_required": [],
+   "arb_who": [],
+   "arb_forum_rules": [],
+   "injunctive_in_arbitration": [],
+   "small_claims_carveout": [],
+   "provider_court_carveout": [],
+   "provider_carveout_asymmetric": [],
+   "optout_days": [],
+   "optout_method": [],
+   "class_waiver": [],
+   "jury_waiver": [],
+   "mass_arb_rules": [],
+   "mass_arb_detail": [],
+   "public_injunctive": [],
+   "informal_period_days": [],
+   "governing_law": [
+    {
+     "line": 76,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    }
+   ],
+   "forum": [
+    {
+     "line": 76,
+     "quote": "By agreeing to these Terms, you’re also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)."
+    }
+   ],
+   "regional_exceptions": [],
+   "halt_by_individual": [
+    {
+     "line": 77,
+     "quote": "Even if you don’t have a Microsoft Account – for example, if you’re using Copilot without logging in, you’re still agreeing to the Microsoft Services Agreement by using Copilot."
+    }
+   ],
+   "notes": [
+    {
+     "line": 82,
+     "quote": "If any of the language in those other agreements conflicts with the language in these Terms, the language in these Terms controls."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "ms-terms-20230930",
+  "arb_required": "Y-regional",
+  "arb_who": "US residents (or US principal place of business)",
+  "arb_forum_rules": "AAA",
+  "injunctive_in_arbitration": "individual-only+excluded-ip-only",
+  "small_claims_carveout": "Y",
+  "provider_court_carveout": "IP enforcement or validity disputes (either party's or licensors' IP) excluded from arbitration",
+  "provider_carveout_asymmetric": "N",
+  "optout_days": "none",
+  "optout_method": "NA",
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "mass_arb_rules": "Y",
+  "mass_arb_detail": "25+ similar claims with same/coordinating counsel are 'Related Cases'; filed in batches of up to 50 (25 picked per side); rest stayed until batch resolved",
+  "public_injunctive": "requests for public injunctions are barred; only if a court holds part of section 15 unenforceable does a public-injunction request go to court, after the arbitrator rules on liability and individual relief",
+  "informal_period_days": 60,
+  "governing_law": "laws of the US user's state of residence (FAA governs arbitration)",
+  "forum": "state or federal courts in King County, Washington, for disputes not heard in arbitration or small claims court",
+  "regional_exceptions": "arbitration and choice-of-law terms apply only to US users; non-US terms not stated in this version",
+  "halt_by_individual": "mixed-by-region",
+  "halt_note": "US users must arbitrate individually, and the arbitrator may grant injunctive relief only to the claimant and not relief affecting non-parties; public injunctions are barred unless a court voids that bar. Non-US users are not bound by section 15 and this version names no forum for them; IP disputes are outside arbitration for everyone.",
+  "notes": "IP carve-out is worded mutually, so a user with an IP claim (e.g. infringement by outputs or training) could seek a court injunction; coded symmetric on wording. No initial opt-out; users may only reject future changes to section 15 within 30 days by signed US Mail notice. Provider pays fees under $75,000 and a $1,000 minimum if award beats its last offer.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 488,
+     "quote": "you and we agree to binding individual arbitration before the American Arbitration Association (\"AAA\") under the Federal Arbitration Act (\"FAA\"), and not to sue in court in front of a judge or jury."
+    }
+   ],
+   "arb_who": [
+    {
+     "line": 488,
+     "quote": "Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place of Business Is In) the United States."
+    }
+   ],
+   "arb_forum_rules": [
+    {
+     "line": 500,
+     "quote": "The AAA will conduct any arbitration under its Commercial Arbitration Rules (or if you are an individual and use the Services for personal or household use"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 503,
+     "quote": "The arbitrator may award declaratory or injunctive relief only to you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 493,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ],
+   "small_claims_carveout": [
+    {
+     "line": 498,
+     "quote": "Instead of sending a Notice of Dispute, either you or we may sue the other party in small claims court seeking only individualized relief"
+    }
+   ],
+   "provider_court_carveout": [
+    {
+     "line": 490,
+     "quote": "Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 493,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ],
+   "provider_carveout_asymmetric": [
+    {
+     "line": 493,
+     "quote": "except disputes relating to the enforcement or validity of your, your licensors’, our, or our licensors’ intellectual property"
+    }
+   ],
+   "optout_days": [
+    {
+     "line": 514,
+     "quote": "You may reject any change we make to section 15 (except address changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail"
+    }
+   ],
+   "optout_method": [],
+   "class_waiver": [
+    {
+     "line": 488,
+     "quote": "Class action lawsuits, class-wide arbitrations, private attorney-general actions, requests for public injunctions, and any other proceeding or request for relief where someone acts in a representative capacity aren’t allowed."
+    }
+   ],
+   "jury_waiver": [
+    {
+     "line": 488,
+     "quote": "and not to sue in court in front of a judge or jury"
+    }
+   ],
+   "mass_arb_rules": [
+    {
+     "line": 505,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers"
+    }
+   ],
+   "mass_arb_detail": [
+    {
+     "line": 505,
+     "quote": "Related Cases may only be filed in batches of up to 50 individual arbitrations at a time"
+    },
+    {
+     "line": 505,
+     "quote": "for the first batch, each side may select up to 25 of these Related Cases to be filed and resolved in individual arbitrations under this section 15"
+    }
+   ],
+   "public_injunctive": [
+    {
+     "line": 488,
+     "quote": "requests for public injunctions, and any other proceeding or request for relief where someone acts in a representative capacity aren’t allowed"
+    },
+    {
+     "line": 516,
+     "quote": "(such as a request for a public injunction remedy, in which case the arbitrator issues an award on liability and individual relief before a court considers that request)"
+    }
+   ],
+   "informal_period_days": [
+    {
+     "line": 488,
+     "quote": "you and we agree to try for 60 days, upon receipt of a Notice of Dispute, to resolve it informally"
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 228,
+     "quote": "the laws of the state where you live (or, if a business, where your principal place of business is located) govern all claims, regardless of conflict of laws principles, except that the Federal Arbitration Act governs all provisions relating to arbitration"
+    }
+   ],
+   "forum": [
+    {
+     "line": 228,
+     "quote": "You and we irrevocably consent to the exclusive jurisdiction and venue of the state or federal courts in King County, Washington, for all disputes arising out of or relating to these Terms or the Services that are not heard in arbitration or small claims court."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 8,
+     "quote": "The Microsoft Services Agreement contains binding arbitration and class action waiver terms that apply to U.S. residents."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 503,
+     "quote": "The arbitrator may award declaratory or injunctive relief only to you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    }
+   ],
+   "notes": [
+    {
+     "line": 514,
+     "quote": "If you do, the most recent version of section 15 before the change you rejected will apply."
+    },
+    {
+     "line": 509,
+     "quote": "We will promptly reimburse your filing fees and pay the AAA’s and arbitrator’s fees and expenses if: (i) the dispute involves less than $75,000"
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "ms-terms-20240930",
+  "arb_required": "Y-regional",
+  "arb_who": "US residents (or US principal place of business)",
+  "arb_forum_rules": "AAA",
+  "injunctive_in_arbitration": "individual-only+excluded-ip-only",
+  "small_claims_carveout": "Y",
+  "provider_court_carveout": "IP enforcement or validity disputes (either party's or licensors' IP) excluded from arbitration",
+  "provider_carveout_asymmetric": "N",
+  "optout_days": "none",
+  "optout_method": "NA",
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "mass_arb_rules": "Y",
+  "mass_arb_detail": "25+ similar claims with same/coordinating counsel are 'Related Cases'; AAA Mass Arbitration Supplementary Rules apply as modified; batches of up to 50 (25 picked per side); rest stayed until batch resolved",
+  "public_injunctive": "requests for public injunctions are barred; only if a court holds part of section 15 unenforceable does a public-injunction request go to court, after the arbitrator rules on liability and individual relief",
+  "informal_period_days": 60,
+  "governing_law": "laws of the US user's state of residence (FAA governs arbitration)",
+  "forum": "state or federal courts in King County, Washington, for disputes not heard in arbitration or small claims court",
+  "regional_exceptions": "arbitration and choice-of-law terms apply only to US users; non-US terms not stated in this version",
+  "halt_by_individual": "mixed-by-region",
+  "halt_note": "US users must arbitrate individually, and the arbitrator may grant injunctive relief only to the claimant and not relief affecting non-parties; public injunctions are barred unless a court voids that bar. Non-US users are not bound by section 15 and this version names no forum for them; IP disputes are outside arbitration for everyone.",
+  "notes": "Same structure as Sept 2023 MSA; adds AAA Mass Arbitration Supplementary Rules for Related Cases and denies Related Cases the fee-reimbursement and $1,000 minimum terms. IP carve-out worded mutually (coded symmetric on wording). No initial opt-out; only rejection of future section 15 changes within 30 days by signed US Mail notice.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 1050,
+     "quote": "agree to binding individual arbitration before the American Arbitration Association (\"AAA\") under"
+    }
+   ],
+   "arb_who": [
+    {
+     "line": 1047,
+     "quote": "15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place"
+    }
+   ],
+   "arb_forum_rules": [
+    {
+     "line": 1077,
+     "quote": "d. Arbitration Procedure. The AAA will conduct any arbitration under its Commercial Arbitration"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 1090,
+     "quote": "individually as a court could. The arbitrator may award declaratory or injunctive relief only to"
+    },
+    {
+     "line": 1091,
+     "quote": "you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    },
+    {
+     "line": 1061,
+     "quote": "tort, statute, or regulation, except disputes relating to the enforcement or validity of your, your"
+    }
+   ],
+   "small_claims_carveout": [
+    {
+     "line": 1072,
+     "quote": "c. Small Claims Court Option. Instead of sending a Notice of Dispute, either you or we may sue the"
+    }
+   ],
+   "provider_court_carveout": [
+    {
+     "line": 1057,
+     "quote": "a. Disputes Covered—Everything Except IP. The term \"dispute\" is as broad as it can be."
+    },
+    {
+     "line": 1062,
+     "quote": "licensors’, our, or our licensors’ intellectual property rights."
+    }
+   ],
+   "provider_carveout_asymmetric": [
+    {
+     "line": 1061,
+     "quote": "except disputes relating to the enforcement or validity of your, your"
+    },
+    {
+     "line": 1062,
+     "quote": "licensors’, our, or our licensors’ intellectual property rights."
+    }
+   ],
+   "optout_days": [
+    {
+     "line": 1127,
+     "quote": "f. Rejecting Future Arbitration Changes. You may reject any change we make to section 15 (except"
+    },
+    {
+     "line": 1128,
+     "quote": "address changes) by personally signing and sending us notice within 30 days of the change by U.S."
+    }
+   ],
+   "optout_method": [],
+   "class_waiver": [
+    {
+     "line": 1053,
+     "quote": "under the FAA. Class action lawsuits, class-wide arbitrations, private attorney-general actions,"
+    },
+    {
+     "line": 1054,
+     "quote": "requests for public injunctions, and any other proceeding or request for relief where someone acts"
+    }
+   ],
+   "jury_waiver": [
+    {
+     "line": 1051,
+     "quote": "the Federal Arbitration Act (\"FAA\"), and not to sue in court in front of a judge or jury."
+    }
+   ],
+   "mass_arb_rules": [
+    {
+     "line": 1099,
+     "quote": "If your Notice of Dispute involves claims similar to those of at least 24 other customers, and if you"
+    },
+    {
+     "line": 1102,
+     "quote": "the AAA’s Mass Arbitration Supplementary Rules in effect when the Demand for Arbitration is filed,"
+    }
+   ],
+   "mass_arb_detail": [
+    {
+     "line": 1104,
+     "quote": "batches of up to 50 individual arbitrations at a time, and those individual arbitrations will be"
+    },
+    {
+     "line": 1105,
+     "quote": "resolved in the following manner: (i) for the first batch, each side may select up to 25 of these"
+    }
+   ],
+   "public_injunctive": [
+    {
+     "line": 1054,
+     "quote": "requests for public injunctions, and any other proceeding or request for relief where someone acts"
+    },
+    {
+     "line": 1134,
+     "quote": "as a request for a public injunction remedy, in which case the arbitrator issues an award on liability"
+    }
+   ],
+   "informal_period_days": [
+    {
+     "line": 1049,
+     "quote": "to try for 60 days, upon receipt of a Notice of Dispute, to resolve it informally."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 481,
+     "quote": "business is in) the United States, the laws of the state where you live (or, if a business, where your"
+    },
+    {
+     "line": 483,
+     "quote": "that the Federal Arbitration Act governs all provisions relating to arbitration."
+    }
+   ],
+   "forum": [
+    {
+     "line": 484,
+     "quote": "consent to the exclusive jurisdiction and venue of the state or federal courts in King County, Washington,"
+    },
+    {
+     "line": 485,
+     "quote": "for all disputes arising out of or relating to these Terms or the Services that are not heard in arbitration or"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 15,
+     "quote": "The Microsoft Services Agreement contains binding arbitration and class action waiver terms that apply"
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 1091,
+     "quote": "you individually to satisfy your individual claim, but not relief that would affect non-parties."
+    }
+   ],
+   "notes": [
+    {
+     "line": 1117,
+     "quote": "In addition, if the dispute is not part of the Related Cases described above, the dispute involves"
+    },
+    {
+     "line": 1080,
+     "quote": "its Consumer Arbitration Rules). The AAA’s Mass Arbitration Supplementary Rules, as modified by"
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "oa-terms-20241023",
+  "arb_required": "Y-regional",
+  "arb_who": "users not residing in the EEA, Switzerland or UK (those users are governed by separate terms)",
+  "arb_forum_rules": "NAM",
+  "injunctive_in_arbitration": "individual-only+excluded-ip-only+public-injunctive-to-court",
+  "small_claims_carveout": "Y",
+  "provider_court_carveout": "injunctive or other equitable relief to stop unauthorized use or abuse of the Services or IP infringement or misappropriation (either party may use)",
+  "provider_carveout_asymmetric": "Y",
+  "optout_days": 30,
+  "optout_method": "web form (within 30 days of account creation or of an arbitration-terms update)",
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "mass_arb_rules": "Y",
+  "mass_arb_detail": "25+ claimants with same or similar counsel filing substantially similar demands within 90 days: NAM batches of up to 50, each batch one consolidated arbitration with one arbitrator; NAM Supplemental Rules for Mass Arbitration Filings",
+  "public_injunctive": "parties sever and litigate in court any request for public injunctive relief after arbitration of the underlying and all other claims; San Francisco courts decide public-injunction requests",
+  "informal_period_days": 60,
+  "governing_law": "California (FAA governs arbitration terms)",
+  "forum": "federal or state courts of San Francisco, California",
+  "regional_exceptions": "EEA, Switzerland and UK residents are governed by separate (EU) terms, not these",
+  "halt_by_individual": "court-for-public-injunction",
+  "halt_note": "Covered users must arbitrate and get only individual relief, but a request for public injunctive relief is severed and litigated in San Francisco courts after arbitration, so a court order affecting the public is possible in principle. Users who opt out within 30 days keep a court forum.",
+  "notes": "Carve-out (ii) for equitable relief against unauthorized use, abuse or IP infringement is facially mutual but targets claims mainly the provider would bring, so coded asymmetric. Severability: if any ruling would allow class or representative action, the entire dispute section falls.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 70,
+     "quote": "You and OpenAI agree to resolve any claims arising out of or relating to these Terms or our Services, regardless of when the claim arose, even if it was before these Terms existed (a “Dispute”), through final and binding arbitration."
+    }
+   ],
+   "arb_who": [
+    {
+     "line": 9,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these terms"
+    }
+   ],
+   "arb_forum_rules": [
+    {
+     "line": 72,
+     "quote": "either of us may commence arbitration with National Arbitration and Mediation (“NAM”) under its Comprehensive Dispute Resolution Rules and Procedures"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 75,
+     "quote": "Only individual relief is available."
+    },
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims."
+    },
+    {
+     "line": 74,
+     "quote": "(ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation."
+    }
+   ],
+   "small_claims_carveout": [
+    {
+     "line": 74,
+     "quote": "This section does not require informal dispute resolution or arbitration of the following claims: (i) individual claims brought in small claims court"
+    }
+   ],
+   "provider_court_carveout": [
+    {
+     "line": 74,
+     "quote": "(ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation."
+    }
+   ],
+   "provider_carveout_asymmetric": [
+    {
+     "line": 74,
+     "quote": "injunctive or other equitable relief to stop unauthorized use or abuse of the Services"
+    }
+   ],
+   "optout_days": [
+    {
+     "line": 70,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ],
+   "optout_method": [
+    {
+     "line": 70,
+     "quote": "within 30 days after the update has taken effect by filling out this form"
+    }
+   ],
+   "class_waiver": [
+    {
+     "line": 75,
+     "quote": "Class arbitrations, class actions, and representative actions are prohibited."
+    }
+   ],
+   "jury_waiver": [
+    {
+     "line": 75,
+     "quote": "You and OpenAI knowingly and irrevocably waive any right to trial by jury in any action, proceeding, or counterclaim."
+    }
+   ],
+   "mass_arb_rules": [
+    {
+     "line": 76,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    }
+   ],
+   "mass_arb_detail": [
+    {
+     "line": 76,
+     "quote": "NAM will administer them in batches of up to 50 claimants each (“Batch”)"
+    },
+    {
+     "line": 76,
+     "quote": "NAM will administer each Batch as a single consolidated arbitration with one arbitrator, one set of arbitration fees, and one hearing"
+    },
+    {
+     "line": 72,
+     "quote": "and/or Supplemental Rules for Mass Arbitration Filings, as applicable"
+    }
+   ],
+   "public_injunctive": [
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims."
+    },
+    {
+     "line": 73,
+     "quote": "except the state or federal courts of San Francisco, California have the authority to determine any Dispute about enforceability, validity of the class action waiver, or requests for public injunctive relief"
+    }
+   ],
+   "informal_period_days": [
+    {
+     "line": 71,
+     "quote": "If we are unable to resolve a Dispute within 60 days, either of us has the right to initiate arbitration."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 103,
+     "quote": "California law will govern these Terms except for its conflicts of laws principles."
+    },
+    {
+     "line": 72,
+     "quote": "the Federal Arbitration Act will govern the interpretation and enforcement of these arbitration terms and any arbitration"
+    }
+   ],
+   "forum": [
+    {
+     "line": 103,
+     "quote": "Except as provided in the dispute resolution section above, all claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 9,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these terms"
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims."
+    }
+   ],
+   "notes": [
+    {
+     "line": 77,
+     "quote": "except that if a finding of partial illegality or unenforceability would allow class arbitration, class action, or representative action, this entire dispute resolution section will be unenforceable in its entirety"
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "xa-terms-20250609",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "Texas (European consumers also get mandatory law of their country of residence)",
+  "forum": "state and federal courts in Tarrant County, Texas (exclusive); European consumers may sue in courts of their country of habitual residence",
+  "regional_exceptions": "EEA/UK/Swiss consumers: mandatory provisions of own-country law apply and may bring disputes in own-country courts",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration: an individual may sue in Tarrant County, Texas (or, for European consumers, home-country courts) and ask for an injunction. But the class, collective, private-attorney-general and representative waiver means the user may sue only individually, which may limit a court's willingness to order relief for everyone.",
+  "notes": "Waivers apply to all users, personal or commercial. Two-year contractual limitations period on all claims. No arbitration despite class and jury waivers, unusual in this sample.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 99,
+     "quote": "shall be brought exclusively in the state and federal courts in Tarrant County, Texas, and the parties hereby irrevocably consent to the exclusive jurisdiction and venue of such courts"
+    }
+   ],
+   "arb_who": [],
+   "arb_forum_rules": [],
+   "injunctive_in_arbitration": [],
+   "small_claims_carveout": [],
+   "provider_court_carveout": [],
+   "provider_carveout_asymmetric": [],
+   "optout_days": [],
+   "optout_method": [],
+   "class_waiver": [
+    {
+     "line": 98,
+     "quote": "YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER."
+    }
+   ],
+   "jury_waiver": [
+    {
+     "line": 98,
+     "quote": "BY ENTERING INTO THESE TERMS, YOU AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY"
+    }
+   ],
+   "mass_arb_rules": [],
+   "mass_arb_detail": [],
+   "public_injunctive": [],
+   "informal_period_days": [],
+   "governing_law": [
+    {
+     "line": 99,
+     "quote": "This agreement and all claims or disputes between You and xAI shall be governed by the laws of Texas without regard to conflict of law principles"
+    },
+    {
+     "line": 120,
+     "quote": "As a European-Consumer, you will benefit from the applicable mandatory provisions of the law of the country in which you are resident."
+    }
+   ],
+   "forum": [
+    {
+     "line": 99,
+     "quote": "shall be brought exclusively in the state and federal courts in Tarrant County, Texas"
+    },
+    {
+     "line": 121,
+     "quote": "As a European-Consumer, you may bring a dispute which may arise under these Terms or in connection with the use of the Service, in the applicable courts of the country in which you are habitually resident."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 9,
+     "quote": "If you reside in the European Economic Area, United Kingdom, or Switzerland (collectively, “Europe”), your use of the Service is governed in part by the Europe Specific Terms (“EST”)."
+    },
+    {
+     "line": 121,
+     "quote": "As a European-Consumer, you may bring a dispute which may arise under these Terms or in connection with the use of the Service, in the applicable courts of the country in which you are habitually resident."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 99,
+     "quote": "shall be brought exclusively in the state and federal courts in Tarrant County, Texas"
+    },
+    {
+     "line": 98,
+     "quote": "PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER"
+    }
+   ],
+   "notes": [
+    {
+     "line": 98,
+     "quote": "THE FOREGOING APPLIES TO ALL USERS (BOTH NATURAL PERSONS AND ENTITIES), REGARDLESS OF WHETHER YOU HAVE OBTAINED OR USED THE SERVICE FOR PERSONAL, COMMERCIAL, OR OTHER PURPOSES."
+    },
+    {
+     "line": 100,
+     "quote": "Any claims or causes of action between You and xAI must be filed within two (2) years after such claim or cause of action accrues"
+    }
+   ]
+  }
+ }
+]

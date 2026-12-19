@@ -1,0 +1,39 @@
+record_id,family,provider,buyer_findings_class,buyer_quote,buyer_quote_lines,supplier_report_confidential,supplier_quote,supplier_quote_lines,use_limited,use_quote_lines,public_records_override,foia_quote_lines,express_right_to_publish,r8_text_search_class
+an-dpa,an-dpa,Anthropic,controls,security and confidentiality controls applicable to such audit,47,N,,,Y,49,N,,N,audit under confidentiality
+an-school,an-school,Anthropic,controls,security and confidentiality controls applicable to such audit,178,N,,,Y,180,N,,N,audit under confidentiality
+an-service-20240304,an-service,Anthropic,controls,enters into a confidentiality agreement reasonably acceptable to Anthropic prior to conducting the Audit,129,N,,,Y,134,N,,N,audit under confidentiality
+an-service-20240501,an-service,Anthropic,controls,enters into a confidentiality agreement reasonably acceptable to Anthropic prior to conducting the Audit,129,N,,,Y,134,N,,N,audit under confidentiality
+an-service-20240514,an-service,Anthropic,controls,enters into a confidentiality agreement reasonably acceptable to Anthropic prior to conducting the Audit,135,N,,,Y,140,N,,N,audit under confidentiality
+go-dpa-20220630,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,453-454,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20220920,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,511-512,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20230815,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,456-457,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20231108,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,455-456,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20240409,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,456-457,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20240523,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,417-418,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20240805,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,417-418,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20240909,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,417-418,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20240926,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,106,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20241015,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,414-415,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20250821,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,418-419,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20251013,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,426-427,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20251023,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,426-427,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20260608,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,426-427,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20261030,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,426-427,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20261207,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,426-427,N,,,N,,N,,N,audit under confidentiality
+go-dpa-20261211,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,426-427,N,,,N,,N,,N,audit under confidentiality
+go-dpa,go-dpa,Google,controls,security and confidentiality controls applicable to any audit under,422-423,N,,,N,,N,,N,audit under confidentiality
+gov-mich,gov-mich,Google,controls,"complies with the terms and conditions of all data confidentiality, ownership, privacy",4356,Y,SSAE audit reports will be recognized as Contractor's Confidential Information,4362-4363,N,,Y,3894,N,results confidential
+gov-takoma,gov-takoma,Google,none,"allow for and cooperate with audits, including inspections, conducted by Customer or an auditor",284,N,,,N,,N,,N,none found
+ms-dpa-202109,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,161,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,160,N,,N,,N,results confidential
+ms-dpa-202209,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,169,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,168,N,,N,,N,results confidential
+ms-dpa-202301,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,173,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,172,N,,N,,N,results confidential
+ms-dpa-20231115,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,173,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,172,N,,N,,N,results confidential
+ms-dpa-20240102,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,173,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,172,N,,N,,N,results confidential
+ms-dpa-202502,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,175,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,174,N,,N,,N,results confidential
+ms-dpa-202504,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,177,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,176,N,,N,,N,results confidential
+ms-dpa-202509,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,164,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,163,N,,N,,N,results confidential
+ms-dpa-202605,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,164,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,163,N,,N,,N,results confidential
+ms-dpa-202611,ms-dpa,Microsoft,controls,subject to reasonable confidentiality procedures,167,Y,The Microsoft Audit Report will be Microsoft's Confidential Information,166,N,,N,,N,results confidential
+fed-direct4,fed-direct4,OpenAI,express,"Such results and documentation, including the results of any audits or inspections, shall be the Confidential Information of OpenAI",564-565,N,,,N,,Y,132,N,results confidential
+oa-dpa-202402,oa-dpa,OpenAI,express,"the results of any such assessments, audits, or other steps shall be the Confidential Information of OpenAI",19,N,,,N,,N,,N,results confidential
+oa-dpa,oa-dpa,OpenAI,express,"Such results and documentation, including the results of any audits or inspections, shall be the Confidential Information of OpenAI",20,N,,,N,,N,,N,results confidential

@@ -1,0 +1,13 @@
+group,US-facing versions,arbitration required,class or representative waiver,relief limited to the individual,court open with no class waiver,public injunction to court after arbitration,public injunction only if waiver void,30-day opt-out,one-sided court exception,mass-claim rules
+All US-facing consumer versions,48,25,34,20,14,4,14,11,11,18
+Provider: Anthropic,8,0,0,0,8,0,0,0,0,0
+Provider: Google,6,0,0,0,6,0,0,0,0,0
+Provider: Microsoft,13,13,13,13,0,0,13,0,0,13
+Provider: OpenAI,8,8,8,4,0,4,0,7,8,5
+Provider: xAI,13,4,13,3,0,0,1,4,3,0
+Year: 2020,1,0,0,0,1,0,0,0,0,0
+Year: 2022,4,3,3,1,1,0,1,1,2,1
+Year: 2023,8,6,6,3,2,0,3,3,2,4
+Year: 2024,13,8,8,8,5,3,5,4,4,7
+Year: 2025,10,4,6,4,4,0,2,2,2,2
+Year: 2026,12,4,11,4,1,1,3,1,1,4

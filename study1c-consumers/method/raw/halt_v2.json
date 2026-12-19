@@ -1,0 +1,407 @@
+[
+  {
+    "record_id": "ms-copilot",
+    "halt_us": "court-for-public-injunction-only-if-waiver-void",
+    "halt_europe": "not-addressed",
+    "effective_source": "ms-terms-20250930",
+    "evidence": [
+      {
+        "record_id_of_text": "ms-copilot",
+        "line": 4,
+        "quote": "Effective: August 18, 2026"
+      },
+      {
+        "record_id_of_text": "ms-copilot",
+        "line": 1,
+        "quote": "please read the binding arbitration clause and class action waiver in section 15 of the Microsoft Services Agreement"
+      },
+      {
+        "record_id_of_text": "ms-copilot",
+        "line": 84,
+        "quote": "also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 3,
+        "quote": "Effective: September 30, 2025"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 1027,
+        "quote": "15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place of"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 1033,
+        "quote": "requests for public injunctions, and any other"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 1068,
+        "quote": "The arbitrator may award declaratory or injunctive relief only to you individually to"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 1109,
+        "quote": "injunction remedy, in which case the arbitrator issues an award on liability and individual relief before a court"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 460,
+        "quote": "11. Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of business"
+      }
+    ],
+    "note": "Copilot terms (effective Aug 18, 2026) have no dispute clause of their own but incorporate the MSA; the MSA in force then (Sept 30, 2025) requires individual AAA arbitration for US residents, bars public-injunction requests, and sends such a request to a court only after a court holds part of section 15 unenforceable; the MSA text says nothing about EEA/UK/Swiss users' forum (US version)."
+  },
+  {
+    "record_id": "ms-copilot-202410",
+    "halt_us": "court-for-public-injunction-only-if-waiver-void",
+    "halt_europe": "not-addressed",
+    "effective_source": "ms-terms-20240930",
+    "evidence": [
+      {
+        "record_id_of_text": "ms-copilot-202410",
+        "line": 1,
+        "quote": "October, 2024"
+      },
+      {
+        "record_id_of_text": "ms-copilot-202410",
+        "line": 5,
+        "quote": "the Microsoft Services Agreement, as well as the Image Creator Terms (to the extent applicable) which are both incorporated by reference"
+      },
+      {
+        "record_id_of_text": "ms-copilot-202410",
+        "line": 25,
+        "quote": "PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 3,
+        "quote": "Effective: September 30, 2024"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1047,
+        "quote": "15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1054,
+        "quote": "requests for public injunctions, and any other proceeding or request for relief where someone acts"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1091,
+        "quote": "you individually to satisfy your individual claim, but not relief that would affect non-parties."
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1134,
+        "quote": "as a request for a public injunction remedy, in which case the arbitrator issues an award on liability"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1135,
+        "quote": "and individual relief before a court considers that request"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 480,
+        "quote": "11. Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of"
+      }
+    ],
+    "note": "October 2024 Copilot terms incorporate the MSA effective Sept 30, 2024, whose section 15 requires individual arbitration for US residents, bars public injunctions, and lets a court consider a public-injunction request only after a court finds part of section 15 unenforceable; nothing addresses European users."
+  },
+  {
+    "record_id": "ms-copilot-202606",
+    "halt_us": "court-for-public-injunction-only-if-waiver-void",
+    "halt_europe": "not-addressed",
+    "effective_source": "ms-terms-20250930",
+    "evidence": [
+      {
+        "record_id_of_text": "ms-copilot-202606",
+        "line": 1,
+        "quote": "June, 2026"
+      },
+      {
+        "record_id_of_text": "ms-copilot-202606",
+        "line": 76,
+        "quote": "also agreeing to the Microsoft Services Agreement, a legal agreement between you and us that applies to your use of our Services (including Copilot)"
+      },
+      {
+        "record_id_of_text": "ms-copilot-202606",
+        "line": 77,
+        "quote": "still agreeing to the Microsoft Services Agreement by using Copilot"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 3,
+        "quote": "Effective: September 30, 2025"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 1027,
+        "quote": "15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place of"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 1033,
+        "quote": "requests for public injunctions, and any other"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 1068,
+        "quote": "The arbitrator may award declaratory or injunctive relief only to you individually to"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 1109,
+        "quote": "injunction remedy, in which case the arbitrator issues an award on liability and individual relief before a court"
+      },
+      {
+        "record_id_of_text": "ms-terms-20250930",
+        "line": 460,
+        "quote": "11. Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of business"
+      }
+    ],
+    "note": "The June 2026 version drops the arbitration notice but still incorporates the MSA, so the MSA in force (Sept 30, 2025) arbitration clause and public-injunction bar apply to US users, with court access for public injunctions only if the waiver is held unenforceable; European users are not addressed."
+  },
+  {
+    "record_id": "ms-terms-20230930",
+    "halt_us": "court-for-public-injunction-only-if-waiver-void",
+    "halt_europe": "not-addressed",
+    "effective_source": "own text only",
+    "evidence": [
+      {
+        "record_id_of_text": "ms-terms-20230930",
+        "line": 2,
+        "quote": "Effective: September 30, 2023"
+      },
+      {
+        "record_id_of_text": "ms-terms-20230930",
+        "line": 488,
+        "quote": "Class action lawsuits, class-wide arbitrations, private attorney-general actions, requests for public injunctions, and any other proceeding or request for relief where someone acts in a representative capacity"
+      },
+      {
+        "record_id_of_text": "ms-terms-20230930",
+        "line": 503,
+        "quote": "The arbitrator may award declaratory or injunctive relief only to you individually to satisfy your individual claim, but not relief that would affect non-parties."
+      },
+      {
+        "record_id_of_text": "ms-terms-20230930",
+        "line": 516,
+        "quote": "such as a request for a public injunction remedy, in which case the arbitrator issues an award on liability and individual relief before a court considers that request"
+      },
+      {
+        "record_id_of_text": "ms-terms-20230930",
+        "line": 228,
+        "quote": "11. Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of business is in) the United States"
+      }
+    ],
+    "note": "MSA effective Sept 30, 2023 has its own section 15: individual AAA arbitration for US residents, no public injunctions, arbitrator relief limited to the individual, and a court considers a public-injunction request only after a court finds part of section 15 unenforceable; section 11 covers only US residents, so European users are not addressed."
+  },
+  {
+    "record_id": "ms-terms-20240930",
+    "halt_us": "court-for-public-injunction-only-if-waiver-void",
+    "halt_europe": "not-addressed",
+    "effective_source": "own text only",
+    "evidence": [
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 3,
+        "quote": "Effective: September 30, 2024"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1047,
+        "quote": "15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1054,
+        "quote": "requests for public injunctions, and any other proceeding or request for relief where someone acts"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1091,
+        "quote": "you individually to satisfy your individual claim, but not relief that would affect non-parties."
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1134,
+        "quote": "as a request for a public injunction remedy, in which case the arbitrator issues an award on liability"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 1135,
+        "quote": "and individual relief before a court considers that request"
+      },
+      {
+        "record_id_of_text": "ms-terms-20240930",
+        "line": 480,
+        "quote": "11. Choice of Law and Place to Resolve Disputes. If you live in (or, if a business, your principal place of"
+      }
+    ],
+    "note": "MSA effective Sept 30, 2024 keeps the same section 15 structure (US individual arbitration, public-injunction bar, court only via the severability clause after a court holds part unenforceable); section 11 addresses only US residents."
+  },
+  {
+    "record_id": "oa-terms-20221213",
+    "halt_us": "arbitration-unclear-scope",
+    "halt_europe": "arbitration",
+    "effective_source": "own text only",
+    "evidence": [
+      {
+        "record_id_of_text": "oa-terms-20221213",
+        "line": 5,
+        "quote": "These Terms of Use apply when you use the products and services of OpenAI, L.L.C. or our affiliates"
+      },
+      {
+        "record_id_of_text": "oa-terms-20221213",
+        "line": 49,
+        "quote": "You and OpenAI agree to resolve any claims relating to these Terms or our Services through final and binding arbitration"
+      },
+      {
+        "record_id_of_text": "oa-terms-20221213",
+        "line": 54,
+        "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed."
+      },
+      {
+        "record_id_of_text": "oa-terms-20221213",
+        "line": 55,
+        "quote": "Nothing in this Section will be deemed to waive or otherwise limit the right to seek public injunctive relief or any other non-waivable right, pending a ruling on the substance of such claim from the arbitrator."
+      }
+    ],
+    "note": "All users must arbitrate (with a 30-day opt-out); the clause preserves the right to seek public injunctive relief pending the arbitrator's ruling but never says which forum hears it, and there is no carve-out for EEA/UK/Swiss users, who are bound by the same clause."
+  },
+  {
+    "record_id": "xa-terms-20240916",
+    "halt_us": "court-for-public-injunction-only-if-waiver-void",
+    "halt_europe": "home-courts",
+    "effective_source": "own text only",
+    "evidence": [
+      {
+        "record_id_of_text": "xa-terms-20240916",
+        "line": 11,
+        "quote": "THESE TERMS CONTAIN A MANDATORY INDIVIDUAL ARBITRATION PROVISION IN SECTION 17.2"
+      },
+      {
+        "record_id_of_text": "xa-terms-20240916",
+        "line": 112,
+        "quote": "we each agree to resolve such Claim exclusively through binding arbitration by AAA before a single arbitrator"
+      },
+      {
+        "record_id_of_text": "xa-terms-20240916",
+        "line": 115,
+        "quote": "YOU AND XAI AGREE THAT THE ARBITRATOR MAY AWARD RELIEF ONLY TO AN INDIVIDUAL CLAIMANT"
+      },
+      {
+        "record_id_of_text": "xa-terms-20240916",
+        "line": 114,
+        "quote": "if the Class Action/Jury Trial Waiver below is found to be void, unenforceable, or unlawful, in whole or in part, because it would prevent you from seeking public injunctive relief, then any dispute regarding the entitlement to such relief (and only that relief) must be severed from arbitration and may be litigated in a civil court of competent jurisdiction"
+      },
+      {
+        "record_id_of_text": "xa-terms-20240916",
+        "line": 130,
+        "quote": "If you are an EU-Consumer, the arbitration agreement in Section 14 shall not apply to you. As an EU-Consumer, you may bring any dispute which may arise under these Terms or in connection with the use of the Service, at your discretion, in your local courts."
+      }
+    ],
+    "note": "US users must arbitrate individually; a public-injunction claim goes to court only if the class/representative waiver is held void for blocking it; EU/UK/Swiss consumers are exempt from arbitration and may sue in local courts (the EU section cites 'Section 14' although the arbitration provision is 17.2)."
+  },
+  {
+    "record_id": "xa-terms-20250214",
+    "halt_us": "arbitration-individual-relief-only",
+    "halt_europe": "home-courts",
+    "effective_source": "own text only",
+    "evidence": [
+      {
+        "record_id_of_text": "xa-terms-20250214",
+        "line": 102,
+        "quote": "through final and binding arbitration (this"
+      },
+      {
+        "record_id_of_text": "xa-terms-20250214",
+        "line": 105,
+        "quote": "YOU AND XAI AGREE THAT THE ARBITRATOR MAY AWARD RELIEF ONLY TO AN INDIVIDUAL CLAIMANT AND ONLY TO THE EXTENT NECESSARY TO PROVIDE RELIEF ON YOUR INDIVIDUAL CLAIM(S). ANY RELIEF AWARDED MAY NOT AFFECT OTHER USERS."
+      },
+      {
+        "record_id_of_text": "xa-terms-20250214",
+        "line": 104,
+        "quote": "This section does not require informal dispute resolution or arbitration of the following claims: (i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Service or intellectual property infringement or misappropriation."
+      },
+      {
+        "record_id_of_text": "xa-terms-20250214",
+        "line": 127,
+        "quote": "does not apply if you are a European-Consumer. As a European-Consumer, you may bring any dispute which may arise under these Terms or in connection with the use of the Service, at your discretion, in the applicable courts of the country in which you are habitually resident."
+      }
+    ],
+    "note": "US users must arbitrate (30-day opt-out) with relief limited to the individual claimant and no public-injunction severance or court route stated (the earlier version's severance clause is gone); European consumers are excluded from the dispute section and may sue in their home courts."
+  },
+  {
+    "record_id": "go-gen",
+    "halt_us": "court-open",
+    "halt_europe": "not-addressed",
+    "effective_source": "go-terms-20220105",
+    "evidence": [
+      {
+        "record_id_of_text": "go-gen",
+        "line": 26,
+        "quote": "Last Modified: August 9, 2023"
+      },
+      {
+        "record_id_of_text": "go-gen",
+        "line": 27,
+        "quote": "you must accept (1) the Google Terms of Service, and (2) these Generative AI Additional Terms of Service"
+      },
+      {
+        "record_id_of_text": "go-gen",
+        "line": 24,
+        "quote": "these Generative AI Additional Terms of Service no longer apply, unless you"
+      },
+      {
+        "record_id_of_text": "go-terms-20220105",
+        "line": 35,
+        "quote": "Effective January 5, 2022"
+      },
+      {
+        "record_id_of_text": "go-terms-20220105",
+        "line": 48,
+        "quote": "Google LLC"
+      },
+      {
+        "record_id_of_text": "go-terms-20220105",
+        "line": 191,
+        "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA"
+      }
+    ],
+    "note": "The Generative AI Additional Terms (last modified Aug 9, 2023) have no dispute clause and incorporate the Google Terms of Service in force then (Jan 5, 2022, Google LLC version), which send all disputes to Santa Clara County courts with no arbitration and say nothing specific about EEA/UK/Swiss users; the later May 2024 and current ToS packets use the same court clause."
+  },
+  {
+    "record_id": "xa-terms-20260901",
+    "halt_us": "court-open",
+    "halt_europe": "provider-home-courts",
+    "effective_source": "own text only",
+    "evidence": [
+      {
+        "record_id_of_text": "xa-terms-20260901",
+        "line": 87,
+        "quote": "shall be brought and must proceed exclusively in the federal U.S. District Court or the state courts located in Wichita County or Tarrant County, Texas"
+      },
+      {
+        "record_id_of_text": "xa-terms-20260901",
+        "line": 88,
+        "quote": "If, for any reason, the forum selection clause in the above paragraph is deemed unenforceable as to your dispute, then you and we agree to binding arbitration"
+      },
+      {
+        "record_id_of_text": "xa-terms-20260901",
+        "line": 85,
+        "quote": "WAIVING THE RIGHT TO A TRIAL BY JURY OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING"
+      },
+      {
+        "record_id_of_text": "xa-terms-20260901",
+        "line": 127,
+        "quote": "shall be brought and must proceed exclusively before a competent court in Ireland"
+      }
+    ],
+    "note": "US users sue in Texas courts (arbitration only as a fallback if the forum clause is unenforceable, and a class/representative waiver applies where permitted); European consumers must sue exclusively in Irish courts, while xAI may sue them in their country of residence."
+  }
+]

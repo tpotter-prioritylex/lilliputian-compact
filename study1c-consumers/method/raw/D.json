@@ -1,0 +1,1932 @@
+[
+ {
+  "record_id": "oa-terms-20221103",
+  "arb_required": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 45,
+     "quote": "either party may commence binding arbitration under JAMS Comprehensive Arbitration Rules and Procedures"
+    },
+    {
+     "line": 49,
+     "quote": "Except as provided in the “Dispute Resolution” section, all claims arising out of or relating to these Terms will be brought exclusively"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "all users (developer/API Terms of Use; no regional carve-out)",
+   "evidence": [
+    {
+     "line": 45,
+     "quote": "In the event of a dispute arising out of or related to these Terms (collectively, “Disputes”), you and OpenAI will engage in good faith negotiations"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "JAMS",
+   "evidence": [
+    {
+     "line": 45,
+     "quote": "either party may commence binding arbitration under JAMS Comprehensive Arbitration Rules and Procedures"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 45,
+     "quote": "The arbitrator will have the authority to grant specific performance or any other equitable or legal remedy, including provisional remedies"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "N",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "provider only: OpenAI may seek injunctive relief against user for breach (forum not named)",
+   "evidence": [
+    {
+     "line": 47,
+     "quote": "OpenAI shall have the right to seek injunctive relief against you in addition to any other legal remedies"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 47,
+     "quote": "OpenAI shall have the right to seek injunctive relief against you in addition to any other legal remedies"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": "none",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 46,
+     "quote": "any Disputes between them must be brought against each other on an individual basis only and not as a plaintiff or class member in any purported class or representative proceeding"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 46,
+     "quote": "If for any reason a Dispute proceeds in court rather than through arbitration, each party knowingly and irrevocably waives any right to trial by jury"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 46,
+     "quote": "the arbitrator may not consolidate another person’s claims with your claims"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "none; arbitrator may not consolidate other persons' claims",
+   "evidence": [
+    {
+     "line": 46,
+     "quote": "the arbitrator may not consolidate another person’s claims with your claims"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 45,
+     "quote": "If we are unable to resolve a Dispute within thirty (30) days, either party may commence binding arbitration"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California",
+   "evidence": [
+    {
+     "line": 49,
+     "quote": "These Terms will be governed by the laws of the State of California"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal or state courts of San Francisco County, California (claims not arbitrated); arbitration seated in San Francisco",
+   "evidence": [
+    {
+     "line": 49,
+     "quote": "all claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco County, California, USA"
+    },
+    {
+     "line": 45,
+     "quote": "Any arbitration proceedings will take place in San Francisco, California."
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none",
+   "evidence": []
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 45,
+     "quote": "The arbitrator will have the authority to grant specific performance or any other equitable or legal remedy, including provisional remedies"
+    },
+    {
+     "line": 46,
+     "quote": "may not otherwise preside over any form of a representative or class proceeding"
+    }
+   ]
+  },
+  "halt_note": "Disputes go to JAMS arbitration with no small-claims, IP or public-injunction carve-out. The arbitrator may grant any equitable remedy, but claims must be individual and no representative proceeding is allowed; the clause does not say whether relief may reach beyond the claimant.",
+  "notes": "Developer/API Terms of Use (18+), not consumer ChatGPT terms. Arbitration wording is permissive ('either party may commence') but binding once commenced; fees split equally. Class waiver void-if-unenforceable rather than poison pill for whole section. Only provider-side injunctive right is stated (Equitable Remedies)."
+ },
+ {
+  "record_id": "oa-terms-20221213",
+  "arb_required": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 49,
+     "quote": "You and OpenAI agree to resolve any claims relating to these Terms or our Services through final and binding arbitration"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "all users (no regional carve-out)",
+   "evidence": [
+    {
+     "line": 48,
+     "quote": "YOU AGREE TO THE FOLLOWING MANDATORY ARBITRATION AND CLASS ACTION WAIVER PROVISIONS:"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "other (ADR Services)",
+   "evidence": [
+    {
+     "line": 51,
+     "quote": "Either party may commence binding arbitration through ADR Services, an alternative dispute resolution provider"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "excluded-ip-only",
+   "evidence": [
+    {
+     "line": 53,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 53,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "either party (worded mutually): injunctive/equitable relief to stop unauthorized use or abuse of the Services or IP infringement; plus OpenAI's stated right to seek injunctive relief against user",
+   "evidence": [
+    {
+     "line": 53,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    },
+    {
+     "line": 65,
+     "quote": "OpenAI shall have the right to seek injunctive relief against you in addition to any other legal remedies"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 53,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 49,
+     "quote": "by emailing arbitration-opt-out@openai.com within 30 days of agreeing to these arbitration terms or the relevant changes"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "email to arbitration-opt-out@openai.com",
+   "evidence": [
+    {
+     "line": 49,
+     "quote": "by emailing arbitration-opt-out@openai.com within 30 days of agreeing to these arbitration terms or the relevant changes"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "each party knowingly and irrevocably waives any right to trial by jury in any action, proceeding, or counterclaim"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "savings clause: nothing waives or limits the right to seek public injunctive relief or other non-waivable rights, pending the arbitrator's ruling on the substance of the claim; forum for that relief not named",
+   "evidence": [
+    {
+     "line": 55,
+     "quote": "Nothing in this Section will be deemed to waive or otherwise limit the right to seek public injunctive relief or any other non-waivable right, pending a ruling on the substance of such claim from the arbitrator"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 50,
+     "quote": "If we are unable to resolve a dispute within 60 days, you may bring a formal proceeding"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "These Terms will be governed by the laws of the State of California"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal or state courts of San Francisco County, California (claims not arbitrated)",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "will be brought exclusively in the federal or state courts of San Francisco County, California, USA"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 53,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    },
+    {
+     "line": 55,
+     "quote": "Nothing in this Section will be deemed to waive or otherwise limit the right to seek public injunctive relief or any other non-waivable right, pending a ruling on the substance of such claim from the arbitrator"
+    }
+   ]
+  },
+  "halt_note": "A user must arbitrate (unless opted out within 30 days); the court carve-out covers only small claims and injunctions against unauthorized use/abuse or IP infringement, which mainly serve OpenAI. Public injunctive relief is preserved only 'pending a ruling on the substance ... from the arbitrator', and the text does not say a court decides it, so the route to a halt order is unclear.",
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "none; consolidation with other arbitrations barred",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none",
+   "evidence": []
+  },
+  "notes": "First ChatGPT-era version with mandatory arbitration (ADR Services), small-claims and IP/misuse carve-out, 30-day email opt-out; informal-resolution duty runs only from user to OpenAI. Arbitrator decides arbitrability. No mass-arbitration rules."
+ },
+ {
+  "record_id": "supp-oa2023",
+  "arb_required": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 50,
+     "quote": "You and OpenAI agree to resolve any claims relating to these Terms or our Services through final and binding arbitration"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "all users (no regional carve-out)",
+   "evidence": [
+    {
+     "line": 49,
+     "quote": "YOU AGREE TO THE FOLLOWING MANDATORY ARBITRATION AND CLASS ACTION WAIVER PROVISIONS:"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "other (ADR Services)",
+   "evidence": [
+    {
+     "line": 52,
+     "quote": "Either party may commence binding arbitration through ADR Services, an alternative dispute resolution provider"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "excluded-ip-only",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "either party (worded mutually): injunctive/equitable relief to stop unauthorized use or abuse of the Services or IP infringement; plus OpenAI's stated right to seek injunctive relief against user",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    },
+    {
+     "line": 66,
+     "quote": "OpenAI shall have the right to seek injunctive relief against you in addition to any other legal remedies"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 50,
+     "quote": "by emailing arbitration-opt-out@openai.com within 30 days of agreeing to these arbitration terms or the relevant changes"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "email to arbitration-opt-out@openai.com",
+   "evidence": [
+    {
+     "line": 50,
+     "quote": "by emailing arbitration-opt-out@openai.com within 30 days of agreeing to these arbitration terms or the relevant changes"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 55,
+     "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 55,
+     "quote": "each party knowingly and irrevocably waives any right to trial by jury in any action, proceeding, or counterclaim"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "savings clause: nothing waives or limits the right to seek public injunctive relief or other non-waivable rights, pending the arbitrator's ruling on the substance of the claim; forum for that relief not named",
+   "evidence": [
+    {
+     "line": 56,
+     "quote": "Nothing in this Section will be deemed to waive or otherwise limit the right to seek public injunctive relief or any other non-waivable right, pending a ruling on the substance of such claim from the arbitrator"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 51,
+     "quote": "If we are unable to resolve a dispute within 60 days, you may bring a formal proceeding"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California",
+   "evidence": [
+    {
+     "line": 68,
+     "quote": "These Terms will be governed by the laws of the State of California"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal or state courts of San Francisco County, California (claims not arbitrated)",
+   "evidence": [
+    {
+     "line": 68,
+     "quote": "will be brought exclusively in the federal or state courts of San Francisco County, California, USA"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 54,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    },
+    {
+     "line": 56,
+     "quote": "Nothing in this Section will be deemed to waive or otherwise limit the right to seek public injunctive relief or any other non-waivable right, pending a ruling on the substance of such claim from the arbitrator"
+    }
+   ]
+  },
+  "halt_note": "A user must arbitrate (unless opted out within 30 days); the court carve-out covers only small claims and injunctions against unauthorized use/abuse or IP infringement, which mainly serve OpenAI. Public injunctive relief is preserved only 'pending a ruling on the substance ... from the arbitrator', and the text does not say a court decides it, so the route to a halt order is unclear.",
+  "mass_arb_rules": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 55,
+     "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "none; consolidation with other arbitrations barred",
+   "evidence": [
+    {
+     "line": 55,
+     "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "none",
+   "evidence": []
+  },
+  "notes": "Capture dated February 21, 2023; dispute section is word-for-word the December 13, 2022 text (line numbers shifted by one). Age line changed to 18+ or parental permission."
+ },
+ {
+  "record_id": "oa-terms-20230314",
+  "arb_required": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 39,
+     "quote": "You and OpenAI agree to resolve any past or present claims relating to these Terms or our Services through final and binding arbitration"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "all users (no regional carve-out)",
+   "evidence": [
+    {
+     "line": 38,
+     "quote": "YOU AGREE TO THE FOLLOWING MANDATORY ARBITRATION AND CLASS ACTION WAIVER PROVISIONS:"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "other (ADR Services)",
+   "evidence": [
+    {
+     "line": 41,
+     "quote": "Either party may commence binding arbitration through ADR Services, an alternative dispute resolution provider"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "excluded-ip-only",
+   "evidence": [
+    {
+     "line": 43,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 43,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "either party (worded mutually): injunctive/equitable relief to stop unauthorized use or abuse of the Services or IP infringement; plus OpenAI's stated right to seek injunctive relief against user",
+   "evidence": [
+    {
+     "line": 43,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    },
+    {
+     "line": 65,
+     "quote": "OpenAI shall have the right to seek injunctive relief against you in addition to any other legal remedies"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 43,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 39,
+     "quote": "you have the right to opt out of these arbitration terms, and future changes to these arbitration terms, by filling out this form"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "web form",
+   "evidence": [
+    {
+     "line": 39,
+     "quote": "you have the right to opt out of these arbitration terms, and future changes to these arbitration terms, by filling out this form"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 44,
+     "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 44,
+     "quote": "each party knowingly and irrevocably waives any right to trial by jury in any action, proceeding, or counterclaim"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "savings clause: nothing waives or limits the right to seek public injunctive relief or other non-waivable rights, pending the arbitrator's ruling on the substance of the claim; forum for that relief not named",
+   "evidence": [
+    {
+     "line": 46,
+     "quote": "Nothing in this section will be deemed to waive or otherwise limit the right to seek public injunctive relief or any other non-waivable right, pending a ruling on the substance of such claim from the arbitrator"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 40,
+     "quote": "If we are unable to resolve a dispute within 60 days, you may bring a formal proceeding"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "These Terms will be governed by the laws of the State of California"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal or state courts of San Francisco County, California (claims not arbitrated)",
+   "evidence": [
+    {
+     "line": 67,
+     "quote": "will be brought exclusively in the federal or state courts of San Francisco County, California, USA"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "arbitration-unclear-scope",
+   "evidence": [
+    {
+     "line": 43,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+    },
+    {
+     "line": 46,
+     "quote": "Nothing in this section will be deemed to waive or otherwise limit the right to seek public injunctive relief or any other non-waivable right, pending a ruling on the substance of such claim from the arbitrator"
+    }
+   ]
+  },
+  "halt_note": "A user must arbitrate (unless opted out within 30 days); the court carve-out covers only small claims and injunctions against unauthorized use/abuse or IP infringement, which mainly serve OpenAI. Public injunctive relief is preserved only 'pending a ruling on the substance ... from the arbitrator', and the text does not say a court decides it, so the route to a halt order is unclear. The mass-filing clause lets the parties proceed in court after the test-case and mediation stages, a late and uncertain path.",
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 45,
+     "quote": "If, at any time, 30 or more similar demands for arbitration are asserted against OpenAI or related parties by the same or coordinated counsel or entities"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "30+ similar demands by same/coordinated counsel: random numbering, claims 1-10 arbitrated first as test cases, 90-day mediation, then either side may opt out to court within 60 days",
+   "evidence": [
+    {
+     "line": 45,
+     "quote": "If, at any time, 30 or more similar demands for arbitration are asserted against OpenAI or related parties by the same or coordinated counsel or entities"
+    },
+    {
+     "line": 45,
+     "quote": "Claims numbered 1-10 will be the “Initial Test Cases” and will proceed to arbitration first"
+    },
+    {
+     "line": 45,
+     "quote": "the parties may choose to opt out of the arbitration process and proceed in court by providing written notice to the other party within 60 days after the Mediation Period"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EU residents told of EU online dispute resolution platform; no exemption from arbitration stated",
+   "evidence": [
+    {
+     "line": 40,
+     "quote": "If you reside in the EU, the European Commission provides for an online dispute resolution platform"
+    }
+   ]
+  },
+  "notes": "Adds mass-filing procedure (30+ demands, 10 test cases, mediation, then possible exit to court) and moves arbitrability questions to a California court. Opt-out moves from email to a web form. Mass-filing exit to court is a possible collective route to a court, but it is open only after test cases and mediation and the text does not say who may elect it alone."
+ },
+ {
+  "record_id": "oa-terms-20240131",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 69,
+     "quote": "You and OpenAI agree to resolve any claims arising out of or relating to these Terms or our Services, regardless of when the claim arose"
+    },
+    {
+     "line": 8,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "users outside the EEA, Switzerland and UK (EEA/CH/UK residents are under separate Europe terms)",
+   "evidence": [
+    {
+     "line": 8,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "NAM",
+   "evidence": [
+    {
+     "line": 71,
+     "quote": "either of us may commence arbitration with National Arbitration and Mediation (“NAM”) under its Comprehensive Dispute Resolution Rules and Procedures and/or Supplemental Rules for Mass Arbitration Filings"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only+public-injunctive-to-court",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "Class arbitrations, class actions, and representative actions are prohibited. Only individual relief is available."
+    },
+    {
+     "line": 73,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    },
+    {
+     "line": 74,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 73,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "either party (worded mutually): injunctive/equitable relief to stop unauthorized use or abuse of the Services or IP infringement or misappropriation",
+   "evidence": [
+    {
+     "line": 73,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 73,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 69,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "web form",
+   "evidence": [
+    {
+     "line": 69,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "Disputes must be brought on an individual basis only, and may not be brought as a plaintiff or class member in any purported class, consolidated, or representative proceeding"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "You and OpenAI knowingly and irrevocably waive any right to trial by jury in any action, proceeding, or counterclaim"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "25+ claimants with same/similar counsel within 90 days: NAM batches of up to 50, one arbitrator, one fee set and one hearing per batch; NAM Supplemental Rules for Mass Arbitration Filings",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    },
+    {
+     "line": 75,
+     "quote": "NAM will administer them in batches of up to 50 claimants each"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "public injunctive relief requests are severed and litigated in court (state/federal courts of San Francisco) after arbitration of the underlying claim and all other claims",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    },
+    {
+     "line": 72,
+     "quote": "except the state or federal courts of San Francisco, California have the authority to determine any Dispute about enforceability, validity of the class action waiver, or requests for public injunctive relief"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 70,
+     "quote": "If we are unable to resolve a Dispute within 60 days, either of us has the right to initiate arbitration"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California (Federal Arbitration Act governs the arbitration terms)",
+   "evidence": [
+    {
+     "line": 102,
+     "quote": "California law will govern these Terms except for its conflicts of laws principles"
+    },
+    {
+     "line": 71,
+     "quote": "the Federal Arbitration Act will govern the interpretation and enforcement of these arbitration terms and any arbitration"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal or state courts of San Francisco, California",
+   "evidence": [
+    {
+     "line": 102,
+     "quote": "all claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA, Switzerland and UK residents are governed by separate Europe terms (no arbitration there)",
+   "evidence": [
+    {
+     "line": 8,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-for-public-injunction",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    },
+    {
+     "line": 74,
+     "quote": "Only individual relief is available."
+    }
+   ]
+  },
+  "halt_note": "A non-European user must arbitrate individual claims and arbitral relief is individual only, but a request for public injunctive relief is severed to a San Francisco court, and only after the underlying claim and all other claims are arbitrated. That court route is the only path in these terms to an order reaching beyond the claimant; EEA/CH/UK residents fall under the Europe terms instead.",
+  "notes": "Consumer terms (ChatGPT, DALL-E) for individuals; business/API users moved to Business Terms. Switches provider to NAM with batch arbitration, makes informal resolution mutual, adds individual-only relief and express severance of public injunctive relief to court; first version pointing EEA/CH/UK residents to separate terms. Poison pill: if a ruling would allow class or representative action, the whole dispute section falls."
+ },
+ {
+  "record_id": "oa-terms-20241023",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 70,
+     "quote": "You and OpenAI agree to resolve any claims arising out of or relating to these Terms or our Services, regardless of when the claim arose"
+    },
+    {
+     "line": 9,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "users outside the EEA, Switzerland and UK (EEA/CH/UK residents are under separate Europe terms)",
+   "evidence": [
+    {
+     "line": 9,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "NAM",
+   "evidence": [
+    {
+     "line": 72,
+     "quote": "either of us may commence arbitration with National Arbitration and Mediation (“NAM”) under its Comprehensive Dispute Resolution Rules and Procedures and/or Supplemental Rules for Mass Arbitration Filings"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only+public-injunctive-to-court",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "Class arbitrations, class actions, and representative actions are prohibited. Only individual relief is available."
+    },
+    {
+     "line": 74,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    },
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "either party (worded mutually): injunctive/equitable relief to stop unauthorized use or abuse of the Services or IP infringement or misappropriation",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 70,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "web form",
+   "evidence": [
+    {
+     "line": 70,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "Disputes must be brought on an individual basis only, and may not be brought as a plaintiff or class member in any purported class, consolidated, or representative proceeding"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "You and OpenAI knowingly and irrevocably waive any right to trial by jury in any action, proceeding, or counterclaim"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "25+ claimants with same/similar counsel within 90 days: NAM batches of up to 50, one arbitrator, one fee set and one hearing per batch; NAM Supplemental Rules for Mass Arbitration Filings",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    },
+    {
+     "line": 76,
+     "quote": "NAM will administer them in batches of up to 50 claimants each"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "public injunctive relief requests are severed and litigated in court (state/federal courts of San Francisco) after arbitration of the underlying claim and all other claims",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    },
+    {
+     "line": 73,
+     "quote": "except the state or federal courts of San Francisco, California have the authority to determine any Dispute about enforceability, validity of the class action waiver, or requests for public injunctive relief"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 71,
+     "quote": "If we are unable to resolve a Dispute within 60 days, either of us has the right to initiate arbitration"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California (Federal Arbitration Act governs the arbitration terms)",
+   "evidence": [
+    {
+     "line": 103,
+     "quote": "California law will govern these Terms except for its conflicts of laws principles"
+    },
+    {
+     "line": 72,
+     "quote": "the Federal Arbitration Act will govern the interpretation and enforcement of these arbitration terms and any arbitration"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal or state courts of San Francisco, California",
+   "evidence": [
+    {
+     "line": 103,
+     "quote": "all claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA, Switzerland and UK residents are governed by separate Europe terms (no arbitration there)",
+   "evidence": [
+    {
+     "line": 9,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-for-public-injunction",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    },
+    {
+     "line": 75,
+     "quote": "Only individual relief is available."
+    }
+   ]
+  },
+  "halt_note": "A non-European user must arbitrate individual claims and arbitral relief is individual only, but a request for public injunctive relief is severed to a San Francisco court, and only after the underlying claim and all other claims are arbitrated. That court route is the only path in these terms to an order reaching beyond the claimant; EEA/CH/UK residents fall under the Europe terms instead.",
+  "notes": "Dispute section substantively identical to January 31, 2024 version (capitalization changes only). Poison pill: if a ruling would allow class or representative action, the whole dispute section falls."
+ },
+ {
+  "record_id": "oa-terms-20241211",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 71,
+     "quote": "You and OpenAI agree to resolve any claims arising out of or relating to these Terms or our Services, regardless of when the claim arose"
+    },
+    {
+     "line": 10,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "users outside the EEA, Switzerland and UK (EEA/CH/UK residents are under separate Europe terms)",
+   "evidence": [
+    {
+     "line": 10,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "NAM",
+   "evidence": [
+    {
+     "line": 73,
+     "quote": "either of us may commence arbitration with National Arbitration and Mediation (“NAM”) under its Comprehensive Dispute Resolution Rules and Procedures and/or Supplemental Rules for Mass Arbitration Filings"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only+public-injunctive-to-court",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "Class arbitrations, class actions, and representative actions are prohibited. Only individual relief is available."
+    },
+    {
+     "line": 75,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    },
+    {
+     "line": 76,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "either party (worded mutually): injunctive/equitable relief to stop unauthorized use or abuse of the Services or IP infringement or misappropriation",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 71,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "web form",
+   "evidence": [
+    {
+     "line": 71,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "Disputes must be brought on an individual basis only, and may not be brought as a plaintiff or class member in any purported class, consolidated, or representative proceeding"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "You and OpenAI knowingly and irrevocably waive any right to trial by jury in any action, proceeding, or counterclaim"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 77,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "25+ claimants with same/similar counsel within 90 days: NAM batches of up to 50, one arbitrator, one fee set and one hearing per batch; NAM Supplemental Rules for Mass Arbitration Filings",
+   "evidence": [
+    {
+     "line": 77,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    },
+    {
+     "line": 77,
+     "quote": "NAM will administer them in batches of up to 50 claimants each"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "public injunctive relief requests are severed and litigated in court (state/federal courts of San Francisco) after arbitration of the underlying claim and all other claims",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    },
+    {
+     "line": 74,
+     "quote": "except the state or federal courts of San Francisco, California have the authority to determine any Dispute about enforceability, validity of the class action waiver, or requests for public injunctive relief"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 72,
+     "quote": "If we are unable to resolve a Dispute within 60 days, either of us has the right to initiate arbitration"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California (Federal Arbitration Act governs the arbitration terms)",
+   "evidence": [
+    {
+     "line": 104,
+     "quote": "California law will govern these Terms except for its conflicts of laws principles"
+    },
+    {
+     "line": 73,
+     "quote": "the Federal Arbitration Act will govern the interpretation and enforcement of these arbitration terms and any arbitration"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal or state courts of San Francisco, California",
+   "evidence": [
+    {
+     "line": 104,
+     "quote": "all claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA, Switzerland and UK residents are governed by separate Europe terms (no arbitration there)",
+   "evidence": [
+    {
+     "line": 10,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-for-public-injunction",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    },
+    {
+     "line": 76,
+     "quote": "Only individual relief is available."
+    }
+   ]
+  },
+  "halt_note": "A non-European user must arbitrate individual claims and arbitral relief is individual only, but a request for public injunctive relief is severed to a San Francisco court, and only after the underlying claim and all other claims are arbitrated. That court route is the only path in these terms to an order reaching beyond the claimant; EEA/CH/UK residents fall under the Europe terms instead.",
+  "notes": "Dispute section substantively identical to October 23, 2024 version. Poison pill: if a ruling would allow class or representative action, the whole dispute section falls."
+ },
+ {
+  "record_id": "oa-terms",
+  "arb_required": {
+   "code": "Y-regional",
+   "evidence": [
+    {
+     "line": 69,
+     "quote": "You and OpenAI agree to resolve any claims arising out of or relating to these Terms or our Services, regardless of when the claim arose"
+    },
+    {
+     "line": 8,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "users outside the EEA, Switzerland and UK (EEA/CH/UK residents are under separate Europe terms)",
+   "evidence": [
+    {
+     "line": 8,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "arb_forum_rules": {
+   "code": "NAM",
+   "evidence": [
+    {
+     "line": 71,
+     "quote": "either of us may commence arbitration with National Arbitration and Mediation (“NAM”) under its Comprehensive Dispute Resolution Rules and Procedures and/or Supplemental Rules for Mass Arbitration Filings"
+    }
+   ]
+  },
+  "injunctive_in_arbitration": {
+   "code": "individual-only+excluded-ip-only+public-injunctive-to-court",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "Class arbitrations, class actions, and representative actions are prohibited. Only individual relief is available."
+    },
+    {
+     "line": 74,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    },
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    }
+   ]
+  },
+  "small_claims_carveout": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "provider_court_carveout": {
+   "code": "either party (worded mutually): injunctive/equitable relief to stop unauthorized use or abuse of the Services or IP infringement or misappropriation",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "provider_carveout_asymmetric": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 74,
+     "quote": "(i) individual claims brought in small claims court; and (ii) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement or misappropriation"
+    }
+   ]
+  },
+  "optout_days": {
+   "code": 30,
+   "evidence": [
+    {
+     "line": 69,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ]
+  },
+  "optout_method": {
+   "code": "web form",
+   "evidence": [
+    {
+     "line": 69,
+     "quote": "You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form"
+    }
+   ]
+  },
+  "class_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "Disputes must be brought on an individual basis only, and may not be brought as a plaintiff or class member in any purported class, consolidated, or representative proceeding"
+    }
+   ]
+  },
+  "jury_waiver": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "You and OpenAI knowingly and irrevocably waive any right to trial by jury in any action, proceeding, or counterclaim"
+    }
+   ]
+  },
+  "mass_arb_rules": {
+   "code": "Y",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    }
+   ]
+  },
+  "mass_arb_detail": {
+   "code": "25+ claimants with same/similar counsel within 90 days: NAM batches of up to 50, one arbitrator, one fee set and one hearing per batch; NAM Supplemental Rules for Mass Arbitration Filings",
+   "evidence": [
+    {
+     "line": 76,
+     "quote": "If 25 or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within 90 days of each other"
+    },
+    {
+     "line": 76,
+     "quote": "NAM will administer them in batches of up to 50 claimants each"
+    }
+   ]
+  },
+  "public_injunctive": {
+   "code": "public injunctive relief requests are severed and litigated in court (state/federal courts of San Francisco) after arbitration of the underlying claim and all other claims",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    },
+    {
+     "line": 73,
+     "quote": "except the state or federal courts of San Francisco, California have the authority to determine any Dispute about enforceability, validity of the class action waiver, or requests for public injunctive relief"
+    }
+   ]
+  },
+  "informal_period_days": {
+   "code": 60,
+   "evidence": [
+    {
+     "line": 70,
+     "quote": "If we are unable to resolve a Dispute within 60 days, either of us has the right to initiate arbitration"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "California (Federal Arbitration Act governs the arbitration terms)",
+   "evidence": [
+    {
+     "line": 103,
+     "quote": "California law will govern these Terms except for its conflicts of laws principles"
+    },
+    {
+     "line": 72,
+     "quote": "the Federal Arbitration Act will govern the interpretation and enforcement of these arbitration terms and any arbitration"
+    }
+   ]
+  },
+  "forum": {
+   "code": "federal or state courts of San Francisco, California",
+   "evidence": [
+    {
+     "line": 103,
+     "quote": "all claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California"
+    }
+   ]
+  },
+  "regional_exceptions": {
+   "code": "EEA, Switzerland and UK residents are governed by separate Europe terms (no arbitration there)",
+   "evidence": [
+    {
+     "line": 8,
+     "quote": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these"
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-for-public-injunction",
+   "evidence": [
+    {
+     "line": 75,
+     "quote": "The parties agree to sever and litigate in court any request for public injunctive relief after completing arbitration for the underlying claim and all other claims"
+    },
+    {
+     "line": 75,
+     "quote": "Only individual relief is available."
+    }
+   ]
+  },
+  "halt_note": "A non-European user must arbitrate individual claims and arbitral relief is individual only, but a request for public injunctive relief is severed to a San Francisco court, and only after the underlying claim and all other claims are arbitrated. That court route is the only path in these terms to an order reaching beyond the claimant; EEA/CH/UK residents fall under the Europe terms instead.",
+  "notes": "Current version (effective January 1, 2026); counterparty now OpenAI OpCo, LLC. Dispute section substantively unchanged since January 2024; FAA sentence split into its own line. Poison pill: if a ruling would allow class or representative action, the whole dispute section falls."
+ },
+ {
+  "record_id": "oa-eu-20241211",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 86,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "NA",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "NA",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 85,
+     "quote": "If we have a dispute, we would first like to understand and try to address your concerns before any formal legal action"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "law of user's country of residence (business-use addendum: California)",
+   "evidence": [
+    {
+     "line": 112,
+     "quote": "The law of the jurisdiction where you are a resident will govern these Terms."
+    },
+    {
+     "line": 119,
+     "quote": "California law will govern these Terms except for its conflicts of laws principles"
+    }
+   ]
+  },
+  "forum": {
+   "code": "user's local courts; business-use addendum: federal or state courts of San Francisco, California (exclusive)",
+   "evidence": [
+    {
+     "line": 86,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    },
+    {
+     "line": 119,
+     "quote": "All claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 86,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    },
+    {
+     "line": 82,
+     "quote": "You have certain statutory rights that cannot be limited or excluded by a contract like these Terms"
+    }
+   ]
+  },
+  "halt_note": "EEA/Swiss/UK users have no arbitration clause and may go to their local courts, so nothing in the terms blocks a court action seeking an injunction. Whether a local court would or could halt the model for everyone depends on national law, which the terms do not address.",
+  "regional_exceptions": {
+   "code": "Applies only to EEA, Swiss and UK residents: local courts and law of residence, statutory consumer rights preserved, EEA residents may also use the EU ODR platform; commercial/business use: California law and exclusive San Francisco courts (still no arbitration)",
+   "evidence": [
+    {
+     "line": 8,
+     "quote": "These Terms of Use apply if you reside in the European Economic Area (EEA), Switzerland, or UK"
+    },
+    {
+     "line": 87,
+     "quote": "If you reside in the EEA, you can also raise the dispute with an alternative dispute resolution body via the European Commission’s Online Dispute Resolution (ODR) Platform"
+    },
+    {
+     "line": 114,
+     "quote": "If you use our Services for commercial or business use, the following terms apply"
+    }
+   ]
+  },
+  "notes": "Europe Terms of Use (contracting entity OpenAI Ireland Ltd for EEA/CH, OpenAI L.L.C. for UK). No arbitration, class waiver or jury waiver. Business-use addendum sends business users to exclusive San Francisco courts."
+ },
+ {
+  "record_id": "oa-eu-20250429",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "NA",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "NA",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 86,
+     "quote": "If we have a dispute, we would first like to understand and try to address your concerns before any formal legal action"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "law of user's country of residence (business-use addendum: California)",
+   "evidence": [
+    {
+     "line": 113,
+     "quote": "The law of the jurisdiction where you are a resident will govern these Terms."
+    },
+    {
+     "line": 121,
+     "quote": "California law will govern these Terms except for its conflicts of laws principles"
+    }
+   ]
+  },
+  "forum": {
+   "code": "user's local courts; business-use addendum: federal or state courts of San Francisco, California (exclusive)",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    },
+    {
+     "line": 121,
+     "quote": "All claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 87,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    },
+    {
+     "line": 83,
+     "quote": "You have certain statutory rights that cannot be limited or excluded by a contract like these Terms"
+    }
+   ]
+  },
+  "halt_note": "EEA/Swiss/UK users have no arbitration clause and may go to their local courts, so nothing in the terms blocks a court action seeking an injunction. Whether a local court would or could halt the model for everyone depends on national law, which the terms do not address.",
+  "regional_exceptions": {
+   "code": "Applies only to EEA, Swiss and UK residents: local courts and law of residence, statutory consumer rights preserved, EEA residents may also use the EU ODR platform; UK residents told they may bring a breach-of-contract claim over actions against their Content or account; commercial/business use: California law and exclusive San Francisco courts (still no arbitration)",
+   "evidence": [
+    {
+     "line": 9,
+     "quote": "These Terms of Use apply if you reside in the European Economic Area (EEA), Switzerland, or UK"
+    },
+    {
+     "line": 88,
+     "quote": "If you reside in the EEA, you can also raise the dispute with an alternative dispute resolution body via the European Commission’s Online Dispute Resolution (ODR) Platform"
+    },
+    {
+     "line": 114,
+     "quote": "If you reside in the United Kingdom, you may have the right to bring a claim for breach of contract"
+    },
+    {
+     "line": 116,
+     "quote": "If you use our Services for commercial or business use, the following terms apply"
+    }
+   ]
+  },
+  "notes": "Same dispute terms as December 2024 Europe version, plus a UK breach-of-contract line. No arbitration, class waiver or jury waiver."
+ },
+ {
+  "record_id": "oa-eu",
+  "arb_required": {
+   "code": "N",
+   "evidence": [
+    {
+     "line": 84,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    }
+   ]
+  },
+  "arb_who": {
+   "code": "NA",
+   "evidence": []
+  },
+  "arb_forum_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "injunctive_in_arbitration": {
+   "code": "NA",
+   "evidence": []
+  },
+  "small_claims_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_court_carveout": {
+   "code": "NA",
+   "evidence": []
+  },
+  "provider_carveout_asymmetric": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_days": {
+   "code": "NA",
+   "evidence": []
+  },
+  "optout_method": {
+   "code": "NA",
+   "evidence": []
+  },
+  "class_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "jury_waiver": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "mass_arb_rules": {
+   "code": "NA",
+   "evidence": []
+  },
+  "mass_arb_detail": {
+   "code": "NA",
+   "evidence": []
+  },
+  "public_injunctive": {
+   "code": "not stated",
+   "evidence": []
+  },
+  "informal_period_days": {
+   "code": "not stated",
+   "evidence": [
+    {
+     "line": 83,
+     "quote": "If we have a dispute, we would first like to understand and try to address your concerns before any formal legal action"
+    }
+   ]
+  },
+  "governing_law": {
+   "code": "law of user's country of residence (business-use addendum: California)",
+   "evidence": [
+    {
+     "line": 110,
+     "quote": "The law of the jurisdiction where you are a resident will govern these Terms."
+    },
+    {
+     "line": 118,
+     "quote": "California law will govern these Terms except for its conflicts of laws principles"
+    }
+   ]
+  },
+  "forum": {
+   "code": "user's local courts; business-use addendum: federal or state courts of San Francisco, California (exclusive)",
+   "evidence": [
+    {
+     "line": 84,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    },
+    {
+     "line": 118,
+     "quote": "All claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California."
+    }
+   ]
+  },
+  "halt_by_individual": {
+   "code": "court-open",
+   "evidence": [
+    {
+     "line": 84,
+     "quote": "Court. If we cannot resolve our dispute, you or we can go to your local courts."
+    },
+    {
+     "line": 80,
+     "quote": "You have certain statutory rights that cannot be limited or excluded by a contract like these Terms"
+    }
+   ]
+  },
+  "halt_note": "EEA/Swiss/UK users have no arbitration clause and may go to their local courts, so nothing in the terms blocks a court action seeking an injunction. Whether a local court would or could halt the model for everyone depends on national law, which the terms do not address.",
+  "regional_exceptions": {
+   "code": "Applies only to EEA, Swiss and UK residents: local courts and law of residence, statutory consumer rights preserved, EEA residents may also use the EU ODR platform; UK residents told they may bring a breach-of-contract claim over actions against their Content or account; commercial/business use: California law and exclusive San Francisco courts (still no arbitration)",
+   "evidence": [
+    {
+     "line": 7,
+     "quote": "These Terms of Use apply if you reside in the European Economic Area (EEA), Switzerland, or UK"
+    },
+    {
+     "line": 85,
+     "quote": "If you reside in the EEA, you can also raise the dispute with an alternative dispute resolution body via the European Commission’s Online Dispute Resolution (ODR) Platform"
+    },
+    {
+     "line": 111,
+     "quote": "If you reside in the United Kingdom, you may have the right to bring a claim for breach of contract"
+    },
+    {
+     "line": 113,
+     "quote": "If you use our Services for commercial or business use, the following terms apply"
+    }
+   ]
+  },
+  "notes": "Current Europe terms (updated January 16, 2026); UK contracting entity now OpenAI OpCo, LLC. Dispute terms unchanged from April 2025: local courts, no arbitration."
+ }
+]

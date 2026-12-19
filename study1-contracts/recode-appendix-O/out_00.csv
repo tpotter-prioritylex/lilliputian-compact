@@ -1,0 +1,21 @@
+record_id,buyer_audit,publish,confidentiality,quote,lines
+an-dpa,Y,N,audit_under_conf,conducted by Customer or a third-party auditor designated by Customer that has executed an appropriate confidentiality agreement with Anthropic,L47-L49
+an-school,Y,N,audit_under_conf,conducted by Customer or a third-party auditor designated by Customer that has executed an appropriate confidentiality agreement with Anthropic,L178-L180
+an-service-20240304,Y,N,audit_under_conf,enters into a confidentiality agreement reasonably acceptable to Anthropic prior to conducting the Audit;,L126-L134
+an-service-20240501,Y,N,audit_under_conf,enters into a confidentiality agreement reasonably acceptable to Anthropic prior to conducting the Audit;,L126-L134
+an-service-20240514,Y,N,audit_under_conf,enters into a confidentiality agreement reasonably acceptable to Anthropic prior to conducting the Audit;,L132-L140
+fed-direct1,N,N,na,"The Government reserves the right to conduct automated assessments of the LLM, as deployed and configured for government users, at any time using its own benchmarks.",L1730-L1731
+fed-direct4,Y,N,results_ci,"Such results and documentation, including the results of any audits or inspections, shall be the Confidential Information of OpenAI.",L564-L565
+go-dpa,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L421-L424
+go-dpa-20220630,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) or 7.5.2(b).",L452-L455
+go-dpa-20220920,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) or 7.5.2(b).",L510-L513
+go-dpa-20230815,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L455-L458
+go-dpa-20231108,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L454-L457
+go-dpa-20240409,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L455-L458
+go-dpa-20240523,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L416-L419
+go-dpa-20240805,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L416-L419
+go-dpa-20240909,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L416-L419
+go-dpa-20240926,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L106
+go-dpa-20241015,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L413-L416
+go-dpa-20250821,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L417-L420
+go-dpa-20251013,Y,N,audit_under_conf,"the reasonable start date, scope and duration of and security and confidentiality controls applicable to any audit under Section 7.5.2(a) (Customer Audit).",L425-L428

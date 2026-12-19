@@ -1,0 +1,861 @@
+[
+ {
+  "record_id": "an-service",
+  "arb_required": "Y",
+  "arb_who": "all business customers (EEA/Switzerland/UK: UNCITRAL arbitration in Dublin; everyone else: JAMS in San Francisco)",
+  "arb_who_evidence": [
+   {
+    "line": 53,
+    "quote": "Any Dispute will be determined in English by final, binding arbitration according to the region-specific processes below"
+   },
+   {
+    "line": 54,
+    "quote": "For Customers residing in the EEA, Switzerland or UK, Disputes will be determined by a sole arbitrator in Dublin, Ireland pursuant the UNCITRAL Arbitration Rules"
+   },
+   {
+    "line": 55,
+    "quote": "For Customers residing anywhere else, Disputes will be determined by a sole arbitrator in San Francisco, CA pursuant to the Comprehensive Arbitration Rules and Procedures of Judicial Arbitration and Mediation Services, Inc."
+   }
+  ],
+  "arb_forum_rules": "JAMS (non-EEA/CH/UK); other: UNCITRAL Rules, Dublin, appointing authority Law Society of Ireland (EEA/CH/UK)",
+  "arb_forum_rules_evidence": [
+   {
+    "line": 55,
+    "quote": "pursuant to the Comprehensive Arbitration Rules and Procedures of Judicial Arbitration and Mediation Services, Inc."
+   },
+   {
+    "line": 54,
+    "quote": "The appointing authority shall be the President for the time being of the Law Society of Ireland."
+   }
+  ],
+  "injunctive_in_arbitration": "excluded-all",
+  "injunctive_in_arbitration_evidence": [
+   {
+    "line": 56,
+    "quote": "J.3. Equitable Relief. This Section J (Disputes) does not limit either party from seeking equitable relief."
+   },
+   {
+    "line": 80,
+    "quote": "Any suits, actions, or proceedings related to these Terms that are not required to be resolved via arbitration pursuant to Section J (Disputes) will be instituted exclusively in the Venue"
+   }
+  ],
+  "small_claims_carveout": "N",
+  "small_claims_carveout_evidence": [],
+  "provider_court_carveout": "all equitable relief, either party (J.3)",
+  "provider_carveout_asymmetric": "N",
+  "provider_court_carveout_evidence": [
+   {
+    "line": 56,
+    "quote": "This Section J (Disputes) does not limit either party from seeking equitable relief."
+   }
+  ],
+  "optout_days": "none",
+  "optout_method": "NA",
+  "optout_evidence": [],
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "class_waiver_evidence": [
+   {
+    "line": 53,
+    "quote": "EACH PARTY AGREES THEY ARE WAIVING THE RIGHT TO A TRIAL BY JURY, AND THE RIGHT TO JOIN AND PARTICIPATE IN A CLASS ACTION"
+   }
+  ],
+  "mass_arb_rules": "N",
+  "mass_arb_detail": "none",
+  "mass_arb_evidence": [],
+  "public_injunctive": "not stated",
+  "public_injunctive_evidence": [],
+  "informal_period_days": 45,
+  "informal_period_evidence": [
+   {
+    "line": 52,
+    "quote": "If the parties have not resolved the dispute within 45 days of delivery of the Dispute Notice, either party may seek to resolve the dispute through arbitration"
+   }
+  ],
+  "governing_law": "Ireland (EEA/Switzerland/UK customers); California (all others)",
+  "governing_law_evidence": [
+   {
+    "line": 79,
+    "quote": "“Governing Laws” means (i) for Customers in the EEA, Switzerland, or UK, the Laws of Ireland; and (ii) for all other Customers, the laws of the State of California."
+   }
+  ],
+  "forum": "courts of Ireland (EEA/CH/UK); federal or state courts located in California (all others), for claims not required to be arbitrated",
+  "forum_evidence": [
+   {
+    "line": 80,
+    "quote": "“Venue” means (i) for Customers in the EEA, Switzerland or UK, the courts of Ireland; and (ii) for all other Customers, federal or state courts located in California."
+   }
+  ],
+  "regional_exceptions": "EEA/CH/UK customers: Anthropic Ireland is the contracting party, Irish law, UNCITRAL arbitration in Dublin, Irish courts for non-arbitrable claims; still arbitration, not court",
+  "regional_exceptions_evidence": [
+   {
+    "line": 12,
+    "quote": "“Anthropic” means Anthropic Ireland, Limited if Customer resides in the European Economic Area (“EEA”), Switzerland or UK, and Anthropic, PBC if Customer resides anywhere else."
+   }
+  ],
+  "halt_by_individual": "court-open",
+  "halt_note": "Damages disputes must be arbitrated, but J.3 says the Disputes section does not limit either party from seeking equitable relief, and M.7.b sends claims not required to be arbitrated to court, so the business customer can ask a court for an injunction. Coded court-open on that carve-out even though arbitration exists for other claims; J.3 does not itself say 'court', so the reading rests on J.3 plus M.7.b.",
+  "notes": "Arbitration is regional in forum only: every customer arbitrates (JAMS SF or UNCITRAL Dublin). Class and jury waivers are 'to the fullest extent permitted'. Notices where equitable relief is sought must be formal (M.1). Section 13 states the terms are not for consumer use."
+ },
+ {
+  "record_id": "an-bedrock24",
+  "arb_required": "Y",
+  "arb_who": "all business customers (Anthropic, PBC; no regional variants)",
+  "arb_who_evidence": [
+   {
+    "line": 147,
+    "quote": "2. Arbitration. Any Dispute will be determined by final, binding arbitration in San Francisco,"
+   },
+   {
+    "line": 8,
+    "quote": "between Anthropic, PBC (“ Anthropic ”) and you or the organization, company, or other entity that"
+   }
+  ],
+  "arb_forum_rules": "JAMS",
+  "arb_forum_rules_evidence": [
+   {
+    "line": 149,
+    "quote": "Procedures of Judicial Arbitration and Mediation Services, Inc. ( \"JAMS\" ). Judgment on any"
+   }
+  ],
+  "injunctive_in_arbitration": "excluded-all",
+  "injunctive_in_arbitration_evidence": [
+   {
+    "line": 156,
+    "quote": "3. Equitable Relief. This Section I (Disputes) does not limit either Party from seeking equitable"
+   },
+   {
+    "line": 157,
+    "quote": "relief."
+   },
+   {
+    "line": 282,
+    "quote": "(Disputes), all suits, action, or proceedings related to these Terms will be instituted"
+   }
+  ],
+  "small_claims_carveout": "N",
+  "small_claims_carveout_evidence": [],
+  "provider_court_carveout": "all equitable relief, either party (I.3)",
+  "provider_carveout_asymmetric": "N",
+  "provider_court_carveout_evidence": [
+   {
+    "line": 156,
+    "quote": "3. Equitable Relief. This Section I (Disputes) does not limit either Party from seeking equitable"
+   }
+  ],
+  "optout_days": "none",
+  "optout_method": "NA",
+  "optout_evidence": [],
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "class_waiver_evidence": [
+   {
+    "line": 152,
+    "quote": "jurisdiction. EACH PARTY AGREES THEY ARE WAIVING THE RIGHT TO A TRIAL BY"
+   },
+   {
+    "line": 153,
+    "quote": "JURY, AND THE RIGHT TO JOIN AND PARTICIPATE IN A CLASS ACTION, TO THE"
+   }
+  ],
+  "mass_arb_rules": "N",
+  "mass_arb_detail": "none",
+  "mass_arb_evidence": [],
+  "public_injunctive": "not stated",
+  "public_injunctive_evidence": [],
+  "informal_period_days": 45,
+  "informal_period_evidence": [
+   {
+    "line": 145,
+    "quote": "resolved the dispute within 45 days of delivery of the Dispute Notice, either Party may seek to"
+   },
+   {
+    "line": 142,
+    "quote": "the Dispute must notify the other Party (“ Dispute Notice ”), who will have 15 days from the"
+   }
+  ],
+  "governing_law": "California",
+  "governing_law_evidence": [
+   {
+    "line": 280,
+    "quote": "7. Governing Law. These Terms are governed by and construed in accordance with the laws of"
+   },
+   {
+    "line": 281,
+    "quote": "the State of California without giving effect to any choice of law provision. Subject to Section I"
+   }
+  ],
+  "forum": "federal or state courts located in San Francisco, California (subject to Section I)",
+  "forum_evidence": [
+   {
+    "line": 283,
+    "quote": "exclusively in federal or state courts located in San Francisco, California, and each Party"
+   }
+  ],
+  "regional_exceptions": "none",
+  "regional_exceptions_evidence": [],
+  "halt_by_individual": "court-open",
+  "halt_note": "Disputes go to JAMS arbitration, but I.3 says the Disputes section does not limit either party from seeking equitable relief, and the venue clause sends proceedings to San Francisco courts subject to Section I, so the customer can ask a court for an injunction. Coded court-open on that carve-out; I.3 does not itself name a court.",
+  "notes": "Same dispute text as an-vertex24 (Jan 2024 vs Mar 2024). 15-day window to propose an executive meeting inside the 45-day informal period. Text is a PDF extraction with line breaks mid-sentence."
+ },
+ {
+  "record_id": "an-vertex24",
+  "arb_required": "Y",
+  "arb_who": "all business customers (Anthropic, PBC; no regional variants)",
+  "arb_who_evidence": [
+   {
+    "line": 1723,
+    "quote": "Arbitration."
+   },
+   {
+    "line": 1732,
+    "quote": "arbitration"
+   },
+   {
+    "line": 51,
+    "quote": "PBC"
+   }
+  ],
+  "arb_forum_rules": "JAMS",
+  "arb_forum_rules_evidence": [
+   {
+    "line": 1757,
+    "quote": "\"JAMS\""
+   },
+   {
+    "line": 1744,
+    "quote": "Comprehensive"
+   }
+  ],
+  "injunctive_in_arbitration": "excluded-all",
+  "injunctive_in_arbitration_evidence": [
+   {
+    "line": 1816,
+    "quote": "Equitable"
+   },
+   {
+    "line": 1829,
+    "quote": "equitable"
+   },
+   {
+    "line": 1830,
+    "quote": "relief."
+   }
+  ],
+  "small_claims_carveout": "N",
+  "small_claims_carveout_evidence": [],
+  "provider_court_carveout": "all equitable relief, either party (I.3)",
+  "provider_carveout_asymmetric": "N",
+  "provider_court_carveout_evidence": [
+   {
+    "line": 1816,
+    "quote": "Equitable"
+   },
+   {
+    "line": 1825,
+    "quote": "either"
+   }
+  ],
+  "optout_days": "none",
+  "optout_method": "NA",
+  "optout_evidence": [],
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "class_waiver_evidence": [
+   {
+    "line": 1790,
+    "quote": "JURY,"
+   },
+   {
+    "line": 1800,
+    "quote": "CLASS"
+   },
+   {
+    "line": 1801,
+    "quote": "ACTION,"
+   }
+  ],
+  "mass_arb_rules": "N",
+  "mass_arb_detail": "none",
+  "mass_arb_evidence": [],
+  "public_injunctive": "not stated",
+  "public_injunctive_evidence": [],
+  "informal_period_days": 45,
+  "informal_period_evidence": [
+   {
+    "line": 1699,
+    "quote": "45"
+   },
+   {
+    "line": 1660,
+    "quote": "15"
+   }
+  ],
+  "governing_law": "California",
+  "governing_law_evidence": [
+   {
+    "line": 3282,
+    "quote": "Governing"
+   },
+   {
+    "line": 3300,
+    "quote": "California"
+   }
+  ],
+  "forum": "federal or state courts located in San Francisco, California (subject to Section I)",
+  "forum_evidence": [
+   {
+    "line": 3328,
+    "quote": "federal"
+   },
+   {
+    "line": 3331,
+    "quote": "courts"
+   },
+   {
+    "line": 3335,
+    "quote": "Francisco,"
+   }
+  ],
+  "regional_exceptions": "none",
+  "regional_exceptions_evidence": [],
+  "halt_by_individual": "court-open",
+  "halt_note": "Disputes go to JAMS arbitration, but I.3 says the Disputes section does not limit either party from seeking equitable relief, and the venue clause sends proceedings to San Francisco courts subject to Section I, so the customer can ask a court for an injunction. Coded court-open on that carve-out; I.3 does not itself name a court.",
+  "notes": "Packet is one word per line, so every quote is a single word; reconstructed spans: lines 1723-1777 'Arbitration. Any Dispute will be determined by final, binding arbitration in San Francisco, California by a sole arbitrator pursuant to the Comprehensive Arbitration Rules and Procedures of Judicial Arbitration and Mediation Services, Inc. (\"JAMS\")'; lines 1778-1814 jury and class action waiver; lines 1815-1830 'Equitable Relief. This Section I (Disputes) does not limit either party from seeking equitable relief.'; lines 1690-1721 45-day informal period; lines 3281-3345 California law, SF federal/state courts. Dispute text identical in substance to an-bedrock24. The line-number prefixes run to 3497 though wc reports 3496 lines (no trailing newline)."
+ },
+ {
+  "record_id": "go-cloud-20241017",
+  "arb_required": "Y-regional",
+  "arb_who": "customers billed in Asia Pacific (excluding Australia, Japan, India, New Zealand, Singapore) and Latin America excluding Brazil (AAA-ICDR); Brazil when contracting with Google Cloud Brasil (CAM-CCBC); Algeria, Bahrain, Jordan, Kuwait, Libya, Mauritania, Morocco, Oman, Palestine, Qatar, Tunisia, Yemen, Egypt, UAE, Lebanon (LCIA, DIFC seat). US, EEA/UK/CH and all other customers: courts.",
+  "arb_who_evidence": [
+   {
+    "line": 965,
+    "quote": "Customer’s billing address is in the applicable region as"
+   },
+   {
+    "line": 984,
+    "quote": "Asia Pacific (all regions excluding Australia,"
+   },
+   {
+    "line": 986,
+    "quote": "(all regions excluding Brazil)"
+   },
+   {
+    "line": 1200,
+    "quote": "Europe, Middle East, Africa - Algeria, Bahrain, Jordan, Kuwait,"
+   },
+   {
+    "line": 1265,
+    "quote": "Brazilian Law. ALL DISPUTES ARISING OUT OF OR RELATING TO THIS AGREEMENT"
+   },
+   {
+    "line": 705,
+    "quote": "EXCLUSIVELY IN THE FEDERAL OR STATE COURTS OF SANTA CLARA"
+   }
+  ],
+  "arb_forum_rules": "other: AAA International Centre for Dispute Resolution Expedited Commercial Rules (APAC/LatAm group); LCIA Rules, DIFC Dubai seat (MENA list); Brazil-Canada Chamber of Commerce CAM (Brazil)",
+  "arb_forum_rules_evidence": [
+   {
+    "line": 999,
+    "quote": "resolved by arbitration by the American Arbitration"
+   },
+   {
+    "line": 1000,
+    "quote": "Association’s International Centre for Dispute Resolution"
+   },
+   {
+    "line": 1221,
+    "quote": "London Court of International Arbitration (LCIA)"
+   },
+   {
+    "line": 1280,
+    "quote": "of Arbitration and Mediation of the Brazil-Canada Chamber of Commerce"
+   }
+  ],
+  "injunctive_in_arbitration": "excluded-all",
+  "injunctive_in_arbitration_evidence": [
+   {
+    "line": 676,
+    "quote": "15.11 Equitable Relief. Nothing in this"
+   },
+   {
+    "line": 677,
+    "quote": "Agreement will limit either party's ability to seek"
+   },
+   {
+    "line": 1006,
+    "quote": "(d) Either party may apply to any competent court for"
+   },
+   {
+    "line": 1007,
+    "quote": "injunctive relief necessary to protect its rights pending"
+   },
+   {
+    "line": 1008,
+    "quote": "resolution of the arbitration. The arbitrator may order"
+   },
+   {
+    "line": 1290,
+    "quote": "(e) Non-Monetary Relief. The arbitrator(s)"
+   },
+   {
+    "line": 1292,
+    "quote": "non-monetary relief."
+   }
+  ],
+  "small_claims_carveout": "N",
+  "small_claims_carveout_evidence": [],
+  "provider_court_carveout": "either party: court injunctive relief to protect its rights pending arbitration (AAA and LCIA versions); either party may petition a competent court for any order necessary to protect its rights or property (AAA version, Santa Clara courts); 15.11 equitable relief not limited",
+  "provider_carveout_asymmetric": "N",
+  "provider_court_carveout_evidence": [
+   {
+    "line": 1006,
+    "quote": "(d) Either party may apply to any competent court for"
+   },
+   {
+    "line": 1012,
+    "quote": "Subsection (g), either party may petition any competent"
+   },
+   {
+    "line": 1013,
+    "quote": "court to issue any order necessary to protect that party's"
+   }
+  ],
+  "optout_days": "none",
+  "optout_method": "NA",
+  "optout_evidence": [],
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "class_waiver_evidence": [],
+  "mass_arb_rules": "N",
+  "mass_arb_detail": "none",
+  "mass_arb_evidence": [],
+  "public_injunctive": "not stated",
+  "public_injunctive_evidence": [],
+  "informal_period_days": 30,
+  "informal_period_evidence": [
+   {
+    "line": 996,
+    "quote": "(b) The parties will try in good faith to settle any"
+   },
+   {
+    "line": 997,
+    "quote": "Dispute within 30 days after the Dispute arises. If the"
+   }
+  ],
+  "governing_law": "California (default for non-government entities, and in the AAA/LCIA arbitration regions); US federal law for US federal agencies; silent for US state/local government; Brazilian law (Brazil); Indian law (India); Australia: customer's local law if California law cannot apply",
+  "governing_law_evidence": [
+   {
+    "line": 703,
+    "quote": "SERVICES WILL BE GOVERNED BY CALIFORNIA LAW, EXCLUDING"
+   },
+   {
+    "line": 687,
+    "quote": "TO THIS AGREEMENT OR THE SERVICES WILL BE GOVERNED BY THE"
+   },
+   {
+    "line": 1128,
+    "quote": "relating to this Agreement will be governed by laws of"
+   },
+   {
+    "line": 1192,
+    "quote": "CUSTOMER’S LOCAL COURT FROM APPLYING CALIFORNIA LAW TO"
+   }
+  ],
+  "forum": "federal or state courts of Santa Clara County, California (default); courts of New Delhi (India); customer's local courts if law bars a California court (Australia)",
+  "forum_evidence": [
+   {
+    "line": 705,
+    "quote": "EXCLUSIVELY IN THE FEDERAL OR STATE COURTS OF SANTA CLARA"
+   },
+   {
+    "line": 1130,
+    "quote": "will be litigated exclusively in the courts of New Delhi;"
+   },
+   {
+    "line": 1190,
+    "quote": "IN A CALIFORNIA COURT, THEN CUSTOMER MAY FILE THE DISPUTE"
+   }
+  ],
+  "regional_exceptions": "No EEA/UK/Swiss dispute section; arbitration replaces courts for APAC (ex AU/JP/IN/NZ/SG) and LatAm (ex Brazil), Brazil, and a list of MENA countries; India: New Delhi courts; Australia: local courts fallback",
+  "regional_exceptions_evidence": [
+   {
+    "line": 963,
+    "quote": "16. Regional Terms. Customer agrees"
+   },
+   {
+    "line": 1126,
+    "quote": "15.12 Governing Law."
+   },
+   {
+    "line": 1187,
+    "quote": "Section 15.12(c) (U.S. Governing Law) is amended by"
+   }
+  ],
+  "halt_by_individual": "mixed-by-region",
+  "halt_note": "US, EEA/UK and most other customers litigate in Santa Clara courts and 15.11 preserves equitable relief, so a court is open. Customers billed in the APAC/LatAm group, Brazil or the listed MENA countries must arbitrate, though 15.11 and the interim-relief clauses still let them seek a court injunction pending arbitration; in Brazil the arbitrator may not award non-monetary relief at all.",
+  "notes": "Cloud/SecOps agreement, not an AI-model-specific contract (Vertex AI runs under it). No class, jury or mass-arbitration language in any version. Arbitration is confidential (15.12(g)/(f)), which would keep any dispute over the model out of public view. Packet is PDF-extracted with mid-sentence line breaks; quotes are line fragments."
+ },
+ {
+  "record_id": "go-work-20250717",
+  "arb_required": "Y-regional",
+  "arb_who": "customers billed in Asia Pacific (excluding Australia, Japan, India, New Zealand, Singapore) and Latin America excluding Brazil and Mexico (AAA-ICDR); Brazil via Google Cloud Brasil (CAM-CCBC); Mexico via Google Cloud Mexico (Mexico City National Chamber of Commerce); listed MENA countries (LCIA, DIFC seat). US, EEA/UK/CH and all others: courts.",
+  "arb_who_evidence": [
+   {
+    "line": 188,
+    "quote": "Customer agrees to the following modifications to the Agreement if Customer’s billing address is in the applicable region as described below"
+   },
+   {
+    "line": 195,
+    "quote": "Asia Pacific (all regions excluding Australia, Japan, India, New Zealand, Singapore) and Latin America (all regions excluding Brazil and Mexico)"
+   },
+   {
+    "line": 210,
+    "quote": "ALL DISPUTES ARISING OUT OF OR RELATING TO THIS AGREEMENT OR ANY RELATED GOOGLE PRODUCTS OR SERVICES WILL BE SETTLED BY ARBITRATION"
+   },
+   {
+    "line": 233,
+    "quote": "the parties will refer all Disputes to final, binding arbitration under the Arbitration Rules of the National Chamber of Commerce of Mexico City"
+   },
+   {
+    "line": 297,
+    "quote": "Europe, Middle East, Africa - Algeria, Bahrain, Jordan, Kuwait, Libya, Mauritania, Morocco, Oman, Palestine, Qatar, Tunisia, Yemen, Egypt, United Arab Emirates and Lebanon"
+   }
+  ],
+  "arb_forum_rules": "other: AAA-ICDR Expedited Commercial Rules (APAC/LatAm group); CAM-CCBC (Brazil); National Chamber of Commerce of Mexico City (Mexico); LCIA, DIFC seat (MENA list)",
+  "arb_forum_rules_evidence": [
+   {
+    "line": 199,
+    "quote": "it must be resolved by arbitration by the American Arbitration Association’s International Centre for Dispute Resolution in accordance with its Expedited Commercial Rules"
+   },
+   {
+    "line": 213,
+    "quote": "under the rules of the Center of Arbitration and Mediation of the Brazil-Canada Chamber of Commerce"
+   },
+   {
+    "line": 303,
+    "quote": "it must be resolved by arbitration under the Arbitration Rules of the London Court of International Arbitration (LCIA)"
+   }
+  ],
+  "injunctive_in_arbitration": "excluded-all",
+  "injunctive_in_arbitration_evidence": [
+   {
+    "line": 124,
+    "quote": "15.11 Equitable Relief. Nothing in this Agreement will limit either party's ability to seek equitable relief."
+   },
+   {
+    "line": 201,
+    "quote": "(d) Either party may apply to any competent court for injunctive relief necessary to protect its rights pending resolution of the arbitration."
+   },
+   {
+    "line": 215,
+    "quote": "The arbitrator(s) may only issue its award based on law, not in equity, and may not award non-monetary relief."
+   },
+   {
+    "line": 235,
+    "quote": "The arbitrator may only issue its award based on law, not in equity, and may not award non-monetary relief."
+   }
+  ],
+  "small_claims_carveout": "N",
+  "small_claims_carveout_evidence": [],
+  "provider_court_carveout": "either party: court injunctive relief to protect its rights pending arbitration (AAA and LCIA versions); any court order necessary to protect rights or property (AAA version, Santa Clara courts); Mexico: aid of competent courts before or during arbitration; 15.11 equitable relief not limited",
+  "provider_carveout_asymmetric": "N",
+  "provider_court_carveout_evidence": [
+   {
+    "line": 202,
+    "quote": "either party may petition any competent court to issue any order necessary to protect that party's rights or property"
+   },
+   {
+    "line": 305,
+    "quote": "(d) Either party may apply to any competent court for injunctive relief necessary to protect its rights pending resolution of the arbitration."
+   }
+  ],
+  "optout_days": "none",
+  "optout_method": "NA",
+  "optout_evidence": [],
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "class_waiver_evidence": [],
+  "mass_arb_rules": "N",
+  "mass_arb_detail": "none",
+  "mass_arb_evidence": [],
+  "public_injunctive": "not stated",
+  "public_injunctive_evidence": [],
+  "informal_period_days": 30,
+  "informal_period_evidence": [
+   {
+    "line": 199,
+    "quote": "The parties will try in good faith to settle any Dispute within 30 days after the Dispute arises."
+   }
+  ],
+  "governing_law": "California (default non-government entities and AAA/LCIA regions); US federal law (US federal agencies); silent (US state/local government); Brazilian law; Mexican law; Indian law; Australia: local law if California law cannot apply",
+  "governing_law_evidence": [
+   {
+    "line": 128,
+    "quote": "ALL CLAIMS ARISING OUT OF OR RELATING TO THIS AGREEMENT OR THE SERVICES WILL BE GOVERNED BY CALIFORNIA LAW"
+   },
+   {
+    "line": 229,
+    "quote": "(a) Governing Law. This Agreement is governed by the laws of the United Mexican States, excluding choice of law rules."
+   },
+   {
+    "line": 265,
+    "quote": "All claims arising out of or related to this Agreement will be governed by the laws of India."
+   }
+  ],
+  "forum": "federal or state courts of Santa Clara County, California (default); Courts at New Delhi (India); customer's local courts if law bars a California court (Australia)",
+  "forum_evidence": [
+   {
+    "line": 128,
+    "quote": "WILL BE LITIGATED EXCLUSIVELY IN THE FEDERAL OR STATE COURTS OF SANTA CLARA COUNTY, CALIFORNIA, USA"
+   },
+   {
+    "line": 265,
+    "quote": "In case of any disputes the Courts at New Delhi shall have jurisdiction."
+   },
+   {
+    "line": 281,
+    "quote": "IF APPLICABLE LAW PREVENTS A DISPUTE FROM BEING RESOLVED IN A CALIFORNIA COURT, THEN CUSTOMER MAY FILE THE DISPUTE IN CUSTOMER’S LOCAL COURTS."
+   }
+  ],
+  "regional_exceptions": "EEA/UK/CH: only an EECC rights waiver for micro/small enterprises and non-profits, no dispute change (courts in Santa Clara); arbitration for APAC/LatAm group, Brazil, Mexico and listed MENA countries; India: New Delhi courts; Australia: local courts fallback",
+  "regional_exceptions_evidence": [
+   {
+    "line": 286,
+    "quote": "Europe, Middle East, and Africa - European Economic Area, the United Kingdom, and Switzerland"
+   },
+   {
+    "line": 292,
+    "quote": "(c) If Customer is a microenterprise, small enterprise or not for profit, Customer agrees to waive any rights it may have under:"
+   }
+  ],
+  "halt_by_individual": "mixed-by-region",
+  "halt_note": "US, EEA/UK and most other customers litigate in Santa Clara courts with 15.11 preserving equitable relief, so a court is open. Customers in the APAC/LatAm group, Brazil, Mexico or the listed MENA countries must arbitrate, though 15.11 and interim-relief clauses still allow a court injunction pending arbitration; in Brazil and Mexico the arbitrator may not award non-monetary relief.",
+  "notes": "Workspace agreement (Gemini for Workspace runs under it), not an AI-model-specific contract. Adds Mexico as its own arbitration region compared with go-cloud-20241017. No class, jury or mass-arbitration language. Arbitration is confidential. Packet is an archival version (July 17, 2025)."
+ },
+ {
+  "record_id": "oa-service",
+  "arb_required": "Y",
+  "arb_who": "all business customers, including EEA/CH/UK (no regional carve-out from Section 15)",
+  "arb_who_evidence": [
+   {
+    "line": 77,
+    "quote": "Customer and OpenAI agree to resolve any Disputes, regardless of when they arose, even if it was before this Agreement existed, through final and binding arbitration."
+   },
+   {
+    "line": 7,
+    "quote": "This OpenAI Services Agreement only applies to use of OpenAI’s APIs, ChatGPT Enterprise, ChatGPT Business, ChatGPT for Clinicians, and other services for customers who are businesses and developers"
+   }
+  ],
+  "arb_forum_rules": "NAM",
+  "arb_forum_rules_evidence": [
+   {
+    "line": 79,
+    "quote": "Either Party may commence binding arbitration through NAM, or, if NAM is not available, an alternative arbitral forum selected by the Parties."
+   },
+   {
+    "line": 80,
+    "quote": "The arbitration will be conducted by a sole arbitrator by NAM under its then-prevailing rules."
+   }
+  ],
+  "injunctive_in_arbitration": "excluded-ip-only",
+  "injunctive_in_arbitration_evidence": [
+   {
+    "line": 81,
+    "quote": "Nothing in this Agreement requires arbitration of the following claims: (a) individual claims brought in small claims court; and (b) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement."
+   }
+  ],
+  "small_claims_carveout": "Y",
+  "small_claims_carveout_evidence": [
+   {
+    "line": 81,
+    "quote": "(a) individual claims brought in small claims court"
+   }
+  ],
+  "provider_court_carveout": "either party in form, but limited to injunctive/equitable relief to stop unauthorized use or abuse of the Services or IP infringement",
+  "provider_carveout_asymmetric": "Y",
+  "provider_court_carveout_evidence": [
+   {
+    "line": 81,
+    "quote": "(b) injunctive or other equitable relief to stop unauthorized use or abuse of the Services or intellectual property infringement"
+   }
+  ],
+  "optout_days": "none",
+  "optout_method": "NA",
+  "optout_evidence": [],
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "class_waiver_evidence": [
+   {
+    "line": 82,
+    "quote": "Class arbitrations, class actions, private attorney general actions, and consolidation with other arbitrations are not allowed."
+   },
+   {
+    "line": 82,
+    "quote": "each Party knowingly and irrevocably waives any right to trial by jury in any action, proceeding, or counterclaim."
+   }
+  ],
+  "mass_arb_rules": "Y",
+  "mass_arb_detail": "25+ claimants with same or similar counsel and substantially similar Disputes within 90 days: NAM batches, one arbitrator, one fee set, one hearing per batch",
+  "mass_arb_evidence": [
+   {
+    "line": 83,
+    "quote": "If twenty-five or more claimants represented by the same or similar counsel file demands for arbitration raising substantially similar Disputes within ninety days of each other"
+   }
+  ],
+  "public_injunctive": "right to seek public injunctive relief or other non-waivable rights not waived 'pending a ruling on the substance of that claim from the arbitrator' (not severed to court)",
+  "public_injunctive_evidence": [
+   {
+    "line": 84,
+    "quote": "Nothing in this section will be deemed to waive or otherwise limit the right to seek public injunctive relief or any other non-waivable right, pending a ruling on the substance of that claim from the arbitrator."
+   }
+  ],
+  "informal_period_days": 60,
+  "informal_period_evidence": [
+   {
+    "line": 78,
+    "quote": "If the Parties cannot resolve a Dispute within sixty days, either Party may initiate arbitration."
+   }
+  ],
+  "governing_law": "Ireland (EEA/Switzerland/UK customers); California (all others)",
+  "governing_law_evidence": [
+   {
+    "line": 127,
+    "quote": "“Governing Laws” means: (a) for Customers in the EEA, Switzerland, or UK, the Laws of Ireland; and (b) for all other Customers, the laws of the State of California"
+   }
+  ],
+  "forum": "courts of Dublin, Ireland (EEA/CH/UK); federal or state courts in San Francisco County, California (all others); a California court decides severance and conditions precedent",
+  "forum_evidence": [
+   {
+    "line": 164,
+    "quote": "“Venue” means: (a) for Customers in the EEA, Switzerland or UK, the courts of Dublin, Ireland; and (b) for all other Customers, federal or state courts located in San Francisco County, California."
+   },
+   {
+    "line": 80,
+    "quote": "All issues are for the arbitrator to decide, except a California court has the authority to determine"
+   }
+  ],
+  "regional_exceptions": "EEA/CH/UK customers get Irish law, Dublin courts as Venue and OpenAI Ireland as contracting party (EEA/CH), but Section 15 arbitration is not carved out for them",
+  "regional_exceptions_evidence": [
+   {
+    "line": 135,
+    "quote": "(b) OpenAI Ireland Ltd. for Customers located in the EEA or Switzerland"
+   }
+  ],
+  "halt_by_individual": "arbitration-unclear-scope",
+  "halt_note": "The business customer must arbitrate before NAM; court carve-outs are only small claims and injunctions against misuse of the Services or IP infringement, which mainly serve OpenAI. Public injunctive relief is preserved only 'pending a ruling on the substance of that claim from the arbitrator', and the clause does not say whether an arbitrator may grant relief beyond the claimant.",
+  "notes": "Effective Jan 1, 2026. Section 15.8 voids all of Section 15 if class or representative arbitration would otherwise be allowed. Batch arbitration rule is the only mass-arbitration provision among these business contracts. Severability on line 84 runs together with the public injunctive sentence."
+ },
+ {
+  "record_id": "xa-service-20241223",
+  "arb_required": "Y",
+  "arb_who": "all enterprise (business) customers",
+  "arb_who_evidence": [
+   {
+    "line": 51,
+    "quote": "THIS SECTION REQUIRES THE PARTIES TO ARBITRATE THEIR DISPUTES AND LIMITS THE MANNER IN WHICH CUSTOMER CAN SEEK RELIEF FROM XAI."
+   },
+   {
+    "line": 8,
+    "quote": "these terms are for enterprise (business) users of Grok."
+   }
+  ],
+  "arb_forum_rules": "AAA (Expedited Arbitration Procedures), Tarrant County, Texas",
+  "arb_forum_rules_evidence": [
+   {
+    "line": 52,
+    "quote": "both parties agree to resolve such Claim exclusively through binding arbitration by AAA before a single arbitrator"
+   },
+   {
+    "line": 52,
+    "quote": "The arbitration will be conducted in Tarrant County, Texas, unless Customer and xAI agree otherwise."
+   }
+  ],
+  "injunctive_in_arbitration": "individual-only+excluded-ip-only+public-injunctive-to-court",
+  "injunctive_in_arbitration_evidence": [
+   {
+    "line": 55,
+    "quote": "CUSTOMER AND XAI AGREE THAT THE ARBITRATOR MAY AWARD RELIEF ONLY TO AN INDIVIDUAL CLAIMANT AND ONLY TO THE EXTENT NECESSARY TO PROVIDE RELIEF ON CUSTOMER’S INDIVIDUAL CLAIM(S). ANY RELIEF AWARDED MAY NOT AFFECT OTHER USERS."
+   },
+   {
+    "line": 53,
+    "quote": "PREVENTING EITHER PARTY FROM SEEKING INJUNCTIVE OR OTHER EQUITABLE RELIEF FROM THE COURTS AS NECESSARY TO PREVENT THE ACTUAL OR THREATENED INFRINGEMENT, MISAPPROPRIATION, OR VIOLATION"
+   },
+   {
+    "line": 54,
+    "quote": "then any dispute regarding the entitlement to such relief (and only that relief) must be severed from arbitration and may be litigated in a civil court of competent jurisdiction."
+   }
+  ],
+  "small_claims_carveout": "Y",
+  "small_claims_carveout_evidence": [
+   {
+    "line": 53,
+    "quote": "PREVENTING CUSTOMER FROM ASSERTING CLAIMS IN A SMALL CLAIMS COURT, PROVIDED THAT CUSTOMER’S CLAIMS QUALIFY"
+   }
+  ],
+  "provider_court_carveout": "either party: court injunctive/equitable relief to prevent infringement, misappropriation or violation of either party's data security, confidential information or IP rights",
+  "provider_carveout_asymmetric": "N",
+  "provider_court_carveout_evidence": [
+   {
+    "line": 53,
+    "quote": "VIOLATION OF CUSTOMER’S OR XAI’S DATA SECURITY, CONFIDENTIAL INFORMATION, OR INTELLECTUAL PROPERTY RIGHTS"
+   }
+  ],
+  "optout_days": "none",
+  "optout_method": "NA",
+  "optout_evidence": [],
+  "class_waiver": "Y",
+  "jury_waiver": "Y",
+  "class_waiver_evidence": [
+   {
+    "line": 55,
+    "quote": "CUSTOMER AND XAI ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING"
+   }
+  ],
+  "mass_arb_rules": "N",
+  "mass_arb_detail": "no batching; arbitrator may not consolidate claims unless xAI agrees",
+  "mass_arb_evidence": [
+   {
+    "line": 55,
+    "quote": "UNLESS XAI AGREES OTHERWISE, THE ARBITRATOR MAY NOT CONSOLIDATE MORE THAN ONE PERSON’S OR ENTITY’S CLAIMS."
+   }
+  ],
+  "public_injunctive": "only if the class/jury waiver is held void because it would prevent public injunctive relief: that claim is severed to a civil court, stayed until individual arbitration ends",
+  "public_injunctive_evidence": [
+   {
+    "line": 54,
+    "quote": "if the Class Action/Jury Trial Waiver below is found to be void, unenforceable, or unlawful, in whole or in part, because it would prevent Customer from seeking public injunctive relief"
+   },
+   {
+    "line": 54,
+    "quote": "litigation of any dispute regarding the entitlement to public injunctive relief will be stayed pending the outcome of any individual claims in arbitration."
+   }
+  ],
+  "informal_period_days": 60,
+  "informal_period_evidence": [
+   {
+    "line": 52,
+    "quote": "In the event that xAI has not been able to resolve a Claim after sixty (60) days"
+   }
+  ],
+  "governing_law": "California (and US federal law)",
+  "governing_law_evidence": [
+   {
+    "line": 62,
+    "quote": "This Agreement shall be governed by the laws of the State of California and the United States without regard to conflicts of laws provisions thereof."
+   }
+  ],
+  "forum": "state and federal courts located in Orange County, California (subject to Section 13)",
+  "forum_evidence": [
+   {
+    "line": 62,
+    "quote": "the jurisdiction and venue for actions related to the subject matter hereof shall be the state and United States federal courts located in Orange County, CA"
+   }
+  ],
+  "regional_exceptions": "none",
+  "regional_exceptions_evidence": [],
+  "halt_by_individual": "arbitration-individual-relief-only",
+  "halt_note": "The business customer must arbitrate, and the arbitrator may award relief only to the individual claimant and relief 'MAY NOT AFFECT OTHER USERS'. Court routes are small claims, injunctions protecting a party's own data security, confidential information or IP, and a public-injunction claim only if a court first voids the waiver on that ground, and then only after individual arbitration.",
+  "notes": "Consumer-style arbitration clause reused in an enterprise contract (mentions 'receipt of any advertising or marketing communications'). Arbitrator decides arbitrability and unconscionability. Arbitration seat Tarrant County TX but court venue Orange County CA. Award must include costs and attorneys' fees (loser-pays reading unclear). Notice email addresses in the packet are obfuscated ('[email protected]')."
+ }
+]

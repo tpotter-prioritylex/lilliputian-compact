@@ -1,0 +1,992 @@
+[
+ {
+  "record_id": "an-terms-20240203",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California (conflict-of-law principles excluded)",
+  "forum": "state or federal courts in San Francisco, California (exclusive jurisdiction, both parties)",
+  "regional_exceptions": "none",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: all disputes go exclusively to state or federal court in San Francisco, so an individual can file suit and ask a court for an injunction; nothing limits relief to the individual. The only injunction language is a one-way stipulation that the user's breach of Section 3 warrants injunctive relief for Anthropic.",
+  "notes": "One-sided 'Equitable relief' clause: user concedes irreparable harm and waives bond for injunctions against the user's own breach of the use restrictions (Section 3); no matching provision for user claims. User also waives claims under laws of other jurisdictions. No class or jury waiver.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 91,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 90,
+     "quote": "(c) a grant of injunctive relief provides the best remedy for any such breach"
+    },
+    {
+     "line": 90,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 91,
+     "quote": "the laws of the State of California without giving effect to conflict of law principles"
+    }
+   ],
+   "forum": [
+    {
+     "line": 91,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 91,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 91,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 91,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 90,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 91,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms-20240415",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California (conflict-of-law principles excluded)",
+  "forum": "state or federal courts in San Francisco, California (exclusive jurisdiction, both parties)",
+  "regional_exceptions": "none",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: all disputes go exclusively to state or federal court in San Francisco, so an individual can file suit and ask a court for an injunction; nothing limits relief to the individual. The only injunction language is a one-way stipulation that the user's breach of Section 3 warrants injunctive relief for Anthropic.",
+  "notes": "One-sided 'Equitable relief' clause: user concedes irreparable harm and waives bond for injunctions against the user's own breach of the use restrictions (Section 3); no matching provision for user claims. User also waives claims under laws of other jurisdictions. No class or jury waiver.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 95,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 94,
+     "quote": "(c) a grant of injunctive relief provides the best remedy for any such breach"
+    },
+    {
+     "line": 94,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 95,
+     "quote": "the laws of the State of California without giving effect to conflict of law principles"
+    }
+   ],
+   "forum": [
+    {
+     "line": 95,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 95,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 95,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 95,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 94,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 95,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms-20240501",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California (conflict-of-law principles excluded)",
+  "forum": "state or federal courts in San Francisco, California (exclusive jurisdiction, both parties)",
+  "regional_exceptions": "none",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: all disputes go exclusively to state or federal court in San Francisco, so an individual can file suit and ask a court for an injunction; nothing limits relief to the individual. The only injunction language is a one-way stipulation that the user's breach of Section 3 warrants injunctive relief for Anthropic.",
+  "notes": "One-sided 'Equitable relief' clause: user concedes irreparable harm and waives bond for injunctions against the user's own breach of the use restrictions (Section 3); no matching provision for user claims. User also waives claims under laws of other jurisdictions. No class or jury waiver.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 95,
+     "quote": "(c) a grant of injunctive relief provides the best remedy for any such breach"
+    },
+    {
+     "line": 95,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 96,
+     "quote": "the laws of the State of California without giving effect to conflict of law principles"
+    }
+   ],
+   "forum": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 96,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 96,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 95,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 96,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms-20240613",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California (conflict-of-law principles excluded)",
+  "forum": "state or federal courts in San Francisco, California (exclusive jurisdiction, both parties)",
+  "regional_exceptions": "none",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: all disputes go exclusively to state or federal court in San Francisco, so an individual can file suit and ask a court for an injunction; nothing limits relief to the individual. The only injunction language is a one-way stipulation that the user's breach of Section 3 warrants injunctive relief for Anthropic.",
+  "notes": "One-sided 'Equitable relief' clause: user concedes irreparable harm and waives bond for injunctions against the user's own breach of the use restrictions (Section 3); no matching provision for user claims. User also waives claims under laws of other jurisdictions. No class or jury waiver.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 95,
+     "quote": "(c) a grant of injunctive relief provides the best remedy for any such breach"
+    },
+    {
+     "line": 95,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 96,
+     "quote": "the laws of the State of California without giving effect to conflict of law principles"
+    }
+   ],
+   "forum": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 96,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 96,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 96,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 95,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 96,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms-20250219",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California (conflict-of-law principles excluded)",
+  "forum": "state or federal courts in San Francisco, California (exclusive jurisdiction, both parties)",
+  "regional_exceptions": "none",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: all disputes go exclusively to state or federal court in San Francisco, so an individual can file suit and ask a court for an injunction; nothing limits relief to the individual. The only injunction language is a one-way stipulation that the user's breach of Section 3 warrants injunctive relief for Anthropic.",
+  "notes": "One-sided 'Equitable relief' clause: user concedes irreparable harm and waives bond for injunctions against the user's own breach of the use restrictions (Section 3); no matching provision for user claims. User also waives claims under laws of other jurisdictions. No class or jury waiver.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 98,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 97,
+     "quote": "(c) a grant of injunctive relief provides the best remedy for any such breach"
+    },
+    {
+     "line": 97,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 98,
+     "quote": "the laws of the State of California without giving effect to conflict of law principles"
+    }
+   ],
+   "forum": [
+    {
+     "line": 98,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 98,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 98,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 98,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 97,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 98,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms-20250415",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California (conflict-of-law principles excluded)",
+  "forum": "state or federal courts in San Francisco, California (exclusive jurisdiction, both parties)",
+  "regional_exceptions": "none",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: all disputes go exclusively to state or federal court in San Francisco, so an individual can file suit and ask a court for an injunction; nothing limits relief to the individual. The only injunction language is a one-way stipulation that the user's breach of Section 3 warrants injunctive relief for Anthropic.",
+  "notes": "One-sided 'Equitable relief' clause: user concedes irreparable harm and waives bond for injunctions against the user's own breach of the use restrictions (Section 3); no matching provision for user claims. User also waives claims under laws of other jurisdictions. No class or jury waiver.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 99,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 98,
+     "quote": "(c) a grant of injunctive relief provides the best remedy for any such breach"
+    },
+    {
+     "line": 98,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 99,
+     "quote": "the laws of the State of California without giving effect to conflict of law principles"
+    }
+   ],
+   "forum": [
+    {
+     "line": 99,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 99,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 99,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 99,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 98,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 99,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms-20250501",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California (conflict-of-law principles excluded)",
+  "forum": "state or federal courts in San Francisco, California (exclusive jurisdiction, both parties)",
+  "regional_exceptions": "none",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: all disputes go exclusively to state or federal court in San Francisco, so an individual can file suit and ask a court for an injunction; nothing limits relief to the individual. The only injunction language is a one-way stipulation that the user's breach of Section 3 warrants injunctive relief for Anthropic.",
+  "notes": "One-sided 'Equitable relief' clause: user concedes irreparable harm and waives bond for injunctions against the user's own breach of the use restrictions (Section 3); no matching provision for user claims. User also waives claims under laws of other jurisdictions. No class or jury waiver.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 100,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 99,
+     "quote": "(c) a grant of injunctive relief provides the best remedy for any such breach"
+    },
+    {
+     "line": 99,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 100,
+     "quote": "the laws of the State of California without giving effect to conflict of law principles"
+    }
+   ],
+   "forum": [
+    {
+     "line": 100,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 100,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 100,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 100,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 99,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 100,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "an-terms",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California (conflict-of-law principles excluded)",
+  "forum": "state or federal courts in San Francisco, California (exclusive jurisdiction, both parties)",
+  "regional_exceptions": "none",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: all disputes go exclusively to state or federal court in San Francisco, so an individual can file suit and ask a court for an injunction; nothing limits relief to the individual. The only injunction language is a one-way stipulation that the user's breach of Section 3 warrants injunctive relief for Anthropic.",
+  "notes": "One-sided 'Equitable relief' clause: user concedes irreparable harm and waives bond for injunctions against the user's own breach of the use restrictions (Section 3); no matching provision for user claims. User also waives claims under laws of other jurisdictions. No class or jury waiver. Current version (Oct 8, 2025) adds a 7-day cancellation right for Brazil, Mexico, South Korea and Taiwan residents, which concerns subscriptions, not disputes.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 104,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "injunctive_in_arbitration": [
+    {
+     "line": 103,
+     "quote": "(c) a grant of injunctive relief provides the best remedy for any such breach"
+    },
+    {
+     "line": 103,
+     "quote": "You waive any opposition to such injunctive relief, as well as any demand that we prove actual damage or post a bond or other security in connection with such injunctive relief."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 104,
+     "quote": "the laws of the State of California without giving effect to conflict of law principles"
+    }
+   ],
+   "forum": [
+    {
+     "line": 104,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    },
+    {
+     "line": 104,
+     "quote": "you and Anthropic submit to the personal and exclusive jurisdiction of those courts"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 104,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 104,
+     "quote": "any disputes arising out of or relating to these Terms will be resolved exclusively in the state or federal courts located in San Francisco, California"
+    }
+   ],
+   "notes": [
+    {
+     "line": 103,
+     "quote": "You agree that (a) no adequate remedy exists at law if you breach Section 3 (Use of Our Services)"
+    },
+    {
+     "line": 104,
+     "quote": "By accessing our Services, you waive any claims that may arise under the laws of other jurisdictions."
+    },
+    {
+     "line": 62,
+     "quote": "If you are a resident of Brazil, Mexico, South Korea, or Taiwan, you have a legal right to change your mind and cancel the Subscription"
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "go-gen-20230314",
+  "arb_required": "not stated",
+  "arb_who": "not stated",
+  "arb_forum_rules": "not stated",
+  "injunctive_in_arbitration": "not stated",
+  "small_claims_carveout": "not stated",
+  "provider_court_carveout": "not stated",
+  "provider_carveout_asymmetric": "not stated",
+  "optout_days": "not stated",
+  "optout_method": "not stated",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "not stated",
+  "mass_arb_detail": "not stated",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "not stated (incorporates Google Terms of Service)",
+  "forum": "not stated (incorporates Google Terms of Service)",
+  "regional_exceptions": "not stated",
+  "halt_by_individual": "not stated",
+  "halt_note": "This supplemental document has no dispute, governing-law or arbitration terms; it requires acceptance of the Google Terms of Service, whose dispute clause governs. Read with the Google ToS versions coded here (no arbitration, Santa Clara courts), the operative result would be court-open, but that is not stated in this text.",
+  "notes": "Additional terms layered on the Google ToS (use restrictions, disclaimers only). Value 'not stated' used for enum fields because the codebook bars inference from silence.",
+  "evidence": {
+   "governing_law": [
+    {
+     "line": 27,
+     "quote": "you must accept (1) the Google Terms of Service, and (2) these Generative AI Additional Terms of Service"
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 28,
+     "quote": "Together, these documents are known as the “Terms”."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "go-gen",
+  "arb_required": "not stated",
+  "arb_who": "not stated",
+  "arb_forum_rules": "not stated",
+  "injunctive_in_arbitration": "not stated",
+  "small_claims_carveout": "not stated",
+  "provider_court_carveout": "not stated",
+  "provider_carveout_asymmetric": "not stated",
+  "optout_days": "not stated",
+  "optout_method": "not stated",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "not stated",
+  "mass_arb_detail": "not stated",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "not stated (incorporates Google Terms of Service)",
+  "forum": "not stated (incorporates Google Terms of Service)",
+  "regional_exceptions": "not stated",
+  "halt_by_individual": "not stated",
+  "halt_note": "This supplemental document has no dispute, governing-law or arbitration terms; it requires acceptance of the Google Terms of Service, whose dispute clause governs. Read with the Google ToS versions coded here (no arbitration, Santa Clara courts), the operative result would be court-open, but that is not stated in this text.",
+  "notes": "Additional terms layered on the Google ToS (use restrictions, disclaimers only). Value 'not stated' used for enum fields because the codebook bars inference from silence. Current page says these terms stopped applying on May 22, 2024 (folded into the Google ToS) except for business partners with signed agreements referencing them.",
+  "evidence": {
+   "governing_law": [
+    {
+     "line": 27,
+     "quote": "you must accept (1) the Google Terms of Service, and (2) these Generative AI Additional Terms of Service"
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 28,
+     "quote": "Together, these documents are known as the “Terms”."
+    }
+   ],
+   "notes": [
+    {
+     "line": 24,
+     "quote": "As of that date, these Generative AI Additional Terms of Service no longer apply"
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "go-terms-20200331",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California",
+  "forum": "federal or state courts of Santa Clara County, California (exclusive)",
+  "regional_exceptions": "Where local law prevents a California forum or California law, users may sue in their local courts and local law of their place of residence applies (all users, not only EU/UK).",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: disputes go to court in Santa Clara County, or to the user's local courts where local law requires; an individual can seek an injunction in court and relief is not limited to the individual.",
+  "notes": "Local-courts/local-law fallback (dropped in 2022 and later versions). Also preserves consumer rights under applicable law. No class or jury waiver.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 191,
+     "quote": "California law will govern all disputes arising out of or relating to these terms, service-specific additional terms, or any related services, regardless of conflict of laws rules."
+    }
+   ],
+   "forum": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    },
+    {
+     "line": 192,
+     "quote": "To the extent that applicable local law prevents certain disputes from being resolved in a California court, then you can file those disputes in your local courts."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "notes": [
+    {
+     "line": 194,
+     "quote": "By law, you have certain rights that can’t be limited by a contract like these terms of service. These terms are in no way intended to restrict those rights."
+    },
+    {
+     "line": 155,
+     "quote": "if you’re a consumer, then you continue to enjoy all legal rights granted to consumers under applicable law"
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 192,
+     "quote": "To the extent that applicable local law prevents certain disputes from being resolved in a California court, then you can file those disputes in your local courts."
+    },
+    {
+     "line": 192,
+     "quote": "these disputes will be governed by the applicable local laws of your country, state, or other place of residence"
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "go-terms-20220105",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California",
+  "forum": "federal or state courts of Santa Clara County, California (exclusive)",
+  "regional_exceptions": "none in dispute section (local-courts fallback of the 2020 version is absent); only a general statement that non-waivable legal rights are preserved",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: disputes go exclusively to federal or state court in Santa Clara County, so an individual can sue and seek an injunction; the terms do not limit relief to the individual.",
+  "notes": "General statement that statutory rights that cannot be limited by contract are preserved. No class or jury waiver, no injunction clause.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 191,
+     "quote": "California law will govern all disputes arising out of or relating to these terms, service-specific additional terms, or any related services, regardless of conflict of laws rules."
+    }
+   ],
+   "forum": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 191,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "notes": [
+    {
+     "line": 193,
+     "quote": "By law, you have certain rights that can’t be limited by a contract like these terms of service. These terms are in no way intended to restrict those rights."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 193,
+     "quote": "By law, you have certain rights that can’t be limited by a contract like these terms of service. These terms are in no way intended to restrict those rights."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "go-terms-20240522",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California",
+  "forum": "federal or state courts of Santa Clara County, California (exclusive)",
+  "regional_exceptions": "none in dispute section (local-courts fallback of the 2020 version is absent); only a general statement that non-waivable legal rights are preserved",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: disputes go exclusively to federal or state court in Santa Clara County, so an individual can sue and seek an injunction; the terms do not limit relief to the individual.",
+  "notes": "General statement that statutory rights that cannot be limited by contract are preserved. No class or jury waiver, no injunction clause.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 210,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 210,
+     "quote": "California law will govern all disputes arising out of or relating to these terms, service-specific additional terms, or any related services, regardless of conflict of laws rules."
+    }
+   ],
+   "forum": [
+    {
+     "line": 210,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 210,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "notes": [
+    {
+     "line": 212,
+     "quote": "By law, you have certain rights that can’t be limited by a contract like these terms of service. These terms are in no way intended to restrict those rights."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 212,
+     "quote": "By law, you have certain rights that can’t be limited by a contract like these terms of service. These terms are in no way intended to restrict those rights."
+    }
+   ]
+  }
+ },
+ {
+  "record_id": "go-terms",
+  "arb_required": "N",
+  "arb_who": "NA",
+  "arb_forum_rules": "NA",
+  "injunctive_in_arbitration": "NA",
+  "small_claims_carveout": "NA",
+  "provider_court_carveout": "NA",
+  "provider_carveout_asymmetric": "NA",
+  "optout_days": "NA",
+  "optout_method": "NA",
+  "class_waiver": "not stated",
+  "jury_waiver": "not stated",
+  "mass_arb_rules": "NA",
+  "mass_arb_detail": "NA",
+  "public_injunctive": "not stated",
+  "informal_period_days": "not stated",
+  "governing_law": "California",
+  "forum": "federal or state courts of Santa Clara County, California (exclusive)",
+  "regional_exceptions": "Text is the United States country version; terms are assigned by account country (other countries' versions not in this text). No dispute-specific regional carve-out.",
+  "halt_by_individual": "court-open",
+  "halt_note": "No arbitration clause: disputes go exclusively to federal or state court in Santa Clara County, so an individual can sue and seek an injunction; the terms do not limit relief to the individual.",
+  "notes": "Effective July 30, 2026; header line 42 reads 'Country version: United States' (4 words, below quote minimum). Governing-law clause now also covers 'these terms' as well as disputes. No class or jury waiver, no injunction clause. Statutory rights preserved.",
+  "evidence": {
+   "arb_required": [
+    {
+     "line": 227,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "governing_law": [
+    {
+     "line": 227,
+     "quote": "California law will govern these terms and all disputes arising out of or relating to these terms, service-specific additional terms, or any related services, regardless of any conflict of laws rules."
+    }
+   ],
+   "forum": [
+    {
+     "line": 227,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "halt_by_individual": [
+    {
+     "line": 227,
+     "quote": "These disputes will be resolved exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts."
+    }
+   ],
+   "notes": [
+    {
+     "line": 229,
+     "quote": "By law, you have certain rights that can’t be limited by a contract like these terms of service. These terms are in no way intended to restrict those rights."
+    }
+   ],
+   "regional_exceptions": [
+    {
+     "line": 247,
+     "quote": "we associate your account with a country (or territory) so that we can determine"
+    },
+    {
+     "line": 249,
+     "quote": "the version of the terms that govern our relationship"
+    }
+   ]
+  }
+ }
+]
