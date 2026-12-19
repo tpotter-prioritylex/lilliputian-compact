@@ -16,7 +16,7 @@ study1:
 	  && cmp codes_first.json codes_first.expected.json && echo "codes_first.json matches codes_first.expected.json" \
 	  && $(PY) analyze.py > /dev/null \
 	  && $(PY) -I google_recount.py pop.pkl ../second-model/codex_codes.csv | tail -12
-	cd study1-contracts/agreement && $(PY) agree.py > /dev/null && $(PY) tot.py | head -1
+	cd study1-contracts/agreement && $(PY) agree.py > /dev/null && $(PY) tot.py | sed -n 1p
 
 # Study 2: the step model behind Figure 3 and Tables C1 to C5. The CSVs it rewrites
 # should come out byte-identical (git status stays clean).
