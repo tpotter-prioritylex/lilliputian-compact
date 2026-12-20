@@ -1,5 +1,7 @@
 # The Lilliputian Compact
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25458808.svg)](https://doi.org/10.5281/zenodo.25458808)
+
 **How Independent Buyer Contracts Can Expose and Halt Secretly Loyal AI Models**
 
 Thomas Potter (PriorityLex). Research conducted at the Extreme Power Concentration Hackathon (EA Netherlands), December 2026.
@@ -77,7 +79,7 @@ He welcomes contact from purchasing groups, labs, auditors and researchers inter
 
 ## How to cite
 
-Potter, T. (2026). *The Lilliputian Compact: How Independent Buyer Contracts Can Expose and Halt Secretly Loyal AI Models.* PriorityLex. https://github.com/tpotter-prioritylex/lilliputian-compact
+Potter, T. (2026). *The Lilliputian Compact: How Independent Buyer Contracts Can Expose and Halt Secretly Loyal AI Models.* PriorityLex. https://doi.org/10.5281/zenodo.25458808
 
 GitHub's "Cite this repository" button gives the same citation in other formats, from [CITATION.cff](CITATION.cff).
 
