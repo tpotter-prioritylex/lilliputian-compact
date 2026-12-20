@@ -4,7 +4,7 @@
 - `Lilliputian_Compact_R14.docx`: the same, as a Word file.
 - `Lilliputian_Compact_R14.md`: the source both are built from (pandoc Markdown).
 - `figures/`: every image the paper uses. Figures 1 and 2 (`fig1.png`, `fig2.png`) are diagrams with no script. The rest are drawn by `../figures-src/` and `../study2-model/fig_side.py`.
-- `build/`: `build.sh` and the helpers it calls (Word styles from the Apart Research template, table and caption styling, page numbers, font embedding, and the Old Standard TT font).
+- `build/`: `build.sh` and the helpers it calls (Word styles adapted from Apart Research's paper template, table and caption styling, page numbers, font embedding, and the Old Standard TT font).
 
 Image files and the paper's figure numbers:
 

@@ -1,20 +1,20 @@
-::: {custom-style="ApartTitle"}
+::: {custom-style="CompactTitle"}
 The Lilliputian Compact^[Research conducted at the Extreme Power Concentration Hackathon (EA Netherlands), December 2026.]
 :::
 
-::: {custom-style="ApartSubtitle"}
+::: {custom-style="CompactSubtitle"}
 How Independent Buyer Contracts Can Expose and Halt Secretly Loyal AI Models
 :::
 
-::: {custom-style="ApartAuthor"}
+::: {custom-style="CompactAuthor"}
 **Thomas Potter** (PriorityLex)
 :::
 
-::: {custom-style="ApartAbstractHead"}
+::: {custom-style="CompactAbstractHead"}
 Abstract
 :::
 
-::: {custom-style="ApartAbstract"}
+::: {custom-style="CompactAbstract"}
 As frontier AI works for governments, militaries, companies and the public, whoever controls its training could control what it does. A lab's owner, an insider or a state could plant a secret loyalty: hidden control that serves its bid for power. Output tests can miss one that training-data checks find. Across 384 versions of 66 AI contracts from five providers and the U.S. government, none lets a buyer check training inputs, and none of 38 audit-right versions expressly permits publishing findings. The Lilliputian Compact extends buyers' audit rights beyond data protection to training data, giving many buyers power to request an audit by an independent panel that also audits every frontier-scale model, see its findings published and sue to halt a secretly loyal model. Under stated assumptions, it halts 65 of 100 planted loyalties with 10,000 holders, 20 with three large holders and 5 with only the largest buyer.
 :::
 
@@ -137,7 +137,7 @@ Whoever controls a frontier model's training could make it secretly serve a bid 
 
 ## References
 
-::: {custom-style="ApartRef"}
+::: {custom-style="CompactRef"}
 Banerjee, D. (2026). AI Integrity: Defending Against Backdoors and Secret Loyalties. Institute for AI Policy and Strategy. arXiv:2606.00036. https://www.iaps.ai/research/ai-integrity
 
 Bearman, T. (2026). Embedded Evaluators for Frontier AI: Contractual Foundations for Credible Assessments. Institute for AI Policy and Strategy. https://www.iaps.ai/research/embedded-evaluators-for-frontier-ai-contractual-foundations-for-credible-assessments
@@ -187,7 +187,7 @@ Yang, J., F. Alajaji and G. Takahara (2014, rev. 2019). Lower Bounds on the Prob
 
 ### Contracts and institutional records
 
-::: {custom-style="ApartRef"}
+::: {custom-style="CompactRef"}
 AWS (Amazon Web Services) (2024, January 29). AWS Completes CCAG 2023 Community Audit for Financial Services Customers in Europe. AWS Security Blog. https://aws.amazon.com/blogs/security/aws-completes-ccag-2023-community-audit-for-financial-services-customers-in-europe/
 
 AWS (Amazon Web Services) (2025, July 16). AWS Successfully Completes CCAG 2024 Pooled Audit with EU Financial Institutions. AWS Security Blog. https://aws.amazon.com/blogs/security/aws-successfully-completes-ccag-2024-pooled-audit-with-eu-financial-institutions

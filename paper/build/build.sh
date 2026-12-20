@@ -19,7 +19,7 @@ for f in "$T"/fonts/word/fonts/OldStandardTT-*.ttf; do [ -f "$HOME/.fonts/$(base
 fc-cache -f >/dev/null 2>&1 || true
 cp -r "$PAPER/figures" "$B/"; cp "$PAPER/$NAME.md" "$B/"
 cd "$B"
-pandoc "$NAME.md" -f markdown-implicit_figures -o "$NAME.docx" --reference-doc="$T/ref_apart.docx" --resource-path=.
+pandoc "$NAME.md" -f markdown-implicit_figures -o "$NAME.docx" --reference-doc="$T/ref_style.docx" --resource-path=.
 python3 "$T/tabstyle.py" "$NAME.docx"
 python3 "$T/tabkeep.py" "$NAME.docx"
 python3 "$T/addfooter.py" "$NAME.docx"

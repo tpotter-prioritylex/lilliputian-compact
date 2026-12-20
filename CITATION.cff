@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-type: report
+type: software
 title: "The Lilliputian Compact: How Independent Buyer Contracts Can Expose and Halt Secretly Loyal AI Models"
 authors:
   - family-names: Potter
@@ -8,6 +8,11 @@ authors:
     affiliation: PriorityLex
 date-released: 2026-12-18
 version: R14
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+repository-code: "https://github.com/tpotter-prioritylex/lilliputian-compact"
+url: "https://github.com/tpotter-prioritylex/lilliputian-compact"
 abstract: >-
   A secret loyalty is hidden control planted in a frontier AI model that serves a bid for power.
   This repository holds the paper, the coding of 384 published AI contract versions, the
@@ -20,4 +25,15 @@ keywords:
   - data poisoning
   - AI procurement
   - contracts
-# license: add once chosen (see GOING_PUBLIC.md)
+preferred-citation:
+  type: report
+  title: "The Lilliputian Compact: How Independent Buyer Contracts Can Expose and Halt Secretly Loyal AI Models"
+  authors:
+    - family-names: Potter
+      given-names: Thomas
+      affiliation: PriorityLex
+  institution:
+    name: PriorityLex
+  year: 2026
+  month: 12
+  url: "https://github.com/tpotter-prioritylex/lilliputian-compact"

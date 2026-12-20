@@ -4,13 +4,19 @@
 
 Thomas Potter (PriorityLex). Research conducted at the Extreme Power Concentration Hackathon (EA Netherlands), December 2026.
 
-> **Status: private.** The hackathon organizers asked entrants not to publish before their infohazard review. See [GOING_PUBLIC.md](GOING_PUBLIC.md) for the steps before this repository is made public.
+[Read the paper (PDF, 37 pages)](paper/Lilliputian_Compact_R14.pdf) · [The five contract terms](TERMS.md) · [How to cite](#how-to-cite)
 
-## The paper
+## The idea
 
-[paper/Lilliputian_Compact_R14.pdf](paper/Lilliputian_Compact_R14.pdf) is the final version (R14, 37 pages). The Word file and the Markdown source it is built from sit beside it.
+Whoever controls a frontier model's training could plant a secret loyalty: hidden control that serves an owner's, an insider's or a state's bid for power. Tests of a model's outputs can miss a loyalty that checks of its training data would find. Yet across 384 published versions of 66 AI contracts from five providers and the U.S. government, none lets a buyer check training inputs, and none of 38 audit-right versions expressly permits publishing findings.
 
-**Abstract.** As frontier AI works for governments, militaries, companies and the public, whoever controls its training could control what it does. A lab's owner, an insider or a state could plant a secret loyalty: hidden control that serves its bid for power. Output tests can miss one that training-data checks find. Across 384 versions of 66 AI contracts from five providers and the U.S. government, none lets a buyer check training inputs, and none of 38 audit-right versions expressly permits publishing findings. The Lilliputian Compact extends buyers' audit rights beyond data protection to training data, giving many buyers power to request an audit by an independent panel that also audits every frontier-scale model, see its findings published and sue to halt a secretly loyal model. Under stated assumptions, it halts 65 of 100 planted loyalties with 10,000 holders, 20 with three large holders and 5 with only the largest buyer.
+The Lilliputians held Gulliver with thousands of small ropes. The Compact works the same way through five contract terms that any buyer can write into its own contract with a lab. Every buyer whose contract carries the terms becomes a holder, with the power to request an audit of training inputs by an independent panel, see the panel's findings published and sue to halt a model found to carry a secret loyalty. The panels also audit every frontier-scale training run without waiting for a request. Each holder's rights are its own, so a lab cannot end them by settling with one buyer or with its largest customer.
+
+Three committed buyers would already be a large gain over today, when no published contract carries these terms. Many holders do better, because more of them notice what an audit misses and no owner can buy them all off. Under the paper's stated assumptions, the Compact halts 65 of 100 planted loyalties with 10,000 holders, against 20 with three large holders and 5 with only the largest buyer.
+
+## Who can act now
+
+Procurement and supply-chain associations can publish model contract terms for their members. Labs can accept the terms as a common standard that binds every adopting lab equally. Auditors can build the capacity a panel needs, starting with provenance records, then post-training data scans and proof-of-training-data checks. Buyers and their counsel can start from [TERMS.md](TERMS.md), which is in the public domain and free to copy into any contract.
 
 ## What is in this repository
 
@@ -53,20 +59,32 @@ Study 2 values are stated assumptions, not measurements. `study2-model/study2_pr
 
 ## What is not here, and why
 
-The contract texts themselves, the model organisms and experiments run with the organizers' hackathon-only models, the data-poisoning protocol, earlier drafts and working notes are kept in a separate private repository, `lilliputian-compact-restricted`, so that making this repository public cannot release them by accident. Scripts that need those texts say so in their folder's README:
+The full contract texts, the data-poisoning protocol and the experiments run with the organizers' hackathon-only model organisms are kept private. Redistribution rights to the full contract texts are unclear, and the poisoning materials write poisoned training data. Scripts that need the full texts say so in their folder's README:
 
 - `study1-contracts/population/condense.py` and `add_record.py` (made the condensed texts the coder read)
 - `study1-contracts/attorney-spot-check/build_spotcheck.py` (drew the spot-check clauses)
 - `study1c-consumers/method/` (built the Study 1C codes)
 
-They are kept for transparency. Their outputs are committed, so every number in the paper can be checked from this repository without them.
+Their outputs are committed, so every number in the paper can be checked from this repository without them. The coded data keeps short quotations from each contract, with line locators, as the evidence for each code.
 
 The paper's Figures 1 and 2 are diagrams with no script. The PNGs in `paper/figures/` are the masters.
 
+## About the author
+
+Thomas Potter is an AI architect at PriorityLex and a licensed Colorado attorney whose background includes corporate contract management for large energy, materials and airline companies. [LinkedIn](https://www.linkedin.com/in/thomas-potter-3bb0386/) · [GitHub](https://github.com/tpotter-prioritylex)
+
+He welcomes contact from purchasing groups, labs, auditors and researchers interested in adopting the terms or running the experiments in Section 6 of the paper.
+
 ## How to cite
 
-See [CITATION.cff](CITATION.cff).
+Potter, T. (2026). *The Lilliputian Compact: How Independent Buyer Contracts Can Expose and Halt Secretly Loyal AI Models.* PriorityLex. https://github.com/tpotter-prioritylex/lilliputian-compact
+
+GitHub's "Cite this repository" button gives the same citation in other formats, from [CITATION.cff](CITATION.cff).
 
 ## License
 
-Not yet chosen. See [GOING_PUBLIC.md](GOING_PUBLIC.md).
+- Code (`*.py`, `*.sh`, `Makefile`): [Apache License 2.0](LICENSE).
+- The paper, figures and the author's coded data: [CC BY 4.0](LICENSE-docs).
+- The five contract terms in [TERMS.md](TERMS.md): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), public domain.
+
+Quotations from provider contracts remain the providers' and appear for research and commentary. The Old Standard TT font in `paper/build/tools/fonts/` keeps its SIL Open Font License. The Word style file in `paper/build/tools/` adapts the layout of Apart Research's paper template.
