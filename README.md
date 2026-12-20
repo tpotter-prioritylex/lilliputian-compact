@@ -14,7 +14,7 @@ Whoever controls a frontier model's training could plant a secret loyalty: hidde
 
 The Lilliputians held Gulliver with thousands of small ropes. The Compact works the same way through five contract terms that any buyer can write into its own contract with a lab. Every buyer whose contract carries the terms becomes a holder, with the power to request an audit of training inputs by an independent panel, see the panel's findings published and sue to halt a model found to carry a secret loyalty. The panels also audit every frontier-scale training run without waiting for a request. Each holder's rights are its own, so a lab cannot end them by settling with one buyer or with its largest customer.
 
-Three committed buyers would already be a large gain over today, when no published contract carries these terms. Many holders do better, because more of them notice what an audit misses and no owner can buy them all off. Under the paper's stated assumptions, the Compact halts 65 of 100 planted loyalties with 10,000 holders, against 20 with three large holders and 5 with only the largest buyer.
+Three large buyers that adopt the terms and pledge to sue on every finding would already be a real gain over today, when no published contract carries these terms. Many holders do better, because more of them notice what an audit misses and no owner can buy them all off. Under the paper's stated assumptions, the Compact halts 65 of 100 loyalties planted in fine-tuning data with 10,000 holders, against 20 with three large holders and 5 with only the largest buyer. When the loyalty hides in pretraining data, where audits mostly fail, it halts 48, against 3 and fewer than 1.
 
 ## Who can act now
 
