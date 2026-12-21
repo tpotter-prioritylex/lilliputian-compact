@@ -4,7 +4,7 @@
 
 **How Independent Buyer Contracts Can Expose and Halt Secretly Loyal AI Models**
 
-Thomas Potter (PriorityLex). **3rd place, Extreme Power Concentration Hackathon (EA Netherlands), December 2026.** Judges' score 11.8: impact and innovation 4.0, execution quality 3.8, presentation and clarity 4.0. The judges cited its original evidence and "a concrete proposal that buyers could start asking for now."
+Thomas Potter (PriorityLex). **3rd place, Extreme Power Concentration Hackathon (EA Netherlands), December 2026.** The judges cited its original evidence and "a concrete proposal that buyers could start asking for now."
 
 [Read the paper (PDF, 37 pages)](paper/Lilliputian_Compact_R14.pdf) · [The five contract terms](TERMS.md) · [How to cite](#how-to-cite)
 
